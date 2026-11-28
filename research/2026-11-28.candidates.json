@@ -142,10 +142,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.875,
-          "to": 0.865,
-          "relative_change": -0.011
+          "to": 0.855,
+          "relative_change": -0.023
         },
-        "fetched_at": "2026-11-28T06:56:43.000Z"
+        "fetched_at": "2026-11-28T16:06:27.450Z"
       }
     },
     {
@@ -179,64 +179,78 @@
           "key": "ah_home_-1.5",
           "label": "Handicap",
           "selection": "Paris Saint-Germain FC -1.5",
-          "p_market": 0.615,
-          "fair_odds": 1.63
+          "p_market": 0.605,
+          "fair_odds": 1.65
         },
         {
           "key": "ah_away_+2.5",
           "label": "Handicap",
           "selection": "FC Lorient +2.5",
-          "p_market": 0.615,
-          "fair_odds": 1.63
+          "p_market": 0.635,
+          "fair_odds": 1.57
         },
         {
           "key": "ah_away_+3.5",
           "label": "Handicap",
           "selection": "FC Lorient +3.5",
-          "p_market": 0.795,
-          "fair_odds": 1.26
+          "p_market": 0.805,
+          "fair_odds": 1.24
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.845,
+          "fair_odds": 1.18
         },
         {
           "key": "ou_2.5_over",
           "label": "Total goals",
           "selection": "Over 2.5",
-          "p_market": 0.675,
-          "fair_odds": 1.48
+          "p_market": 0.645,
+          "fair_odds": 1.55
         },
         {
           "key": "ou_3.5_under",
           "label": "Total goals",
           "selection": "Under 3.5",
-          "p_market": 0.555,
-          "fair_odds": 1.8
+          "p_market": 0.585,
+          "fair_odds": 1.71
         },
         {
           "key": "ou_4.5_under",
           "label": "Total goals",
           "selection": "Under 4.5",
-          "p_market": 0.74,
-          "fair_odds": 1.35
+          "p_market": 0.775,
+          "fair_odds": 1.29
         },
         {
           "key": "btts_no",
           "label": "Both teams to score",
           "selection": "No",
-          "p_market": 0.54,
-          "fair_odds": 1.85
+          "p_market": 0.565,
+          "fair_odds": 1.77
         },
         {
-          "key": "tt_home_2.5_over",
+          "key": "tt_home_1.5_over",
           "label": "Paris Saint-Germain FC goals",
-          "selection": "Over 2.5",
-          "p_market": 0.53,
-          "fair_odds": 1.89
+          "selection": "Over 1.5",
+          "p_market": 0.755,
+          "fair_odds": 1.32
         },
         {
           "key": "tt_home_3.5_under",
           "label": "Paris Saint-Germain FC goals",
           "selection": "Under 3.5",
-          "p_market": 0.72,
-          "fair_odds": 1.39
+          "p_market": 0.73,
+          "fair_odds": 1.37
+        },
+        {
+          "key": "tt_away_0.5_under",
+          "label": "FC Lorient goals",
+          "selection": "Under 0.5",
+          "p_market": 0.545,
+          "fair_odds": 1.83
         }
       ],
       "legs_first": {
@@ -244,12 +258,15 @@
         "ah_home_-1.5": 0.615,
         "ah_away_+2.5": 0.615,
         "ah_away_+3.5": 0.795,
+        "ou_1.5_over": 0.845,
         "ou_2.5_over": 0.675,
         "ou_3.5_under": 0.555,
         "ou_4.5_under": 0.74,
         "btts_no": 0.54,
-        "tt_home_2.5_over": 0.53,
-        "tt_home_3.5_under": 0.72
+        "tt_home_1.5_over": 0.755,
+        "tt_home_3.5_under": 0.72,
+        "tt_away_0.5_under": 0.545,
+        "tt_home_2.5_over": 0.53
       },
       "data": {
         "odds": {
@@ -275,12 +292,13 @@
         },
         "move_24h": {
           "side": "home",
-          "from": 0.805,
+          "from": 0.825,
           "to": 0.825,
-          "relative_change": 0.025
+          "relative_change": 0
         },
-        "fetched_at": "2026-11-28T06:56:43.000Z"
-      }
+        "fetched_at": "2026-11-28T16:06:27.538Z"
+      },
+      "p_live_at": "2026-11-28T16:06:27.068Z"
     },
     {
       "id": "1433616",
@@ -399,7 +417,7 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261128",
           "espn_match": "Genoa at Internazionale",
           "decimal": {
-            "home": 1.29,
+            "home": 1.28,
             "draw": 5.5,
             "away": 8.5
           },
@@ -409,8 +427,8 @@
             "away": 9
           },
           "p_devig": {
-            "home": 0.722,
-            "draw": 0.169,
+            "home": 0.723,
+            "draw": 0.168,
             "away": 0.109
           },
           "total": 3.5
@@ -421,7 +439,7 @@
           "to": 0.755,
           "relative_change": 0
         },
-        "fetched_at": "2026-11-28T06:56:43.239Z"
+        "fetched_at": "2026-11-28T16:06:28.027Z"
       }
     },
     {
@@ -671,8 +689,8 @@
           "espn_match": "Atlético Madrid at Elche",
           "decimal": {
             "home": 6.5,
-            "draw": 4.7,
-            "away": 1.47
+            "draw": 4.4,
+            "away": 1.5
           },
           "opening": {
             "home": 5.25,
@@ -681,18 +699,18 @@
           },
           "p_devig": {
             "home": 0.147,
-            "draw": 0.203,
-            "away": 0.651
+            "draw": 0.217,
+            "away": 0.636
           },
           "total": 2.5
         },
         "move_24h": {
           "side": "away",
           "from": 0.665,
-          "to": 0.675,
-          "relative_change": 0.015
+          "to": 0.665,
+          "relative_change": 0
         },
-        "fetched_at": "2026-11-28T06:56:43.452Z"
+        "fetched_at": "2026-11-28T16:06:27.727Z"
       }
     },
     {
@@ -1744,9 +1762,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261128",
           "espn_match": "Troyes at Nice",
           "decimal": {
-            "home": 1.71,
+            "home": 1.74,
             "draw": 3.9,
-            "away": 4.8
+            "away": 4.6
           },
           "opening": {
             "home": 1.65,
@@ -1754,19 +1772,19 @@
             "away": 4.5
           },
           "p_devig": {
-            "home": 0.557,
+            "home": 0.548,
             "draw": 0.245,
-            "away": 0.199
+            "away": 0.207
           },
           "total": 2.5
         },
         "move_24h": {
           "side": "home",
           "from": 0.575,
-          "to": 0.565,
-          "relative_change": -0.017
+          "to": 0.555,
+          "relative_change": -0.035
         },
-        "fetched_at": "2026-11-28T06:56:43.787Z"
+        "fetched_at": "2026-11-28T16:06:28.222Z"
       }
     },
     {
@@ -1911,7 +1929,7 @@
           "espn_match": "Eintracht Frankfurt at VfB Stuttgart",
           "decimal": {
             "home": 1.77,
-            "draw": 4.4,
+            "draw": 4.3,
             "away": 3.55
           },
           "opening": {
@@ -1920,19 +1938,19 @@
             "away": 3.85
           },
           "p_devig": {
-            "home": 0.526,
-            "draw": 0.212,
-            "away": 0.262
+            "home": 0.524,
+            "draw": 0.215,
+            "away": 0.261
           },
           "total": 3.5
         },
         "move_24h": {
           "side": "home",
-          "from": 0.54,
-          "to": 0.535,
-          "relative_change": -0.009
+          "from": 0.525,
+          "to": 0.545,
+          "relative_change": 0.038
         },
-        "fetched_at": "2026-11-28T06:56:44.037Z"
+        "fetched_at": "2026-11-28T16:06:28.290Z"
       }
     },
     {
@@ -2227,7 +2245,7 @@
           "to": 0.475,
           "relative_change": -0.021
         },
-        "fetched_at": "2026-11-28T06:56:44.014Z"
+        "fetched_at": "2026-11-28T16:06:28.219Z"
       }
     },
     {
@@ -2347,9 +2365,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261128",
           "espn_match": "Lille at Le Mans",
           "decimal": {
-            "home": 3.7,
-            "draw": 3.4,
-            "away": 2.05
+            "home": 4,
+            "draw": 3.55,
+            "away": 1.95
           },
           "opening": {
             "home": 4,
@@ -2357,19 +2375,19 @@
             "away": 1.87
           },
           "p_devig": {
-            "home": 0.257,
-            "draw": 0.28,
-            "away": 0.464
+            "home": 0.239,
+            "draw": 0.27,
+            "away": 0.491
           },
           "total": 2.5
         },
         "move_24h": {
           "side": "away",
           "from": 0.475,
-          "to": 0.475,
-          "relative_change": 0
+          "to": 0.485,
+          "relative_change": 0.021
         },
-        "fetched_at": "2026-11-28T06:56:44.113Z"
+        "fetched_at": "2026-11-28T16:06:28.560Z"
       }
     },
     {
@@ -2497,9 +2515,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261128",
           "espn_match": "Lazio at Torino",
           "decimal": {
-            "home": 3.25,
+            "home": 3.5,
             "draw": 3.3,
-            "away": 2.1
+            "away": 2.05
           },
           "opening": {
             "home": 3.5,
@@ -2507,19 +2525,19 @@
             "away": 1.95
           },
           "p_devig": {
-            "home": 0.283,
-            "draw": 0.279,
-            "away": 0.438
+            "home": 0.265,
+            "draw": 0.281,
+            "away": 0.453
           },
           "total": 2.5
         },
         "move_24h": {
           "side": "away",
-          "from": 0.455,
-          "to": 0.445,
-          "relative_change": -0.022
+          "from": 0.445,
+          "to": 0.465,
+          "relative_change": 0.045
         },
-        "fetched_at": "2026-11-28T06:56:44.309Z"
+        "fetched_at": "2026-11-28T16:06:28.654Z"
       }
     },
     {
@@ -2666,10 +2684,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.435,
-          "to": 0.435,
-          "relative_change": 0
+          "to": 0.445,
+          "relative_change": 0.023
         },
-        "fetched_at": "2026-11-28T06:56:44.362Z"
+        "fetched_at": "2026-11-28T16:06:28.779Z"
       }
     },
     {
@@ -3006,9 +3024,9 @@
       "start": "2026-11-28T17:45:00.000Z",
       "coverage": 2,
       "p_market": {
-        "home": 0.8036,
-        "draw": 0.1229,
-        "away": 0.0735
+        "home": 0.8236,
+        "draw": 0.103,
+        "away": 0.0734
       },
       "p_first": {
         "home": 0.8036,
@@ -3020,36 +3038,36 @@
           "key": "home",
           "label": "Match winner",
           "selection": "PSV",
-          "p_market": 0.8036,
-          "fair_odds": 1.24
+          "p_market": 0.8236,
+          "fair_odds": 1.21
         },
         {
           "key": "ah_home_-1.5",
           "label": "Handicap",
           "selection": "PSV -1.5",
-          "p_market": 0.615,
-          "fair_odds": 1.63
+          "p_market": 0.63,
+          "fair_odds": 1.59
         },
         {
           "key": "ah_away_+2.5",
           "label": "Handicap",
           "selection": "Go Ahead Eagles +2.5",
-          "p_market": 0.585,
-          "fair_odds": 1.71
+          "p_market": 0.57,
+          "fair_odds": 1.75
         },
         {
           "key": "ou_2.5_over",
           "label": "Total goals",
           "selection": "Over 2.5",
-          "p_market": 0.785,
-          "fair_odds": 1.27
+          "p_market": 0.795,
+          "fair_odds": 1.26
         },
         {
           "key": "ou_3.5_over",
           "label": "Total goals",
           "selection": "Over 3.5",
-          "p_market": 0.595,
-          "fair_odds": 1.68
+          "p_market": 0.605,
+          "fair_odds": 1.65
         },
         {
           "key": "ou_4.5_under",
@@ -3062,8 +3080,15 @@
           "key": "ou_5.5_under",
           "label": "Total goals",
           "selection": "Under 5.5",
-          "p_market": 0.775,
-          "fair_odds": 1.29
+          "p_market": 0.765,
+          "fair_odds": 1.31
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.595,
+          "fair_odds": 1.68
         }
       ],
       "legs_first": {
@@ -3073,7 +3098,8 @@
         "ou_2.5_over": 0.785,
         "ou_3.5_over": 0.595,
         "ou_4.5_under": 0.605,
-        "ou_5.5_under": 0.775
+        "ou_5.5_under": 0.775,
+        "btts_yes": 0.595
       },
       "data": {
         "odds": {
@@ -3081,9 +3107,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261128",
           "espn_match": "Go Ahead Eagles at PSV Eindhoven",
           "decimal": {
-            "home": 1.21,
-            "draw": 7.5,
-            "away": 10
+            "home": 1.19,
+            "draw": 8,
+            "away": 11
           },
           "opening": {
             "home": 1.21,
@@ -3091,20 +3117,21 @@
             "away": 8.5
           },
           "p_devig": {
-            "home": 0.78,
-            "draw": 0.126,
-            "away": 0.094
+            "home": 0.796,
+            "draw": 0.118,
+            "away": 0.086
           },
-          "total": 3.5
+          "total": 4.5
         },
         "move_24h": {
           "side": "home",
           "from": 0.795,
-          "to": 0.805,
-          "relative_change": 0.013
+          "to": 0.825,
+          "relative_change": 0.038
         },
-        "fetched_at": "2026-11-28T06:56:44.613Z"
-      }
+        "fetched_at": "2026-11-28T16:06:28.751Z"
+      },
+      "p_live_at": "2026-11-28T16:06:27.067Z"
     },
     {
       "id": "1469652",
@@ -3345,11 +3372,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.695,
-          "to": 0.685,
-          "relative_change": -0.014
+          "from": 0.685,
+          "to": 0.675,
+          "relative_change": -0.015
         },
-        "fetched_at": "2026-11-28T06:56:44.947Z"
+        "fetched_at": "2026-11-28T16:06:28.745Z"
       }
     },
     {
@@ -3691,9 +3718,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261128",
           "espn_match": "Waasland-Beveren at Royal Charleroi SC",
           "decimal": {
-            "home": 1.59,
-            "draw": 4.2,
-            "away": 5.25
+            "home": 1.67,
+            "draw": 4,
+            "away": 4.7
           },
           "opening": {
             "home": 1.53,
@@ -3701,19 +3728,19 @@
             "away": 5.25
           },
           "p_devig": {
-            "home": 0.595,
-            "draw": 0.225,
-            "away": 0.18
+            "home": 0.565,
+            "draw": 0.235,
+            "away": 0.2
           },
           "total": 2.5
         },
         "move_24h": {
           "side": "home",
-          "from": 0.64,
-          "to": 0.6,
-          "relative_change": -0.063
+          "from": 0.61,
+          "to": 0.575,
+          "relative_change": -0.057
         },
-        "fetched_at": "2026-11-28T06:56:45.505Z"
+        "fetched_at": "2026-11-28T16:06:28.977Z"
       }
     },
     {
@@ -3950,10 +3977,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.57,
-          "to": 0.555,
-          "relative_change": -0.026
+          "to": 0.52,
+          "relative_change": -0.088
         },
-        "fetched_at": "2026-11-28T06:56:45.847Z"
+        "fetched_at": "2026-11-28T16:06:28.997Z"
       }
     },
     {
@@ -4154,11 +4181,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.55,
-          "to": 0.53,
-          "relative_change": -0.036
+          "from": 0.53,
+          "to": 0.51,
+          "relative_change": -0.038
         },
-        "fetched_at": "2026-11-28T06:56:46.123Z"
+        "fetched_at": "2026-11-28T16:06:28.975Z"
       }
     },
     {
@@ -4429,9 +4456,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261128",
           "espn_match": "Sparta Rotterdam at SC Cambuur",
           "decimal": {
-            "home": 2.05,
-            "draw": 4,
-            "away": 3.15
+            "home": 1.87,
+            "draw": 4.1,
+            "away": 3.5
           },
           "opening": {
             "home": 2.25,
@@ -4439,19 +4466,19 @@
             "away": 2.75
           },
           "p_devig": {
-            "home": 0.462,
-            "draw": 0.237,
-            "away": 0.301
+            "home": 0.502,
+            "draw": 0.229,
+            "away": 0.268
           },
           "total": 3.5
         },
         "move_24h": {
           "side": "home",
           "from": 0.46,
-          "to": 0.455,
-          "relative_change": -0.011
+          "to": 0.515,
+          "relative_change": 0.12
         },
-        "fetched_at": "2026-11-28T06:56:46.376Z"
+        "fetched_at": "2026-11-28T16:06:29.085Z"
       }
     },
     {
@@ -4539,9 +4566,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261128",
           "espn_match": "KV Mechelen at Cercle Brugge KSV",
           "decimal": {
-            "home": 2,
-            "draw": 3.6,
-            "away": 3.55
+            "home": 2.1,
+            "draw": 3.45,
+            "away": 3.4
           },
           "opening": {
             "home": 1.91,
@@ -4549,19 +4576,19 @@
             "away": 3.55
           },
           "p_devig": {
-            "home": 0.472,
-            "draw": 0.262,
-            "away": 0.266
+            "home": 0.449,
+            "draw": 0.273,
+            "away": 0.277
           },
           "total": 2.5
         },
         "move_24h": {
           "side": "home",
-          "from": 0.495,
-          "to": 0.485,
-          "relative_change": -0.02
+          "from": 0.49,
+          "to": 0.445,
+          "relative_change": -0.092
         },
-        "fetched_at": "2026-11-28T06:56:46.419Z"
+        "fetched_at": "2026-11-28T16:06:29.288Z"
       }
     },
     {
@@ -4877,8 +4904,8 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261128",
           "espn_match": "Zulte-Waregem at Lommel SK",
           "decimal": {
-            "home": 2.9,
-            "draw": 3.65,
+            "home": 2.95,
+            "draw": 3.6,
             "away": 2.25
           },
           "opening": {
@@ -4887,19 +4914,19 @@
             "away": 2.4
           },
           "p_devig": {
-            "home": 0.324,
-            "draw": 0.258,
-            "away": 0.418
+            "home": 0.319,
+            "draw": 0.262,
+            "away": 0.419
           },
           "total": 2.5
         },
         "move_24h": {
           "side": "away",
-          "from": 0.385,
-          "to": 0.425,
-          "relative_change": 0.104
+          "from": 0.395,
+          "to": 0.435,
+          "relative_change": 0.101
         },
-        "fetched_at": "2026-11-28T06:56:46.600Z"
+        "fetched_at": "2026-11-28T16:06:29.387Z"
       }
     },
     {
@@ -4993,7 +5020,7 @@
           "to": 0.355,
           "relative_change": -0.027
         },
-        "fetched_at": "2026-11-28T06:56:46.609Z"
+        "fetched_at": "2026-11-28T16:06:29.269Z"
       }
     },
     {
