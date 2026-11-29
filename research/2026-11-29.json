@@ -1,0 +1,850 @@
+{
+  "date": "2026-11-29",
+  "researched_at": "2026-11-29T07:01:58Z",
+  "summary": "Sunday: 19 of 62 games researched (La Liga, Serie A, Premier League, Süper Lig, Eredivisie, Belgian Pro League, NFL, NHL, DEL and two CS2 series at the Singapore Major). Six kept at medium: Barcelona at Deportivo (DraftKings and Ladbrokes agree; Barcelona top with 12 wins from 13), Roma v Monza (bet365, Snai and DraftKings agree; Monza have never scored at the Olimpico in Serie A; rotation after PSG is the risk), the Commanders at Arizona (Cardinals start 40-year-old Josh Johnson; DraftKings and Fanatics agree), the Bengals v the Saints, the Texans v the Ravens (Lamar Jackson and Huntley on IR; BetOnline agrees) and the Giants at the Colts. Excluded: Mannheim v Augsburg (goalies, schedule and an overtime-inclusive price could not be verified). Rated low: Fenerbahçe (blunt attack after a Champions League away game), Brighton (Mitoma out, Costinha suspended, Europe on Thursday), Union v Gent (draw-heavy fixture, both played in Europe), AZ at PEC (Prague trip, no clean sheet in 6), Başakşehir at Eyüpspor, the Vikings (unexplained line move, Cousins's first start), the Jets at Miami, the Wild at Chicago, Nürnberg and Eisbären Berlin (goalies unconfirmed, regulation-only prices), FUT v Astralis and Imperial v PARIVISION (no second price). Skipped: the Bruins and Team Yandex after moves against them, Standard v Club Brugge after a DraftKings drift, and the 08:00 UTC CS2 series (too soon to research). The slip is three medium legs at about 1.85, in the usual range: about 47% to land, still negative expected value.",
+  "games": [
+    {
+      "id": "1348796",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.19,
+        "draw": 0,
+        "away": 0.81
+      },
+      "checks": {
+        "team_news": "No Saints QB or key injury found that explains the line move. Saints (SI and BeatLine, pre-final report): TE Juwan Johnson out, TE Noah Fant questionable (calf), OT Asim Richards doubtful, LB Pete Werner, C Erik McCoy, CB Martin Emerson Jr. and OT Talliese Fuaga questionable. Bengals: WR Tee Higgins questionable (hamstring, missed Friday practice, Zac Taylor expects him to play), CB Amik Robertson out, G Dalton Risner out or questionable (sources differ), several players on IR (Tunsil, Payne, Iosivas and others). Official Friday designations were not retrieved from the clubs or NFL.com, so statuses are from previews.",
+        "lineups": "Starters per previews: Joe Burrow (CIN; 28-of-40, 300 yards, 2 TDs in the 22-20 loss at Washington) and Tyler Shough (NO; 25-of-42, 222 yards in the 21-13 loss to Chicago). Derek Carr has retired, so Shough is the Saints starter and no QB change explains the line. Inactives come 90 minutes before kickoff.",
+        "rotation": "Both teams played last week (CIN Monday 24 Nov at Washington, a short turnaround; NO Sunday 22 Nov v Chicago, more rest). No bye or long travel. The Bengals' short week is a small negative.",
+        "motivation": "Bengals 7-3, 3rd in the AFC and in the playoff race. Saints 3-7, 13th in the NFC and out of contention. Not a rivalry. No coaching change found at either club.",
+        "form": "Bengals lost 22-20 at Washington on 24 Nov; Burrow leads the league with 3,095 passing yards and 29 TDs (SI); 4-2 ATS in their last six. Saints lost 21-13 to Chicago, 2-6 ATS in their last eight. No full 6-10 game log with points found.",
+        "h2h": "No recent meetings found in 2026 previews; SI notes the Bengals are 4-1 ATS in the last five meetings. Matchup: Burrow against a thin Saints secondary, and a Saints offensive line expected to struggle against a top-10 Bengals pass rush (SI).",
+        "odds": "DraftKings via ESPN (06:55 UTC): CIN -554 / NO +420, de-vigged about 81.5% / 18.5%, close to Polymarket's 82.5%. Spread CIN -9.5, total 47.5. Opened CIN -290 / NO +235, so the move since the open is toward the Bengals. An earlier SI DraftKings snapshot showed CIN -650 / NO +472 (about 86% de-vigged), a small later drift toward the Saints with no news found. No second book's current line was reachable (Action Network 403).",
+        "models": "No bookmaker-free model (FPI, nfelo, DVOA) found. BeatLine picks Bengals 24-20, a narrower margin than the market; SI's writer takes the Bengals -10.",
+        "venue_weather": "Paycor Stadium, Cincinnati (open air); the Bengals are the real home team. No usable forecast for Sunday 29 Nov was found in two searches, so weather is unverified."
+      },
+      "reason": "Polymarket 82.5% and the de-vigged DraftKings 81.5% agree within one point. The Saints are 3-7 with Shough starting and no QB or key injury explains the line; the move since the open is toward the Bengals. Shaded the Bengals to 81% for missing weather and official injury data, Higgins questionable, Tunsil and Payne on IR, and a short week after a Monday-night loss.",
+      "main_risk": "A thinned Bengals offense (Higgins hamstring, Risner out, Tunsil on IR) on a short week stumbles as at Washington, with Shough keeping it close and the Saints stealing a late win or an overtime coin flip.",
+      "sources": [
+        "https://www.si.com/betting/saints-vs-bengals-prediction-odds-spread-injuries-trends-for-nfl-week-12-2026",
+        "https://www.beatlinesports.com/2026/11/24/beatline-nfl-no-at-cin-2026-11-29/",
+        "https://www.actionnetwork.com/nfl-game/saints-bengals-score-odds-november-29-2026/290997",
+        "https://sports.yahoo.com/nfl/articles/saints-offensive-linemen-back-practice-002248940.html",
+        "https://wgno.com/sports/saints-get-some-offensive-linemen-back-at-practice-as-they-prepare-for-chase-burrow-and-the-bengals/",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261129"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1437974",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.8,
+        "draw": 0.13,
+        "away": 0.07
+      },
+      "checks": {
+        "team_news": "Roma: Pellegrini out and Rensch out (left adductor, reported 24 Nov). Balerdi had an ankle problem against Parma and is expected to be available; Ghilardi's condition unresolved (TMW, Virgilio, Agimeg). Soulé looks tired and Mora is favoured. Monza: Folorunsho, Maye and Ngonge expected out, Ciurria out of the rotation, Akinsanmiro doubtful with a knock (Juric hopes to have him). Juric's 27 Nov press conference gave no other injury news. Gasperini did not hold a pre-match press conference (Retesport).",
+        "lineups": "No confirmed XIs yet. Roma 3-4-2-1: Svilar; Ghilardi or Mancini, Ndicka, Hermoso; Lulli, Cristante, Koné, Wesley or Molina; Dybala, Mora; Malen. TMW, Virgilio, DirettaFanta and Agimeg broadly agree on the spine; the defensive right side and left wing-back differ. Monza 3-4-2-1 or 3-5-2 with Varela up front; sources agree Juric will mostly keep the XI that beat Fiorentina 3-0.",
+        "rotation": "Roma drew 2-2 at PSG in the Champions League midweek (Malen scored, Dybala on the bench), after a 5-1 league win at Parma. Next: Bologna away on 6 Dec, Lazio on 13 Dec (Virgilio calendar). Projected changes from PSG are mixed: DirettaFanta says 5-6 new starters and Romagiallorossa up to half the team, while TMW and Virgilio show Dybala, Mora and Malen starting. A projection, not confirmed: if the XI carries 5+ changes, treat it as an exclusion trigger at the pre-kickoff check.",
+        "motivation": "Agimeg: Roma 2nd on 30 points after 12, unbeaten; Monza 14th on 10 points, just out of the drop zone. Roma want to keep pace in the title race. Not a derby. Juric (appointed June 2026) is a former Roma coach; Gasperini in charge since 2025. No coach change in the last 7 days.",
+        "form": "Roma: unbeaten in Serie A, four straight league wins, 36 goals in 12, home 5W 1D (17 scored, 5 conceded), scored in all six home games, 6 clean sheets in 12. Monza: a 3-0 win over Fiorentina on Monday ended a four-match losing run; 1 point from 6 away games, 16 conceded away; Over 3.5 in 4 of their last 6 away games. Varela has 11 goals in 11 Serie A games. No xG found.",
+        "h2h": "Nine meetings: Roma 6 wins, Monza 1 (Coppa Italia), 2 draws. Monza have never beaten Roma in Serie A and never scored in a Serie A away game in Rome. Last meeting finished 4-0 to Roma (TMW). Draws are rare in this fixture.",
+        "odds": "DraftKings 1.18 / 7.0 / 11.0, opened 1.21 / 6.0 / 9.0, so the favourite shortened; de-vigged 78.4 / 13.2 / 8.4. Italian books (Tuttosport, Agimeg): Roma 1.18 (bet365), 1.19 (Snai), 1.20-1.21, draw 6.60-7.75, Monza 10-13.25, de-vigged roughly 79-81% Roma. Polymarket 82.4%, within 5 points. Over 2.5 at 1.29-1.33. No Stake or Rainbet pages read.",
+        "models": "No bookmaker-free model (Opta Analyst, ClubElo, Forebet) found for this fixture.",
+        "venue_weather": "Stadio Olimpico, Rome, Sunday 29 Nov, 18:00 local (17:00 UTC), Roma's normal home ground. Referee Collu. No weather or pitch problem found; no dedicated forecast found."
+      },
+      "reason": "Started from the market (Polymarket 82.4%, bookmakers 79-81%) and trimmed Roma to 80% with the draw at 13% for rotation risk after PSG. For Roma: unbeaten league run, 5W 1D at home, Monza have never scored at the Olimpico or beaten Roma in Serie A, and Monza have 1 point from 6 away games; the line moved toward Roma. Against: Monza's recent 3-0 win and Varela's form. Medium, not high, because lineups are unconfirmed and no model was found. Views: under 5.5 goals and Monza +3.5 fit the main risk of a narrow Roma win.",
+      "main_risk": "Gasperini rotates after PSG, Roma are sluggish, and Monza's in-form Varela scores for a draw or a 1-0 / 2-1 Roma win, which would fail the larger handicaps.",
+      "sources": [
+        "https://www.tuttomercatoweb.com/probabili-formazioni/roma-monza-probabili-formazioni-varela-sfida-malen-dybala-mora-trequarti-2298097",
+        "https://www.direttafanta.com/gasperini-prepara-il-turnover-per-il-ritorno-di-juric-da-avversario-allolimpico-le-probabili-di-roma-monza/",
+        "https://www.virgilio.it/sport/roma-monza-probabili-formazioni-gasperini-due-dubbi-juric-cambia-attacco-981988",
+        "https://www.agimeg.it/roma-monza-serie-a-2026-pronostico/",
+        "https://www.tuttosport.com/news/scommesse/2026/11/28-152879155/pronostico_roma-monza_show_all_olimpico_malen_contro_varela",
+        "https://www.tuttomercatoweb.com/scommesse/pronostici/pronostico-roma-monza-2297854",
+        "https://primamonza.it/sport/monza-roma/",
+        "https://www.calciomercato.it/2026/11/27/monza-juric-esalta-la-roma-e-gasperini-e-la-principale-candidata-per-lo-scudetto/",
+        "https://retesport.it/news/roma-monza-gasperini-non-parlera-in-conferenza-stampa",
+        "https://sport.virgilio.it/prossime-partite-calendario-roma/"
+      ],
+      "views": {
+        "ou_5.5_under": 0.82,
+        "ah_away_+3.5": 0.75
+      },
+      "prices": []
+    },
+    {
+      "id": "1437509",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.08,
+        "draw": 0.125,
+        "away": 0.795
+      },
+      "checks": {
+        "team_news": "Barcelona: Roony Bardghji (knee), Xavi Espart (ankle) and Fermín López (suspended) out; Balde not in the squad list; Rodri and Christensen reported cleared and in Flick's 22-man list (Sports Mole still had them doubtful, livescore injured, so sources conflict); Yamal had a minor ankle knock, missed the Baku trip as a precaution and is expected back; Bernal and Abdelkarim doubts. Deportivo: nothing confirmed out; Bright Ede (hamstring) and Eddahchouri (wrist) doubtful; Aubameyang back from a meniscus injury. Flick's 27/28 Nov press conference text not found.",
+        "lineups": "Not confirmed. Sports Mole, Yahoo and Khel Now agree on the Barcelona shape (Joan García; E. García, Cubarsí, Martín, Cancelo; Pedri with Bernal or De Jong; Yamal, Olmo, Gordon; Raphinha), a strong side rather than a heavily rotated one. Deportivo predicted 4-4-2 or 5-3-2 with Román in goal and Aubameyang up front.",
+        "rotation": "Barcelona won 4-1 at Sabah in Baku on Wed 25 Nov (travel but a comfortable game). Next they host Atlético on Wed 2 Dec, then Man City. No source reports a heavily rotated XI and the squad list has the key players, so the 5+ changes exclusion does not apply. Deportivo's last league game was a 3-1 loss at Alavés; no midweek game found.",
+        "motivation": "LaLiga table: Barcelona 1st on 36 pts (12W 0D 1L, GD +36); Deportivo 12th on 15 pts (3W 6D 4L), three points above the drop zone. Not a derby. Deportivo manager Antonio Hidalgo; no manager change at either club in the last 7 days.",
+        "form": "Barcelona: five straight wins in all competitions (3-0 Aston Villa, 4-1 Sabah, 6-1 Alavés, 2-1 Atlético, 3-2 Villarreal); 51 scored and 15 conceded in 13 league games. Deportivo last five: 0-1 at Atlético, 3-0 Auriense (Copa), 2-1 Osasuna, 0-0 Espanyol, 1-3 at Alavés; 6 draws in 13 league games, 16 goals scored; 1 home loss in 6 (livescore).",
+        "h2h": "105 meetings: Barcelona 63 wins, Deportivo 22, draws 20 (about 19%); none of the last five meetings was a draw (Khel Now). Since 2011: 13 Barcelona wins, 5 draws, 1 loss (fcbarcelona.es).",
+        "odds": "DraftKings (ESPN, 06:55 UTC): Deportivo 11.0, draw 7.5, Barcelona 1.21; de-vigged about 8.7 / 12.7 / 78.7 against Polymarket 7.3 / 11.3 / 81.4 (2.7 points on Barcelona). Opened Deportivo +700 / Barcelona -330, so the price moved toward Barcelona; Polymarket 24h +1.2%. Ladbrokes Barcelona 1/4 (1.25, raw 80%). bet365 Over 3.5 goals 4/6. A Stake snippet showed one unlabelled price that could not be tied to a market, so it was not used.",
+        "models": "SportsEdge model: Barcelona 73.1%, draw 13.9%, Deportivo 13.0% (a second listing gave 64.7 / 17.6 / 17.8, so inconsistent). Foresportia snippet had Deportivo 17.3% and draw 23%. No Opta or Forebet number found. Models sit below the market on Barcelona, hence the trim.",
+        "venue_weather": "Estadio ABANCA-Riazor, A Coruña, normal home venue; 16:15 local (15:15 UTC). AEMET hourly forecast 15:00-18:00: no rain, northerly wind 9-12 km/h, gusts to 23 km/h, about 15C. Barcelona travelled from Baku on Wednesday, four days of rest."
+      },
+      "reason": "Started from the market (Barcelona 81.4%, draw 11.3%) and trimmed Barcelona to 79.5% with the draw at 12.5%: DraftKings de-vigs to 78.7 / 12.7, and the SportsEdge model and Deportivo's 6 draws in 13 point to a higher draw. For Barcelona: 12-0-1 with +36 goal difference, a 4-1 win in Baku, a strong predicted XI, Yamal back, fine weather, and the price moved toward them since opening. Stage 1 passes. Medium because DraftKings and Ladbrokes agree with Polymarket within about 3 points, but the XI is not official and Atlético and Man City come next.",
+      "main_risk": "A draw or narrow win: Deportivo sit deep and have drawn 6 of 13, Barcelona may manage minutes before Atlético and Man City, Fermín is suspended and Yamal only just back.",
+      "sources": [
+        "https://www.fcbarcelona.es/es/partidos/141532/sabah-fc-barcelona-liga-de-campeones-2026-2027",
+        "https://www.fcbarcelona.es/es/partidos/138412/deportivo-de-la-coruna-fc-barcelona-la-liga-2026-2027",
+        "https://www.laliga.com/en-GB/laliga-easports/standing",
+        "https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/team-news/deportivo-vs-barcelona-injury-suspension-list-predicted-xis_609988.html",
+        "https://khelnow.com/football/deportivo-la-coruna-vs-barcelona-preview-laliga-202611",
+        "https://www.livescore.com/en/news/football/laliga/deportivo-vs-barcelona-la-liga-preview-predictions-team-news-and-tv-info-everything-barca/",
+        "https://sports.yahoo.com/soccer/articles/deportivo-coruna-vs-barcelona-match-041600561.html",
+        "https://sportsedge.dedyn.io/la-liga/match/deportivo-vs-barcelona",
+        "https://www.aemet.es/en/eltiempo/prediccion/municipios/horas/tabla/coruna-a-id15030",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261129"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1348807",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.28,
+        "draw": 0.0,
+        "away": 0.72
+      },
+      "checks": {
+        "team_news": "Vikings Friday report (vikings.com): WR Jordan Addison, LT Christian Darrisaw and CB Isaiah Rodgers out; S Harrison Smith (thigh) and LB Blake Cashman (back) questionable; QB Kyler Murray (hamstring) full on Friday with no designation. Falcons (atlantafalcons.com): OL Matthew Bergeron, CB Billy Bowman Jr., WRs Zachariah Branch and Jahan Dotson, S DeMarcco Hellams out. The vikings.com page shows no practice dates, so it is not independently confirmed as this week's report.",
+        "lineups": "Yahoo Sports (28 Nov): Michael Penix Jr. starts for Atlanta; Kirk Cousins starts for Minnesota with Murray likely the backup (per ESPN's Kevin Seifert). Willmar Radio (27 Nov) confirms Cousins's home debut in his second Vikings stint. No official depth chart or inactives yet.",
+        "rotation": "No short week or bye found; normal Sunday 18:00 UTC kickoff at home for Minnesota. Previous opponents and results not found.",
+        "motivation": "Vikings 7-3, Falcons 3-7 (search summaries), so Minnesota have more to play for. Full standings not checked; no derby or coaching-change news.",
+        "form": "Not verified: no last 6-10 game results or points found, only records.",
+        "h2h": "No relevant recent head-to-head found.",
+        "odds": "DraftKings (ESPN, 06:55 UTC): MIN -300 / ATL +245, de-vigged about 72.1%; opened -218 / +180 (about 65%). Polymarket 74.5%. VegasInsider: spread opened MIN -4.5, now -6.5 (FanDuel and Hard Rock -7), total 43.5 to 41.5. TeamRankings: MIN by 6.5, implied totals 24.0 v 17.5. No second-book moneyline found, and the reason for the move from -218 to -300 was not found.",
+        "models": "TeamRankings model paywalled; no FPI, nfelo or DVOA figure found.",
+        "venue_weather": "U.S. Bank Stadium, Minneapolis (indoors). Minnesota are the real home team; Polymarket lists the Falcons first."
+      },
+      "reason": "Penix starts for Atlanta and, per Yahoo, Cousins for Minnesota. Minnesota are a 6.5-point home favourite indoors; DraftKings de-vigs to 72.1% against Polymarket's 74.5%. Trimmed to 72% because the line move to -300 is unexplained, Cousins is making his first Vikings start this season, Addison and Darrisaw are out, and no independent moneyline confirms the price, so low.",
+      "main_risk": "A close, low-total game in which Cousins and a thin Vikings offense (Addison out) let a 3-7 Falcons side win late.",
+      "sources": [
+        "https://www.vikings.com/team/injury-report/",
+        "https://www.atlantafalcons.com/team/injury-report/",
+        "https://www.vegasinsider.com/nfl/odds/las-vegas/",
+        "https://www.teamrankings.com/nfl/matchup/falcons-vikings-week-12-2026",
+        "https://sports.yahoo.com/nfl/articles/vikings-major-quarterback-news-falcons-215220190.html",
+        "https://sports.yahoo.com/nfl/articles/vikings-drop-major-kyler-murray-211313573.html",
+        "https://www.willmarradio.com/sports/vikings-continue-preparations-for-falcons-sunday/article_81d64fd4-66b8-478d-bd8e-ea52cc32b829.html"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1348799",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.285,
+        "draw": 0.0,
+        "away": 0.715
+      },
+      "checks": {
+        "team_news": "The line move is explained by the Ravens QB situation: Lamar Jackson and Tyler Huntley are both on injured reserve (WTOP/AP, TheRx, SI); Athlon reports Jackson's absence has cost Baltimore six straight games. Friday (27 Nov) report per TheRx: Ravens OUT RG Ioane, DT Madubuike, S Hawkins; Henry (concussion), Flowers, Bateman and Awuzie full practice. Texans OUT DE Danielle Hunter, WR Boutte, TE Jordan, OL Rutledge; LB Hummel questionable; Marvin Harrison Jr. (hamstring), Woody Marks (concussion) full practice. SI's designations differ slightly (earlier snapshot). The official NFL report itself was not found.",
+        "lineups": "Several sources agree: Jacoby Brissett starts for Baltimore (acquired 6 Nov; two starts, both losses) and C.J. Stroud for Houston (2,656 yds, 22 TD, 4 INT). Inactives due about 90 minutes before kickoff; Henry expected to play (AP).",
+        "rotation": "Baltimore last played 22 Nov (L 33-35 at Carolina), a normal week. Houston last played Thu 19 Nov (W 26-3 v Indianapolis), extra rest, at home.",
+        "motivation": "Ravens 4-7 on a six-game losing streak. Texans 4-6 after an 0-4 start, still in the AFC race. Both have something to play for. Coaches Jesse Minter (Baltimore) and DeMeco Ryans (Houston); no coaching change in the last 7 days found.",
+        "form": "Houston: 0-4 start, then wins at Tennessee and Jacksonville; 1-4 at home; winning margins of 24, 3, 22 and 23. Baltimore: six straight losses, 2-3 on the road; the offense scored 33 and 35 in the last two games while the defense gives up points.",
+        "h2h": "Ravens lead the series 13-3, but Houston won the last meeting 44-10 on 5 Oct 2025 in Baltimore (Jackson also out).",
+        "odds": "DraftKings (ESPN, 07:00 UTC): Texans 1.30 / Ravens 3.65, de-vigged 73.7 / 26.3, spread -6.5, total 47.5; opened near pick'em, a large move explained by the QB news. SI (DraftKings-based) -310 / +251; BetOnline (28 Nov, via TheRx) -310 / +252, spread -7, de-vigged about 72.7% Houston; CitrixNews -295 / +267. All agree with Polymarket's 73.5% within about 1 point.",
+        "models": "No ESPN FPI, nfelo or DVOA figure found. SportsLine (via CitrixNews) projects 54 total points; no win probability.",
+        "venue_weather": "NRG Stadium, Houston (retractable roof); Houston is the real home team (Polymarket lists Baltimore first). No roof status or weather factor reported."
+      },
+      "reason": "Polymarket 73.5% is matched by DraftKings (73.7%), BetOnline (72.7%) and other -295 to -310 moneylines. The move is explained: Jackson and Huntley are on IR and Brissett starts. Shaded Houston to 71.5% because they are only 1-4 at home, Hunter is out, they are thin at WR and TE, and Baltimore's offense has scored in the 30s lately.",
+      "main_risk": "Houston win by less than expected or lose: Brissett and a healthy Henry keep Baltimore's offense scoring while Houston's pass rush misses Hunter, in a game with a 47.5 total; Houston are 1-4 at home.",
+      "sources": [
+        "https://wtop.com/baltimore-ravens/2026/11/ryans-says-texans-are-focused-on-winning-each-week-as-ravens-limp-in-on-6-game-skid-without-jackson/",
+        "https://www.si.com/betting/ravens-vs-texans-prediction-odds-spread-injuries-trends-for-nfl-week-12-01m85jp47wh1",
+        "https://www.therx.com/nfl/ravens-vs-texans-prediction-week-12-2026/56347/",
+        "https://citrixnews.cz/article/ravens-vs-texans-prediction-odds-time-2026-nfl-week-12-picks-by-proven-model",
+        "https://athlonsports.com/nfl/ravens-lamar-jackson-absence-six-game-losing-streak-texans",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261129"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1348822",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.72,
+        "draw": 0.0,
+        "away": 0.28
+      },
+      "checks": {
+        "team_news": "Friday 27 Nov reports (Arizona Sports, Yahoo): Cardinals QB Carson Beck (back spasms) OUT, OL Jon Gaines II (ankle) OUT, DL Zach Carter on IR, TE Hunter Long, LB Karson Sharar and LB Cody Simon questionable. Commanders CB Amik Robertson (ankle) OUT; Burks (foot) and Omenihu (ribs) full on Friday; QB Jayden Daniels (elbow/hand) full all week with no designation. Commanders' official PDF not found; designations from press summaries.",
+        "lineups": "Cardinals coach Mike LaFleur confirmed on Friday (ESPN, NBC Sports, Yahoo) that 40-year-old Josh Johnson (2-10 as a starter) starts again with Beck out. Daniels expected to start for Washington (full practice, no designation). Inactives due about 90 minutes before the 21:25 UTC kickoff.",
+        "rotation": "Washington last played Monday 23 Nov (22-20 home win over Cincinnati), 6 days' rest, then a trip west. Arizona last played Sunday 22 Nov (34-7 loss at Kansas City), 7 days' rest. Arizona fired defensive coordinator Nick Rallis this week (a coordinator, not the head coach).",
+        "motivation": "Cardinals 3-8 with three straight losses (16 points combined, average margin about 23). Commanders 4-5-1, two straight wins, chasing the NFC playoff race. Not a rivalry. No head-coach change in the last 7 days at either club.",
+        "form": "Commanders beat Cincinnati 22-20 on MNF and are 3-1 in their last four, with a strong defense (Yahoo). Cardinals lost 34-7 at KC, three straight blowout losses, and allowed 30+ points in eight of 11 games. No full score list found.",
+        "h2h": "Cardinals have lost four straight to Washington (ESPN-derived summary), including Sep 2024 in Glendale.",
+        "odds": "DraftKings (ESPN, 07:00 UTC): Commanders -326 / Cardinals +265, de-vigged 73.6 / 26.4; opened -218 / +180, moved toward Washington. Fanatics (27 Nov) -350 / +275, de-vigged about 74.5 / 25.5. Polymarket 73.5%, so independent prices agree within about 1 point. VegasInsider: spread opened WSH -4.5, now -6.5 to -7; total fell from 47.5 to 41.5. The move is explained by Beck out, Johnson starting and Arizona's collapse.",
+        "models": "No bookmaker-free model (FPI, nfelo, DVOA) found.",
+        "venue_weather": "State Farm Stadium, Glendale AZ (retractable roof); the Cardinals are the real home team (Polymarket lists Washington first). 2:25 pm local; coast-to-coast trip on 6 days' rest for Washington."
+      },
+      "reason": "Started from Polymarket 73.5% and shaded to 72% for the 60-75% favourite record and some doubt over Daniels' elbow and Washington's inconsistency (4-5-1). Arizona start a 40-year-old backup after Beck was ruled out, have lost three straight heavily and just fired their DC; DraftKings and Fanatics de-vig to 74-75%. The line move is explained by news.",
+      "main_risk": "A low-scoring, turnover-driven game (total 41.5) in which Washington's offense stalls and Arizona's veteran backup avoids mistakes, decided by one score.",
+      "sources": [
+        "https://www.vegasinsider.com/nfl/matchups/cardinals-vs-commanders/",
+        "https://arizonasports.com/arizona-cardinals-injury-report/cardinals-commanders-injury-report-carson-beck-ruled-out",
+        "https://betfanatics.com/blog/commanders-vs-cardinals-odds-spreads-and-lines",
+        "https://sports.yahoo.com/nfl/articles/commanders-vs-cardinals-friday-injury-210451879.html",
+        "https://sports.yahoo.com/nfl/articles/whoever-plays-qb-arizona-commanders-160000071.html",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-27/josh-johnson-to-start-vs-commanders",
+        "https://espn.com/nfl/story/_/id/50612845/cardinals-start-qb-johnson-again-beck-back-spasms-out"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1473513",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.71,
+        "draw": 0,
+        "away": 0.29
+      },
+      "checks": {
+        "team_news": "FUT: cmtry is on the Major roster but benched, with SunPayus playing (HLTV via Strafe/rg.org snippets). Astralis could not register cmtry because of the VRS roster rule, so Anton 'Anlelele' Huynh is on loan from Sashi as the fifth player. Expected Astralis five: phzy, Staehr, ryu, siuhy, Anlelele. No injury or illness news. HLTV and Liquipedia returned 403.",
+        "lineups": "Only pre-event roster reports; no confirmed starting five and no second lineup source. Astralis play with a loan stand-in.",
+        "rotation": "Both teams went 2-0 on Sat 28 Nov (FUT beat FlyQuest 13-10 and 100 Thieves 13-8; Astralis beat Imperial 13-9 and NAVI 13-11). Swiss round 3, 2-0 bracket; equal load.",
+        "motivation": "PGL Major Singapore 2026 Stage 2, tier-1, 16-team Swiss. The winner advances to Stage 3; the loser drops to the 2-1 bracket with another chance. No derby or coaching change found.",
+        "form": "Both 2-0 in Stage 2. Earlier in 2026 FUT beat Astralis 3-1 in the PGL Bucharest grand final and 2-0 at PGL Cluj-Napoca. FUT won PGL Bucharest 2026. No full last-8 series list found.",
+        "h2h": "FUT lead the recent meetings found: 3-1 in the Bucharest final, 2-0 at Cluj-Napoca; an undated listing shows Astralis winning one Bo3 2-1.",
+        "odds": "Only Polymarket (FUT 72.5%, up from 69.5% in 24h). No second independent book or odds page found (HLTV and esports.gg 403).",
+        "models": "HLTV ranking (16 Nov, via esports.ru): FUT 9th with 272 points. No dated Astralis November rank found (an undated table has 11th). Astralis qualified as Valve's 12th-ranked European team (2 Nov).",
+        "venue_weather": "LAN at the PGL Major in Singapore; best-of-three; 10:30 UTC. No patch or map-pool change found."
+      },
+      "reason": "Fixture verified: Major Stage 2 Swiss round 3, Bo3, LAN, tier-1. FUT rank higher, won the recent meetings, and Astralis play with a loan stand-in, which supports a FUT lean. With no independent price and no confirmed lineups, stay slightly below Polymarket's 72.5%; low because there is no second price.",
+      "main_risk": "Astralis win 2-1 on a close map pick, with the stand-in not hurting them as feared; their recent wins were tight.",
+      "sources": [
+        "https://fieldlevelmedia.com/esports/astralis-fut-g2-the-one-start-2-0-in-stage-2-at-pgl-major-singapore/",
+        "https://www.strafe.com/news/read/astralis-announce-cmtrys-replacement-for-singapore-major-2026/",
+        "https://rg.org/news/esports/astralis-anlelele-singapore-major-substitute-cmtry-vrs-report",
+        "https://esports.ru/counter-strike-2/news/furia-zanyali-pervoe-mesto-v-rejtinge-ot-hltv-16-11-2026/",
+        "https://www.hotspawn.com/counter-strike/news/fut-win-pgl-bucharest-2026",
+        "https://escorenews.com/en/csgo/pgl-cluj-napoca-2026/group-stage/astralis-vs-fut-esports-638202"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1473514",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.32,
+        "draw": 0.0,
+        "away": 0.68
+      },
+      "checks": {
+        "team_news": "Rosters per the Wikipedia Major page: PARIVISION FL1T, HObbit, Jame, xiELO, zweih; Imperial chelo, decenty, noway, saadzin, VINI with coach tacitus. No stand-in or injury news found for either side.",
+        "lineups": "No official lineups for the match yet. Both are listed with their usual rosters; only one lineup-type source found.",
+        "rotation": "Both teams are 0-2 in Stage 2 after two best-of-one losses each (PARIVISION lost 10-13 to NAVI and 14-16 to FlyQuest; Imperial lost 9-13 to Astralis and 14-16 to MIBR). Round 3 on 29 Nov, 10:30 UTC. Same schedule load for both.",
+        "motivation": "PGL Major Singapore 2026 Stage 2, Round 3, 0-2 v 0-2, best-of-three (Skinsmonkey). The loser is eliminated, so equal stakes and high variance. No derby.",
+        "form": "Both 0-2 in Stage 2 with narrow round differences. Stage 1: PARIVISION 3-1, Imperial 3-2. Fuller recent-series data and opponent levels were not found.",
+        "h2h": "No recent PARIVISION v Imperial meetings found.",
+        "odds": "No independent bookmaker or esports-odds price found (two searches plus event pages). Only Polymarket (PARIVISION 71.5%, -1.4% in 24h) is available, so there is no independent agreement.",
+        "models": "No current HLTV or Valve ranking found for either team for November 2026; the rating gap is unconfirmed.",
+        "venue_weather": "LAN in Singapore. Both travelled; no home edge. Patch and map-pool changes not checked."
+      },
+      "reason": "Fixture, stage and Bo3 format verified. Both teams are 0-2 with elimination at stake, rosters appear intact, and no independent price or ranking was found. Shaded PARIVISION from 71.5% to 68% for elimination-Bo3 variance and the 60-70% favourite record. Low because there is no independent price.",
+      "main_risk": "Elimination Bo3 variance: PARIVISION, who just lost 14-16 to FlyQuest, drop the series to Imperial in a must-win.",
+      "sources": [
+        "https://skinsmonkey.com/blog/singapore-major-stage-2/",
+        "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-2-day-1-results",
+        "https://en.wikipedia.org/wiki/PGL_Major_Singapore_2026",
+        "https://insider-gaming.com/pgl-singapore-major-2026-stage-1-pickems-preview/",
+        "https://hawk.live/posts/valve-released-updated-cs2-team-rankings"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1302040",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1348805",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.67,
+        "draw": 0.0,
+        "away": 0.33
+      },
+      "checks": {
+        "team_news": "Dolphins QB Malik Willis is on IR (core muscle/groin) and DT Zach Sieler is out for the season. Other Dolphins out or questionable per previews: CB JuJu Brents, P Bradley Pinion, WR Jared Wayne out; S Jaylin Simpson and S Dante Trader Jr. questionable; RT Austin Jackson likely to play (Sun Sentinel via Yahoo, 27 Nov). Jets: Geno Smith healthy; WRs Isaiah Williams and Omar Cooper Jr. and LB Trevin Wallace questionable; DL Onyemata, Sweat and Phillips listed as questionable or IR depending on the source. Official Friday designations not found.",
+        "lineups": "Several previews: rookie Kyle McCord starts at QB for Miami (third straight start, 12-of-33 for 102 yards at Buffalo) and Geno Smith for the Jets. Inactives come about 90 minutes before kickoff.",
+        "rotation": "No short week or bye for either side. The Jets (3-8) beat the Chargers 27-24 last week to end a five-game slide. Miami (1-9) has lost four straight.",
+        "motivation": "Both teams out of the playoff picture; draft position in play, but Jets coach Aaron Glenn said nobody 'can stomach just going out there and trying to lose.' No coach change in the last 7 days. AFC East divisional game, covered as a rematch rather than a fierce rivalry, so not excluded.",
+        "form": "Jets 3-8, lost five straight before beating LAC; 1-4 ATS in their last five. Dolphins 1-9 (0-4 at home), 9 points in two of their last three games. The Jets have lost their last 10 games at Hard Rock Stadium.",
+        "h2h": "Miami won 28-25 at MetLife on 25 Oct (with Willis). Miami have won 7 of the last 8 meetings. Low-scoring or one-score games expected.",
+        "odds": "DraftKings (ESPN, 07:00 UTC): Jets -275 / Dolphins +224, fair about 70.4%, matching Polymarket 70.5%. BetMGM (28 Nov) -235 / +200, fair about 67.8%, spread -5.5; Pick Dawgz -258 / +212, fair about 69.2%, total 39.5. The big swing from the early-season opener is explained by Willis's IR and McCord starting.",
+        "models": "No bookmaker-free model number found. Writers split: CBS and Wild.io pick the Jets; Winners and Whiners and The Sporting News pick Miami.",
+        "venue_weather": "Hard Rock Stadium, Miami Gardens; the Dolphins are the real home team (Polymarket lists the Jets first). Forecast about 79F, no rain, light wind (Yahoo, 28 Nov)."
+      },
+      "reason": "Polymarket 70.5% matches DraftKings (70.4%) and BetMGM/Pick Dawgz (68-69%), and the swing is explained by Miami's QB downgrade. Trimmed the Jets to 67% because they are 3-8 with a 1-4 ATS run, have lost 10 straight at Hard Rock, lost this matchup five weeks ago, and the official Friday designations were not seen; 60-70% favourites have underperformed, so low.",
+      "main_risk": "A low-scoring one-score game in which the Jets' offense stalls and Miami win late.",
+      "sources": [
+        "https://www.thefloridapress.com/news/jets-at-dolphins-preview-1-9-miami-turns-to-kyle-mccord-again-as-new-york-visits",
+        "https://winnersandwhiners.com/free-picks/nfl/new-york-jets-vs-miami-dolphins-picks-prediction-odds-and-line-movement-for-sunday-november-29-2026",
+        "https://pickdawgz.com/nfl-picks/jets-vs-dolphins-prediction-11-29-2026-todays-nfl-picks/",
+        "https://wild.io/blog/news/jets-vs-dolphins-prediction",
+        "https://www.miamidolphins.com/news/game-preview-miami-dolphins-vs-new-york-jets-x4346",
+        "https://particle.news/story/jets-favored-as-rookie-kyle-mccord-starts-for-dolphins-in-week-12-rematch",
+        "https://sports.yahoo.com/nfl/articles/game-time-fast-facts-odds-130400455.html",
+        "https://www.teamrankings.com/nfl/matchup/jets-dolphins-week-12-2026"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1473512",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1348803",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.68,
+        "draw": 0.0,
+        "away": 0.32
+      },
+      "checks": {
+        "team_news": "Giants' Friday report (giants.com, 27 Nov): no QB listed. Out: S Elijah Campbell (hamstring), DL Shelby Harris (illness). Questionable: CB Dru Phillips (neck). Limited: OLB Abdul Carter. Colts out: TE Mallory, RB McGowan, DT Tillery, OT Travis, CB Charvarius Ward; TE Ogletree questionable; Sauce Gardner and OT Raimann full. No QB on either report. Jaxson Dart is on IR (season over).",
+        "lineups": "Giants: J.J. McCarthy starts (Fox Sports, Dimers, Field Level Media), 3-1 since replacing Jameis Winston. Colts: Anthony Richardson starts, after Daniel Jones was released on 20 Nov; Riley Leonard backup. Inactives due 90 minutes before kickoff.",
+        "rotation": "Giants beat Jacksonville 23-18 at home last week, normal week. Colts lost 26-3 at Houston on 19 Nov, a 10-day gap. The Colts are in teardown mode (traded Nelson, Downs and Buckner).",
+        "motivation": "Giants 6-3-1, ahead of Dallas in the NFC East with a live playoff race. Colts 3-8, out of contention; GM Chris Ballard fired in October, Steichen stays as head coach. No coaching change in the last 7 days found. Not a rivalry.",
+        "form": "Giants 6-3-1, 6-2 ATS in their last eight (GoldSheet), but gained only 238 yards against Jacksonville and Skattebo has five fumbles. Colts 3-8, scored 0 points over their last eight possessions against Houston, 29th against the run.",
+        "h2h": "GoldSheet: the Giants have covered the last three meetings. Last meeting found was 2024 Week 17, not informative with current QBs.",
+        "odds": "DraftKings (ESPN, 07:00 UTC): NYG -247 / IND +206, de-vigged about 68.6 / 31.4, within 1 point of Polymarket (69.5%). Dimers -239 / +233 (about 68%); Las Vegas Sports Betting -280. The ESPN 'opened Colts -135' is not supported: FanDuel's 23 Nov opener was already Colts +7, and WagerTalk/GoldSheet have the Giants opening -6.5, now -4.5 to -6, a slight drift toward the Colts; total fell from 44.5 to 41.5.",
+        "models": "Dimers model: Giants 68.7%, projected 23-18. TeamRankings Vegas-implied 23.5-18. No FPI, nfelo, DVOA or Elo found.",
+        "venue_weather": "Lucas Oil Stadium, Indianapolis (indoors); the Colts are the real home team (Polymarket lists the Giants first). 18:00 UTC."
+      },
+      "reason": "Polymarket, DraftKings (68.6%), Dimers (68-69%) and the spread all agree on about 68-70% for the Giants. Trimmed to 68% because the Giants' offense is weak (238 yards last game, fumble-prone Skattebo, McCarthy as third starter) and 60-70% favourites have underdelivered. There is no Colts QB injury behind a line swing; Richardson starting after Jones's release is priced in.",
+      "main_risk": "A low-scoring game decided by a turnover or special-teams play, with Richardson's mobility and Jonathan Taylor's running against a weak Giants offense.",
+      "sources": [
+        "https://www.giants.com/news/injury-report-statuses-for-giants-vs-colts",
+        "https://www.foxsports.com/nfl/week-12-new-york-giants-vs-indianapolis-colts-nov-29-2026-game-boxscore-11287",
+        "https://fieldlevelmedia.com/news/anthony-richardson-gets-another-shot-as-colts-host-giants/",
+        "https://www.wagertalk.com/news/nfl/giants-vs-colts-predictions-picks-and-odds-november-29-2026/",
+        "https://sports.yahoo.com/articles/colts-giants-opening-odds-fresh-011020533.html",
+        "https://www.dimers.com/nfl/predictions/2026_12_ind_nyg",
+        "https://www.teamrankings.com/nfl/matchup/giants-colts-week-12-2026"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1302039",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.675,
+        "draw": 0,
+        "away": 0.325
+      },
+      "checks": {
+        "team_news": "Injuries not found: the ESPN injuries page came back empty and searches returned older-season previews. A snippet mentioned Seth Jones out 3-4 weeks for Chicago, but its date was unclear and it was not used.",
+        "lineups": "DailyFaceoff (read today, nothing confirmed) lists Jesper Wallstedt for the Wild and Spencer Knight for the Blackhawks. No second lineup source and no line combinations.",
+        "rotation": "No back-to-back for either side: both played Fri 27 Nov (Minnesota lost 3-4 in a shootout to Colorado at home; Chicago beat the Rangers 2-1 at home) and had nothing on Sat 28. Minnesota also played on 23 and 25 Nov.",
+        "motivation": "Wild lead the Central at 18-4-6 (42 pts, GD +35). Blackhawks are last in the Central at 10-14-2 (22 pts, GD -29). Division opponent but not a fierce rivalry. Coaching changes not checked.",
+        "form": "Minnesota have lost their last two (3-4 to Utah, 3-4 SO to Colorado) and four of the last six, three in OT or a shootout. Chicago have won four straight (4-3 OT at Calgary, 6-3 at Vancouver, 3-1 at Seattle, 2-1 v Rangers) after a 4-13-1 start; 98 goals against in 26 games.",
+        "h2h": "Recent Wild-Blackhawks results this season not found. Style matchup not assessed.",
+        "odds": "One book only: DraftKings Wild 1.40 / Blackhawks 3.05, de-vigged Wild 68.5%, opened 1.42 / 2.95 (small move toward the Wild). Polymarket 69.5%, up 1.5% in 24h. No second book. Total 6.5.",
+        "models": "No MoneyPuck or Natural Stat Trick xG found. Points and goal difference (Hockey-Reference) favour the Wild heavily: +35 against -29.",
+        "venue_weather": "United Center, Chicago, a regular Blackhawks home game (the Wild are the real away team), 2:00 PM local (19:00 UTC). Indoor arena. Fixture verified on Hockey-Reference and ESPN."
+      },
+      "reason": "Started from the market at 69.5% and trimmed to 67.5%: the Wild are far better by record and goal difference, but have lost two straight while Chicago have won four straight, and NHL games often go to OT. Starters unconfirmed, injuries unverified, no independent second price, and 60-70% favourites have underperformed in our record, so low.",
+      "main_risk": "An overtime or shootout coin flip against a Chicago side that has won four straight, or a hot Knight in goal.",
+      "sources": [
+        "https://www.dailyfaceoff.com/starting-goalies/2026-11-29",
+        "https://www.hockey-reference.com/teams/MIN/2027_games.html",
+        "https://www.hockey-reference.com/teams/CHI/2027_games.html",
+        "https://www.hockey-reference.com/leagues/NHL_2027_standings.html",
+        "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261129"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1437216",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.61,
+        "draw": 0.23,
+        "away": 0.16
+      },
+      "checks": {
+        "team_news": "Brighton: Mitoma out (hamstring, Hürzeler confirmed), Costinha suspended after the red card at Hull, O'Riley a doubt (ankle) after Thursday's Conference League game, Yalcouye, Ferguson and Tzimas long-term out (Sussex Express, Read Newcastle, Sportsgambler). Newcastle: Joelinton out (thigh), Livramento returning from a two-month layoff and a late call (Jaissle press conference, 27 Nov, club site). No Newcastle suspensions found.",
+        "lineups": "No confirmed XIs. Sportsgambler: Brighton Verbruggen; Kadioglu, Vuskovic, Dunk, Boscagli; Andres, Gross; Gomez, Ayari, De Cuyper; Rutter. Newcastle Hornicek; Dedic, Thiaw, Burn, Hall; Ramsey, Miley; Elanga, Willock, Barnes; Osula. A WhoScored snippet also has both in 4-2-3-1 with Wieffer likely at right-back and Kostoulas up front. Shape agrees, names differ; Brighton's XI is less certain.",
+        "rotation": "Newcastle are not in Europe: last game 2-2 v Arsenal on 21 Nov (8 days' rest), next Man United on 2 Dec. Brighton played a Conference League game on Thu 26 Nov (4-0 v Craiova) after losing 2-0 at Hull, so some Brighton changes and fatigue are possible; no manager comment on changes found.",
+        "motivation": "Brighton 2nd on 22 points from 11 (26 scored, 9 conceded), unbeaten at home. Newcastle mid-table in poor form. Not a derby. Jaissle replaced Howe months ago; Hürzeler in charge at Brighton.",
+        "form": "Brighton last 5: W 4-0 Craiova, L 0-2 at Hull, W 2-0 Brentford, W 1-0 Getafe, W 1-0 at Man City. Newcastle last 5: D 2-2 Arsenal, D 1-1 at Fulham, L 0-1 Everton, L 1-3 at Everton (EFL Cup), W 2-0 at Crystal Palace. No xG found.",
+        "h2h": "Last 10 meetings: Brighton 4, Newcastle 3, 3 draws (Sportsgambler). Newcastle won the last meeting 3-1 at home in May 2026; Brighton won 2-1 at the Amex in Oct 2025 and are reported unbeaten in 8 at the Amex. Roughly 30% of meetings end level.",
+        "odds": "DraftKings 1.53 / 4.60 / 5.75, de-vigged 62.6/20.8/16.6; opened 1.54 / 4.30 / 5.25, favourite steady (24h +1.6%). BetMGM (Sportsgambler) -185 / +350 / +450, de-vigged about 61.6/21.1/17.3. Paddy Power (Racing Post) 8/15, 10/3, 9/2, de-vigged about 61.2/21.7/17.1. Polymarket 63% is 1-2 points above the books. No adverse drift.",
+        "models": "No bookmaker-free model found; Statz's 61% Brighton is not clearly independent of the market. WhoScored, Squawka and The Playoffs tip Brighton (opinion picks).",
+        "venue_weather": "Amex Stadium, normal home venue, 14:05 UTC (club fixture page, Read Newcastle). Referee Simon Hooper. A 25 Nov forecast had about 13C, no warnings. No pitch concern."
+      },
+      "reason": "Started from the market (63/21/16) and moved slightly against Brighton (61/23/16), in line with BetMGM and Paddy Power: Brighton lost at Hull, played Thursday in Europe and miss Mitoma, Costinha and possibly O'Riley, while Newcastle are rested and drew with Arsenal and Fulham. The draw stays under 25%. Low because there are no confirmed lineups or model, Brighton's rotation is unknown, and this is a 60-70% favourite.",
+      "main_risk": "A 1-1 or 0-0: a tired, depleted Brighton fail to break down a rested Newcastle.",
+      "sources": [
+        "https://www.brightonandhovealbion.com/fixtures-first-team-men",
+        "https://www.goal.com/en-gb/team/newcastle-united/fixtures-results/7vn2i2kd35zuetw6b38gw9jsz",
+        "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-livramento-on-his-way-back-ahead-of-brighton-battle",
+        "https://www.themag.co.uk/2026/11/matthias-jaissle-brighton-press-conference-key-points-here-newcastle-united/",
+        "https://readnewcastle.com/2026/11/28/brighton-newcastle-how-to-watch-tv-kick-off-time/",
+        "https://www.sportsgambler.com/betting-tips/football/brighton-vs-newcastle-prediction-lineups-odds-2026-11-29/",
+        "https://www.racingpost.com/sport/football-tips/premier-league/brighton-vs-newcastle-predictions-team-news-odds-betting-tips-bet-builder-aBN9n4g2bY1K/",
+        "https://statz.ai/news/19722092-brighton-vs-newcastle-predictions-betting-tips",
+        "https://www.whoscored.com/articles/-VAUlkMi30mgnFSI3EiI0A/show/cng111-20261129-brighton-vs-newcastle-prediction-1795932954",
+        "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brighton-injury-latest-fabian-hurzeler-issues-kaoru-mitoma-update-ahead-of-newcastle-9378322"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1473506",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1348838",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1437196",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1436783",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1437697",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1437218",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1437126",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1438981",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1437217",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1437662",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1438864",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1438303",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1436827",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1436557",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1437565",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1438919",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1437215",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1437236",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1438125",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1459139",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.775,
+        "draw": 0.155,
+        "away": 0.07
+      },
+      "checks": {
+        "team_news": "Fenerbahçe: Asensio and Aké out (Fotomaç, Sabah, 29 Nov); Oosterwolde unavailable after an operation. Skriniar and Semedo one yellow from suspension. Archie Brown back from a 3-match ban. Erzurumspor: no injury or suspension news found. Belözoğlu press-conference quotes not found, only training reports.",
+        "lineups": "Two predicted XIs read today (Sabah, Fotomaç) agree except at striker (Lukaku or Vedat Muriqi): Ederson; Semedo, Skriniar, Oppong, Brown; Kanté, İsmail; Greenwood, İrfan Can, Oğuz; Lukaku. Sabah's Erzurumspor XI also given. Nothing confirmed.",
+        "rotation": "Fenerbahçe won 1-0 at Shakhtar in Champions League matchday 5 midweek (Muriqi scored, Fotomaç). About 2-3 changes at most from that XI; no heavy rotation reported. Next is Başakşehir away. Erzurumspor lost 0-1 to Göztepe on 22 Nov.",
+        "motivation": "Galatasaray lead and Fenerbahçe are chasing; Erzurumspor 12th with 14 points from 12 (NTV). Not a derby. Belözoğlu appointed 3 Nov 2026 (NTV, KAP), 26 days ago; Erzurumspor coach Serkan Özbalta in place all autumn. Full table not retrieved.",
+        "form": "Erzurumspor (Fanatik): L 0-1 Göztepe, L 1-2 Rizespor, L 1-3 Çorum, W 3-1 at Gaziantep, W 2-0 Eyüpspor; three straight defeats. Fenerbahçe won 1-0 at Shakhtar, but Lukaku has 1 goal in 18 matches. Fenerbahçe's league results, goals and xG not found.",
+        "h2h": "Fotomaç: Fenerbahçe have won 3 of the last 4 league meetings and drew the other. Fenerbahçe beat Erzurumspor 5-0 in the Turkish Cup in Feb 2026 (Fanatik headline).",
+        "odds": "Polymarket 78.6 / 14.7 / 6.6. DraftKings 1.22 / 6.50 / 12.00, de-vigged 77.5 / 14.6 / 7.9; opened 1.25 / 5.75 / 9.00, so the home price shortened. OddsPortal (book not named) 1.25 / 6.50 / 12.00. Prices agree within about 1 point. 24h move -1.3%, below 3%.",
+        "models": "Not found (ClubElo 503, Forebet 403, Opta not reached).",
+        "venue_weather": "Kadıköy, Istanbul, 19:00 local (16:00 UTC), normal venue. wttr.in: about 9C, 30-42% chance of drizzle, NE wind about 33 km/h with gusts to 55 km/h."
+      },
+      "reason": "Polymarket and DraftKings agree within about 1 point. Shaded home down 1 point and draw up for a blunt attack (Lukaku 1 in 18), a midweek Champions League away game and a windy evening. Erzurumspor have lost three straight and Fenerbahçe have won 3 of the last 4 meetings. Low because the league table, Fenerbahçe's league form and any model were not found and the XI is unconfirmed.",
+      "main_risk": "A draw or narrow 1-0 after a midweek away Champions League game, with blunt strikers against a deep Erzurumspor in a windy game.",
+      "sources": [
+        "https://www.fotomac.com.tr/fenerbahce/2026/11/29/fenerbahcede-firsat-maci-emre-belozoglu-ilk-11ini-belirledi",
+        "https://www.fotomac.com.tr/fenerbahce/2026/11/28/fenerbahcede-forvette-kim-oynayacak-lukaku-ve-vedat-muric",
+        "https://www.sabah.com.tr/trend/galeri/spor/emre-belozoglundan-ilk-11-karari-fenerbahceerzurumspor-fk-maci-ne-zaman-saat-kacta-hangi-kanalda",
+        "https://www.aspor.com.tr/fenerbahce/2026/11/29/fenerbahcede-romelu-lukaku-krizi-bunu-kimse-beklemiyordu",
+        "https://www.ntv.com.tr/sporskor/galeri-fenerbahcede-emre-belozoglu-donemi-1749257",
+        "https://www.fanatik.com.tr/bb-ezurumspor",
+        "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/5/fc-shakhtar-donetsk-vs-fenerbahce-sk-istanbul/lineup",
+        "https://www.oddsportal.com/football/turkey/super-lig/",
+        "https://wttr.in/Istanbul?format=j1"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1464293",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.74,
+        "draw": 0.0,
+        "away": 0.26
+      },
+      "checks": {
+        "team_news": "No injury or suspension report found for either club for 29 Nov after two searches plus the Ice Tigers live ticker. A recent Frankfurt item says Adam Scheel extended to 2029 and mentions no injury. An older Nürnberg goalie/injury item is about a year old and treated as unknown.",
+        "lineups": "Starting goalies not confirmed; no lineup sources found. Frankfurt's No. 1 is Adam Scheel and he is likely in goal, unconfirmed. Nürnberg's goalie is unknown.",
+        "rotation": "Could not verify whether either team played on Fri 27 or Sat 28 Nov (Elite Prospects 403, no Friday result found). The Ice Tigers' pages list this game on Sun 29.11.2026 at 16:30 local. A back-to-back is unchecked.",
+        "motivation": "Sportschau table snapshot (approximate, oddly dated): Nürnberg 3rd with 41 pts after 21 games (GD +25), Frankfurt last (14th) with 17 pts after 20 games (GD -19). No derby. Nürnberg coach Mitch O'Keefe extended to 2027/28 (dpa); Frankfurt's Tom Pokel appointed Nov 2025. No coach change in the last 7 days found, but not confirmed from club pages this week.",
+        "form": "Season records only: Nürnberg 12 wins in 21, goals 75:50; Frankfurt 4 wins in 20, goals 41:60. Last 6-10 results and home/away splits not found.",
+        "h2h": "Last meeting 15 Mar 2026: Nürnberg won 4:3 away in Frankfurt (Ice Tigers report). A preview before that game had the recent head-to-head level at 5-5.",
+        "odds": "No two-way (incl. OT) price found. OddsPortal 3-way 1.60 / 5.50 / 5.10 (regulation), implied about 62.5 / 18 / 19.6; a rough split of the draw gives about 72-75% two-way, consistent with Polymarket 75%, but a 3-way price is not firm agreement. No second book. Polymarket flat in 24h.",
+        "models": "No bookmaker-free model. Points percentage: Nürnberg about 65%, Frankfurt about 28%; goal difference per game +1.2 v -0.95.",
+        "venue_weather": "Nürnberg at home: the Ice Tigers live ticker and the PSD Bank Nürnberg Arena event page list 29.11.2026, 16:30 local. Indoor; Frankfurt travel about 220 km."
+      },
+      "reason": "Nürnberg are 3rd with +25 goal difference at home to last-placed Frankfurt (-19), and the 3-way price converts to roughly 72-75% two-way, so stay near the market at 74%. Low because goalies are unconfirmed, a Friday game is unchecked, there is no independent two-way price, and 60-75% favourites have underperformed in our record.",
+      "main_risk": "An overtime/shootout coin flip in a one-goal game, or a hot Frankfurt goalie (Scheel), with Nürnberg possibly tired from an unverified Friday game.",
+      "sources": [
+        "https://liveticker.icetigers.de/",
+        "https://www.psd-nuernberg-arena.de/events/20261129-icetigers/",
+        "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189943/nuernberg-ice-tigers_loewen-frankfurt/blitztabelle",
+        "https://www.oddsportal.com/hockey/germany/del/",
+        "https://www.hessenschau.de/sport/eishockey/tom-pokel-ist-neuer-cheftrainer-der-loewen-frankfurt-v1,pokel-neuer-loewen-trainer-100.html",
+        "https://eishockeynews.de/artikel/loewen-lichtblick-verlaengert-stammtorhueter-scheel-bis-2029-in-frankfurt-1275590",
+        "https://icetigers.de/news/spielberichte/spielbericht-frankfurt-150326",
+        "https://www.abendzeitung-muenchen.de/sport/nuernberg-ice-tigers-verlaengern-mit-trainer-okeefe-bis-2028-art-1091672"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1464283",
+      "exclude": true,
+      "reason": "Could not verify enough to bet. OddsPortal lists Mannheim v Augsburg for 29 Nov, but the only price found is a 3-way regulation line (1.62 / 5.00 / 4.90, about 60% Mannheim before overtime), not an overtime-inclusive price. Two searches plus the sportschau and penny-del.org pages gave no goalies, no 27/28 Nov schedule, no current table and no coach-change check (penny-del.org schedule 404; the sportschau page was for a January 2027 game). Only confirmed that Dallas Eakins is listed as Mannheim coach and Bill Peters as Augsburg coach, on undated pages.",
+      "main_risk": "Unknown starting goalies and unverified rest, plus an overtime coin flip; independent agreement with the 72.5% price is not shown.",
+      "sources": [
+        "https://www.oddsportal.com/hockey/germany/del/",
+        "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12190087/adler-mannheim_augsburger-panther/blitztabelle",
+        "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12190087/adler-mannheim_augsburger-panther/spiel-kader",
+        "https://www.penny-del.org/spielplan"
+      ]
+    },
+    {
+      "id": "1464285",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.69,
+        "draw": 0.0,
+        "away": 0.31
+      },
+      "checks": {
+        "team_news": "No injury report found for either club today. Berlin goalie status unconfirmed: the 27 Nov goalie-problem report did not turn up in two searches; the Sportschau roster lists LaFontaine, Neffin and Neiße. Older undated items mention long-term defender injuries (Geibel, Dea). Bremerhaven list Gudlevskis, Hungerecker and Strasen, no injury news found.",
+        "lineups": "No confirmed or expected starting goalie found for either team; Sportschau shows only squad lists. Club pages and local press not reachable, so the goalie question is open.",
+        "rotation": "Both teams played on Fri 27 Nov (OddsPortal results): Berlin won 6-2 at Augsburg, Bremerhaven 3-1 at home v Schwenningen. Neither played Sat 28. Third game in six days for both, no rest edge.",
+        "motivation": "Sportschau table: Berlin 1st with 45 points from 20, Bremerhaven 6th with 32 from 20. Regular-season game, not a derby. Coaches Eric Dubois (Berlin, 2026/27 appointment, July dpa report) and Alexander Sulzer (Bremerhaven, second season). No coach change in the last 7 days found (two searches).",
+        "form": "Berlin last six: W 6-2 at Augsburg, W 7-1 Frankfurt, W 6-4 at Straubing, W 5-3 Ingolstadt, L 2-4 Schwenningen, L 3-4 SO at Wolfsburg. Bremerhaven last six: W 3-1 Schwenningen, L 3-4 OT at Ingolstadt, L 1-2 at Nürnberg, W 6-3 Mannheim, W 5-2 Augsburg, W 3-2 at Frankfurt (OddsPortal results, possibly truncated).",
+        "h2h": "No reliable 2026/27 head-to-head found; an undated snippet of a Bremerhaven 4-1 win in Berlin was not used.",
+        "odds": "OddsPortal 3-way regulation 1.71 / 5.00 / 4.75, de-vigged about 58.7 / 20.1 / 21.2; an assumed overtime split gives about 70-71% for Berlin, a derived figure rather than an independent two-way price. No two-way price found at Tipico, bwin or preview sites. Polymarket 24h move -0.7%.",
+        "models": "No bookmaker-free model. Table gap 13 points; Berlin's goal difference over the last six +14 v about +6.",
+        "venue_weather": "Berlin are the home team (Sportschau, OddsPortal); the arena name was not confirmed. Indoor. 14:00 local (13:00 UTC)."
+      },
+      "reason": "Started from Polymarket's 71% and shaded to 69%: goalie status unresolved, 60-70% favourites have underperformed, Bremerhaven are a solid 6th, and overtime is close to a coin flip. Berlin lead the table and have won four straight at home. The only price is a regulation 3-way, so low.",
+      "main_risk": "A Berlin goalie problem or a hot Bremerhaven goalie, leading to a one-goal game decided in overtime or a shootout.",
+      "sources": [
+        "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189775/eisbaeren-berlin_fischtown-pinguins/spiel-kader",
+        "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189775/eisbaeren-berlin_fischtown-pinguins/blitztabelle",
+        "https://www.oddsportal.com/hockey/germany/del/",
+        "https://www.oddsportal.com/hockey/germany/del/results/",
+        "https://www.flashscore.de/eishockey/deutschland/del/",
+        "https://www.volksstimme.de/panorama/lafontaine-kommt-eisbaren-auf-torhuterposition-komplett-4281330",
+        "https://www.nhl.com/de/news/alexander-sulzer-klar-traeumt-man-von-der-nhl"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1458491",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.13,
+        "draw": 0.2,
+        "away": 0.67
+      },
+      "checks": {
+        "team_news": "FotMob lists Eyüpspor's Giordano (physical issue), Pintor and Talha Ülvan (muscle) as doubtful; Başakşehir's Yusuf Sarı out (knee, back early Jan 2027) and Opéri doubtful (muscle). No press-conference quotes and no Fanatik, Sabah, NTV Spor or Fotomaç team-news article found, so lists may be incomplete.",
+        "lineups": "No predicted or confirmed XI found from any source; FotMob shows only each side's last XI (Eyüpspor 5-3-2, Başakşehir 4-2-3-1).",
+        "rotation": "Not verified: Başakşehir's midweek European game and result could not be confirmed, so rotation risk is unknown. Eyüpspor lost 1-0 at Trabzonspor on 22 Nov (Fanatik).",
+        "motivation": "League table not checked. Fanatik (28 Nov) calls this the clubs' 5th league meeting, in Week 13, and does not describe it as a derby. Eyüpspor coach Mustafa Dalcı appointed 29 Sep 2026 (beIN Sports), still in post; Başakşehir's coach not verified. Eyüpspor are unsettled (an 8-0 loss to Fenerbahçe led to a resignation; recent losses to Kocaelispor and Trabzonspor).",
+        "form": "Eyüpspor lost 2-0 at home to Kocaelispor on 7 Nov and 1-0 at Trabzonspor on 22 Nov. No Başakşehir form, xG or home/away splits found.",
+        "h2h": "Previous league meetings: 1-1 (2024-25), 3-1 to Başakşehir away (spring 2025), 0-0 (Aug 2025). Draws are common in this pairing.",
+        "odds": "DraftKings: Eyüpspor 7.0, draw 5.0, Başakşehir 1.40 (opened 5.5 / 4.3 / 1.50, moved toward Başakşehir); de-vigged 13.5 / 18.9 / 67.6 v Polymarket 69.7% away. 24h move -1.4%, under 3%. No second bookmaker found.",
+        "models": "No bookmaker-free model found.",
+        "venue_weather": "FotMob lists Esenyurt Necmi Kadıoğlu Stadium, Istanbul (4,274, grass), about 10C; not confirmed on a club or league page as Eyüpspor's home ground."
+      },
+      "reason": "Started from the market (69.7% away) and DraftKings (67.6%) and moved 3 points to the draw: draws are common in this pairing, and no lineups, rotation or second price could be verified. Several gates (derby, rotation, venue, table) are not fully verified, so confidence is low.",
+      "main_risk": "A draw or narrow result, with Başakşehir possibly rotating after a midweek European game and a pairing that has produced several draws.",
+      "sources": [
+        "https://www.fotmob.com/tr/matches/basaksehir-vs-eyupspor/d0z3a",
+        "https://www.fanatik.com.tr/haberleri/-eyupspor",
+        "https://beinsports.com.tr/haber/eyupsporda-mustafa-dalci-donemi-resmen-basladi",
+        "https://beinsports.com.tr/haber/basaksehir-eyupspor",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261129"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1458966",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.16,
+        "draw": 0.22,
+        "away": 0.62
+      },
+      "checks": {
+        "team_news": "Only FotMob gave current news: PEC out Krastev (Achilles) and Rahajaan (day to day); AZ out Zoet and Hornkamp (day to day), Schouten and Weslley Pinto (early Dec), Dijkstra, Smit and Meerdink (late Dec) and Resink (early Jan). No press conference or club-site confirmation found; web search was rate-limited.",
+        "lineups": "Only one predicted XI (FotMob): PEC 4-2-3-1 Schendelaar; Burger, Graves, Viergever, van der Haar; Thomas, Fichtinger; Mbayo, Namli, Cissoko; van Hooijdonk. AZ 4-3-3 De Busser; Maikuma, Goes, Hoedt, Chavez; Kwakman, Koopmeiners, Stengs; Oufkir, Kovacs, Daal. No second lineup source.",
+        "rotation": "UEFA's fixture list shows Sparta Praha v AZ on Thu 26 Nov (away trip, FotMob lists a 4-2 AZ win), then AZ v Sturm Graz on 10 Dec. PEC have no European games. Expected AZ changes unknown, a real unresolved doubt.",
+        "motivation": "Eredivisie table could not be read. No derby or rivalry. AZ coach Leeroy Echteld in post since Jan 2026, contract to 2028; PEC manager status not checked.",
+        "form": "FotMob only. AZ: W 4-2 at Sparta Prague, W 5-1 at Sparta Rotterdam, W 4-3 v Groningen, L 1-2 v Juventus (confirmed by NH Nieuws), L 0-1 at Ajax; 14 goals in 5 but no clean sheet in 6. PEC: W 3-1 at Telstar, D 1-1 Willem II, W 1-0 ADO, L 1-2 TOP Oss, D 1-1 at Utrecht. No xG found.",
+        "h2h": "FotMob all-time: AZ 18 wins, PEC 4, 9 draws. No recent meetings found beyond a Dec 2025 KNVB Cup tie (no score).",
+        "odds": "DraftKings (ESPN): AZ 1.51, draw 4.70, PEC 5.50; opening 1.49 / 4.60 / 5.25; de-vigged 62.6 / 20.2 / 17.2, agreeing with Polymarket 64.3 / 20.3 / 15.3 within about 2 points. Polymarket 24h move toward AZ. No second independent bookmaker found.",
+        "models": "No bookmaker-free model forecast retrieved (searches rate-limited).",
+        "venue_weather": "MAC3PARK Stadion, Zwolle, PEC's normal home venue; 15:45 UTC. FotMob forecasts 2C and lists the surface as grass, conflicting with the artificial-pitch note; not resolved. Referee Marc Nagtegaal. Short trip for AZ after a Thursday trip to Prague."
+      },
+      "reason": "Stage 1 passes. Shaded AZ from 64.3% to 62% (draw 22%, home 16%): AZ played away in Prague on Thursday with rotation unconfirmed, have not kept a clean sheet in 6, and lost their last two against Ajax and Juventus. Lineups, team news and table are single-sourced or missing, and no model or second bookmaker was found; a 60-70% favourite, so low.",
+      "main_risk": "A draw or PEC upset: a tired, possibly rotated AZ concede again and cannot find a winner away at a solid home side.",
+      "sources": [
+        "https://www.fotmob.com/en-GB/matches/pec-zwolle-vs-az-alkmaar/2agdqo",
+        "https://www.uefa.com/uefaeuropaleague/clubs/52327--az-alkmaar/matches/",
+        "https://www.nhnieuws.nl/nieuws/365160/az-onderuit-tegen-juventus-royale-zege-ajax-in-denemarken",
+        "https://www.voetbalprimeur.nl/nieuws/2086869/uitleg-over-aanblijven-echteld-bij-az.html",
+        "https://sporza.be/nl/sport/voetbal/~3338842/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1443980",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.61,
+        "draw": 0.24,
+        "away": 0.15
+      },
+      "checks": {
+        "team_news": "FotMob's pre-match page lists Union out: Havenaar (back mid-Dec), Biondic (ankle, day to day), Mac Allister (cruciate, long-term). Gent out: Burgess (broken leg), Ngom (cruciate), Balikwisha (knock, day to day). Union's own news page reports no new injuries and says Sykes is back. No press-conference quotes found from either coach.",
+        "lineups": "Only one source gives an XI: FotMob lists a Union 4-3-3 (Koffi; De Roeve, Sylla, Sykes, Smith; Patris, Van de Perre, Zorgane; Florucz, Rodriguez, Zeneli), not labelled predicted or confirmed, and only Gent's 3-4-2-1 shape. No second lineup source.",
+        "rotation": "Both sides played in Europe on Thu 26 Nov (three days' rest). Union drew 2-2 at home to Lech Poznan after going two down early; Gent drew 1-1 with Red Star Belgrade. Union's next game is a Croky Cup tie v Westerlo. Rotation numbers unconfirmed for both.",
+        "motivation": "League table could not be read (FotMob and Sofascore failed). Gent were top early in the season (15/15 after 5 rounds, Sporza) and are a top-half side. Round 13. No derby, no manager change found.",
+        "form": "Union: W Beveren 2-1 away, W Celta 2-1 away, W Genk, W Kortrijk, D 2-2 Lech. Gent: won 2-0 at Zulte Waregem on 10 Oct, drew 1-1 with Red Star on 26 Nov (conceded 5 minutes from time). Other Gent results, xG and home/away splits not found.",
+        "h2h": "The last Union-Gent league meetings at Union ended 1-1 (6 Dec 2025) and 0-0 (play-offs, Apr 2026); a 2024 preview said the last four league meetings were draws. Draws are common in this fixture.",
+        "odds": "DraftKings 1.48 / 4.40 / 6.50 (de-vigged 64.0 / 21.5 / 14.5), opened 1.45 / 4.30 / 6.00. Polymarket 24h move -1.5% relative, under 3%. No independent second book found.",
+        "models": "None found (Foresportia and Sofascore 403; no Opta, ClubElo or Forebet reached).",
+        "venue_weather": "Stade Joseph Marien, Brussels (grass, about 9,400), Union's normal home ground. FotMob shows 4C. No pitch or weather problem found."
+      },
+      "reason": "Started from the market (64.3 / 21.3 / 14.3) and moved 3 points off the Union win to the draw: both teams played in Europe on Thursday, Union conceded twice early against Lech, recent meetings are draw-heavy, and Gent are a strong side. Only one unlabelled lineup source, no second bookmaker and no model. The draw at 24% is close to the 25% straight-win limit.",
+      "main_risk": "A draw, with a fatigued or rotated Union after Thursday's 2-2, conceding early or late as against Lech, in a fixture with a strong draw record.",
+      "sources": [
+        "https://www.fotmob.com/match/3604320/matchfacts/union-st.gilloise-vs-gent",
+        "https://rusg.brussels/en/news",
+        "https://www.kaagent.be/nl/nieuws",
+        "https://www.uefa.com/uefaeuropaleague/clubs/64125--union-sg/",
+        "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/05/cercle-brugge-kaa-gent-live-1330-uur-gent-kan-alleen-leider-worden-met-15-op-15-legt-het-na-club-ook-cercle-brugge-over-de-knie~1781873229103/",
+        "https://www.fcupdate.nl/voetbalcompetities/belgie/pro-league/programma-uitslagen/2025-2026/royale-union-saint-gilloise-gent-06-12/opstellingen"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1473802",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1463891",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1443979",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1464286",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1464290",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1460654",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1459823",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1460049",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1464288",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1463281",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1468793",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1438268",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1443702",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1458558",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1460655",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1438992",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1460656",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1457846",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1458557",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1459824",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1458117",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1442562",
+      "exclude": true,
+      "skipped": true
+    }
+  ]
+}
