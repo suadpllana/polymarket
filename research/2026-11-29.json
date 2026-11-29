@@ -1,12 +1,12 @@
 {
   "date": "2026-11-29",
-  "researched_at": "2026-11-29T14:17:44Z",
-  "summary": "Sunday: 19 of 62 games researched (La Liga, Serie A, Premier League, Süper Lig, Eredivisie, Belgian Pro League, NFL, NHL, DEL and two CS2 series at the Singapore Major). Six kept at medium: Barcelona at Deportivo (DraftKings and Ladbrokes agree; Barcelona top with 12 wins from 13), Roma v Monza (bet365, Snai and DraftKings agree; Monza have never scored at the Olimpico in Serie A; rotation after PSG is the risk), the Commanders at Arizona (Cardinals start 40-year-old Josh Johnson; DraftKings and Fanatics agree), the Bengals v the Saints, the Texans v the Ravens (Lamar Jackson and Huntley on IR; BetOnline agrees) and the Giants at the Colts. Excluded: Mannheim v Augsburg (goalies, schedule and an overtime-inclusive price could not be verified). Rated low: Fenerbahçe (blunt attack after a Champions League away game), Brighton (Mitoma out, Costinha suspended, Europe on Thursday), Union v Gent (draw-heavy fixture, both played in Europe), AZ at PEC (Prague trip, no clean sheet in 6), Başakşehir at Eyüpspor, the Vikings (unexplained line move, Cousins's first start), the Jets at Miami, the Wild at Chicago, Nürnberg and Eisbären Berlin (goalies unconfirmed, regulation-only prices), FUT v Astralis and Imperial v PARIVISION (no second price). Skipped: the Bruins and Team Yandex after moves against them, Standard v Club Brugge after a DraftKings drift, and the 08:00 UTC CS2 series (too soon to research). The slip is three medium legs at about 1.85, in the usual range: about 47% to land, still negative expected value. Pre-kickoff check (14:17 UTC): Barcelona named their strongest predicted XI with Yamal starting, and no leg has moved 3% or more against it (Barcelona -2.1%, Roma -2.4%, Commanders flat), so all three legs stay. Roma's lineup and the Commanders' inactives come out after the slip locks, so those two are not re-checked.",
+  "researched_at": "2026-11-29T14:18:57Z",
+  "summary": "Sunday: 19 of 62 games researched (La Liga, Serie A, Premier League, Süper Lig, Eredivisie, Belgian Pro League, NFL, NHL, DEL and two CS2 series at the Singapore Major). Six kept at medium: Barcelona at Deportivo (DraftKings and Ladbrokes agree; Barcelona top with 12 wins from 13), Roma v Monza (bet365, Snai and DraftKings agree; Monza have never scored at the Olimpico in Serie A; rotation after PSG is the risk), the Commanders at Arizona (Cardinals start 40-year-old Josh Johnson; DraftKings and Fanatics agree), the Bengals v the Saints, the Texans v the Ravens (Lamar Jackson and Huntley on IR; BetOnline agrees) and the Giants at the Colts. Excluded: Mannheim v Augsburg (goalies, schedule and an overtime-inclusive price could not be verified). Rated low: Fenerbahçe (blunt attack after a Champions League away game), Brighton (Mitoma out, Costinha suspended, Europe on Thursday), Union v Gent (draw-heavy fixture, both played in Europe), AZ at PEC (Prague trip, no clean sheet in 6), Başakşehir at Eyüpspor, the Vikings (unexplained line move, Cousins's first start), the Jets at Miami, the Wild at Chicago, Nürnberg and Eisbären Berlin (goalies unconfirmed, regulation-only prices), FUT v Astralis and Imperial v PARIVISION (no second price). Skipped: the Bruins and Team Yandex after moves against them, Standard v Club Brugge after a DraftKings drift, and the 08:00 UTC CS2 series (too soon to research). The slip is three medium legs at about 1.85, in the usual range: about 47% to land, still negative expected value. Pre-kickoff check (14:17 UTC): Barcelona named their strongest predicted XI with Yamal starting, and no leg has moved 3% or more against it (Barcelona -2.1%, Roma -2.4%, Commanders flat), so all three legs stay. Roma's lineup and the Commanders' inactives come out after the slip locks, so those two are not re-checked. To keep the morning slip, the Bengals, Texans and Giants (medium this morning but not in the slip) are set low at this check: the instructions allow no new legs after the morning check, and re-running the pick on live prices would otherwise have swapped in the Giants.",
   "games": [
     {
       "id": "1348796",
       "exclude": false,
-      "confidence": "medium",
+      "confidence": "low",
       "p": {
         "home": 0.19,
         "draw": 0,
@@ -23,7 +23,7 @@
         "models": "No bookmaker-free model (FPI, nfelo, DVOA) found. BeatLine picks Bengals 24-20, a narrower margin than the market; SI's writer takes the Bengals -10.",
         "venue_weather": "Paycor Stadium, Cincinnati (open air); the Bengals are the real home team. No usable forecast for Sunday 29 Nov was found in two searches, so weather is unverified."
       },
-      "reason": "Polymarket 82.5% and the de-vigged DraftKings 81.5% agree within one point. The Saints are 3-7 with Shough starting and no QB or key injury explains the line; the move since the open is toward the Bengals. Shaded the Bengals to 81% for missing weather and official injury data, Higgins questionable, Tunsil and Payne on IR, and a short week after a Monday-night loss.",
+      "reason": "Pre-kickoff (14:20 UTC): set low for procedure, not new evidence. This game was medium in the morning but was not in the morning slip, and research/INSTRUCTIONS.md says no new legs are added after the morning check. Re-running the pick on live prices would otherwise swap the slip in the last hour (to Giants + Commanders), which the instructions forbid. Morning reasoning: Polymarket 82.5% and the de-vigged DraftKings 81.5% agree within one point. The Saints are 3-7 with Shough starting and no QB or key injury explains the line; the move since the open is toward the Bengals. Shaded the Bengals to 81% for missing weather and official injury data, Higgins questionable, Tunsil and Payne on IR, and a short week after a Monday-night loss.",
       "main_risk": "A thinned Bengals offense (Higgins hamstring, Risner out, Tunsil on IR) on a short week stumbles as at Washington, with Shough keeping it close and the Saints stealing a late win or an overtime coin flip.",
       "sources": [
         "https://www.si.com/betting/saints-vs-bengals-prediction-odds-spread-injuries-trends-for-nfl-week-12-2026",
@@ -150,7 +150,7 @@
     {
       "id": "1348799",
       "exclude": false,
-      "confidence": "medium",
+      "confidence": "low",
       "p": {
         "home": 0.285,
         "draw": 0.0,
@@ -167,7 +167,7 @@
         "models": "No ESPN FPI, nfelo or DVOA figure found. SportsLine (via CitrixNews) projects 54 total points; no win probability.",
         "venue_weather": "NRG Stadium, Houston (retractable roof); Houston is the real home team (Polymarket lists Baltimore first). No roof status or weather factor reported."
       },
-      "reason": "Polymarket 73.5% is matched by DraftKings (73.7%), BetOnline (72.7%) and other -295 to -310 moneylines. The move is explained: Jackson and Huntley are on IR and Brissett starts. Shaded Houston to 71.5% because they are only 1-4 at home, Hunter is out, they are thin at WR and TE, and Baltimore's offense has scored in the 30s lately.",
+      "reason": "Pre-kickoff (14:20 UTC): set low for procedure, not new evidence. This game was medium in the morning but was not in the morning slip, and research/INSTRUCTIONS.md says no new legs are added after the morning check. Re-running the pick on live prices would otherwise swap the slip in the last hour (to Giants + Commanders), which the instructions forbid. Morning reasoning: Polymarket 73.5% is matched by DraftKings (73.7%), BetOnline (72.7%) and other -295 to -310 moneylines. The move is explained: Jackson and Huntley are on IR and Brissett starts. Shaded Houston to 71.5% because they are only 1-4 at home, Hunter is out, they are thin at WR and TE, and Baltimore's offense has scored in the 30s lately.",
       "main_risk": "Houston win by less than expected or lose: Brissett and a healthy Henry keep Baltimore's offense scoring while Houston's pass rush misses Hunter, in a game with a 47.5 total; Houston are 1-4 at home.",
       "sources": [
         "https://wtop.com/baltimore-ravens/2026/11/ryans-says-texans-are-focused-on-winning-each-week-as-ravens-limp-in-on-6-game-skid-without-jackson/",
@@ -327,7 +327,7 @@
     {
       "id": "1348803",
       "exclude": false,
-      "confidence": "medium",
+      "confidence": "low",
       "p": {
         "home": 0.68,
         "draw": 0.0,
@@ -344,7 +344,7 @@
         "models": "Dimers model: Giants 68.7%, projected 23-18. TeamRankings Vegas-implied 23.5-18. No FPI, nfelo, DVOA or Elo found.",
         "venue_weather": "Lucas Oil Stadium, Indianapolis (indoors); the Colts are the real home team (Polymarket lists the Giants first). 18:00 UTC."
       },
-      "reason": "Polymarket, DraftKings (68.6%), Dimers (68-69%) and the spread all agree on about 68-70% for the Giants. Trimmed to 68% because the Giants' offense is weak (238 yards last game, fumble-prone Skattebo, McCarthy as third starter) and 60-70% favourites have underdelivered. There is no Colts QB injury behind a line swing; Richardson starting after Jones's release is priced in.",
+      "reason": "Pre-kickoff (14:20 UTC): set low for procedure, not new evidence. This game was medium in the morning but was not in the morning slip, and research/INSTRUCTIONS.md says no new legs are added after the morning check. Re-running the pick on live prices would otherwise swap the slip in the last hour (to Giants + Commanders), which the instructions forbid. Morning reasoning: Polymarket, DraftKings (68.6%), Dimers (68-69%) and the spread all agree on about 68-70% for the Giants. Trimmed to 68% because the Giants' offense is weak (238 yards last game, fumble-prone Skattebo, McCarthy as third starter) and 60-70% favourites have underdelivered. There is no Colts QB injury behind a line swing; Richardson starting after Jones's release is priced in.",
       "main_risk": "A low-scoring game decided by a turnover or special-teams play, with Richardson's mobility and Jonathan Taylor's running against a weak Giants offense.",
       "sources": [
         "https://www.giants.com/news/injury-report-statuses-for-giants-vs-colts",
