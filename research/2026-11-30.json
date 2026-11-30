@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
-  "researched_at": "2026-11-30T12:13:23Z",
-  "summary": "Thin Monday: 8 of 13 games researched (Primeira Liga, Serie A, La Liga, Süper Lig, KHL and a CS2 series). Two kept at medium: CSKA Moscow at home to Shanghai (KHL; 1xBet and Winline agree with Polymarket at about 80%; CSKA first in the West and won the last meeting 5-0; goalies unconfirmed) and Espanyol v Getafe, used as draw no bet (DraftKings and 22bet agree; Getafe without the suspended Djene and on four straight defeats; the draw is near 30%, so no straight win). Excluded: NIP v NAVI (fixture, round and roster could not be verified). Rated low: Braga at Casa Pia (inconsistent form; Casa Pia have beaten them twice recently; no second price), Atalanta at Lecce (key absentees, draw risk), Trabzonspor at Göztepe (only one second price) and Metallurg at Sibir (goalies unconfirmed). Skipped: Beşiktaş v Galatasaray (derby), Milan at Cagliari (DraftKings drift from -160 to -135), and games under 60% or starting too soon.  Midday backup check (12:15 UTC): Espanyol's price fell about 6% after the research (DraftKings -105 to +110), so the price check dropped that leg and the slip shrank to CSKA alone. A full second pass on Benfica (Marco Silva's press conference, three predicted XIs agreeing on a near-first-choice side, Betclic and DraftKings within about 4 points) lifted it to medium; Atalanta's second pass stayed low (no second price). The slip is now CSKA to win and Benfica v Famalicão under 4.5 goals, about 1.57: below the usual range and the 1.8 target, about 59% to land, still negative expected value. It is a weak slip.",
+  "researched_at": "2026-11-30T15:40:41Z",
+  "summary": "Thin Monday: 8 of 13 games researched (Primeira Liga, Serie A, La Liga, Süper Lig, KHL and a CS2 series). Two kept at medium: CSKA Moscow at home to Shanghai (KHL; 1xBet and Winline agree with Polymarket at about 80%; CSKA first in the West and won the last meeting 5-0; goalies unconfirmed) and Espanyol v Getafe, used as draw no bet (DraftKings and 22bet agree; Getafe without the suspended Djene and on four straight defeats; the draw is near 30%, so no straight win). Excluded: NIP v NAVI (fixture, round and roster could not be verified). Rated low: Braga at Casa Pia (inconsistent form; Casa Pia have beaten them twice recently; no second price), Atalanta at Lecce (key absentees, draw risk), Trabzonspor at Göztepe (only one second price) and Metallurg at Sibir (goalies unconfirmed). Skipped: Beşiktaş v Galatasaray (derby), Milan at Cagliari (DraftKings drift from -160 to -135), and games under 60% or starting too soon.  Midday backup check (12:15 UTC): Espanyol's price fell about 6% after the research (DraftKings -105 to +110), so the price check dropped that leg and the slip shrank to CSKA alone. A full second pass on Benfica (Marco Silva's press conference, three predicted XIs agreeing on a near-first-choice side, Betclic and DraftKings within about 4 points) lifted it to medium; Atalanta's second pass stayed low (no second price). The slip is now CSKA to win and Benfica v Famalicão under 4.5 goals, about 1.57: below the usual range and the 1.8 target, about 59% to land, still negative expected value. It is a weak slip. Pre-kickoff check (15:40 UTC): CSKA posted their usual lineup with Gamzin and Samonov in goal and the captain and top scorers in, and neither leg's price has moved 3% or more against it, so both legs stay. Benfica's lineup comes after the slip locks.",
   "games": [
     {
       "id": "1478742",
@@ -116,7 +116,7 @@
         "motivation": "Benfica 2nd on 28 points after 11, chasing Porto (36 from 12), and need the three points. Famalicão 10th/11th on 13 points. Not a derby. Marco Silva appointed June 2026; Ricardo Silva took over around 19 Oct, permanent in early Nov. No change in the last 7 days.",
         "form": "Benfica league 9W 1D 1L, 30-10 (only loss 1-3 at Porto; 2-2 at home to Viseu). Sportsgambler: unbeaten in their last 10 home league games. Famalicão 3W 4D 4L, 15-14; won 4-0 at Nacional and Rio Ave but lost 1-4 at home to Alverca and 0-3 at Braga. No xG found.",
         "h2h": "Benfica have won 15 of 16 home games against Famalicão, who have never won at the Luz (diadejogo, Flashscore); 23 wins in 31 meetings overall (Sapo). Last meeting, May 2026, 2-2 at Famalicão.",
-        "odds": "DraftKings (12:10 UTC): Benfica -600 (1.17), draw +700, Famalicão +1300, opened -600 / +1100, no move against Benfica; de-vigged about 80.5 / 11.7 / 7.1. Betclic (Flashscore): 1.17 / 7.25 / 13.00, about 80 / 13 / 7. Sportsgambler US prices (28 Nov): Benfica -714, draw +575, Famalicão +1200 (about 82%), Over 2.5 -263, BTTS No -154. Independent books agree with each other and sit within about 4 points of Polymarket's 84.4%. No Stake or Rainbet prices.",
+        "odds": "DraftKings (12:10 UTC): Benfica -600 (1.17), draw +700, Famalicão +1300, opened -600 / +1100, no move against Benfica; de-vigged about 80.5 / 11.7 / 7.1. Betclic (Flashscore): 1.17 / 7.25 / 13.00, about 80 / 13 / 7. Sportsgambler US prices (28 Nov): Benfica -714, draw +575, Famalicão +1200 (about 82%), Over 2.5 -263, BTTS No -154. Independent books agree with each other and sit within about 4 points of Polymarket's 84.4%. No Stake or Rainbet prices. Pre-kickoff (14:51 UTC): Polymarket Benfica 83.6%, -0.9% since first listed.",
         "models": "No bookmaker-free model forecast found (Kickoff, Foresportia, Forebet, Opta, ClubElo not found). Bola na Rede predicts 2-1 Benfica (opinion).",
         "venue_weather": "Estádio da Luz, Lisbon, Benfica's normal home ground, 20:15 UTC. No weather or pitch report found."
       },
@@ -148,12 +148,12 @@
       },
       "checks": {
         "team_news": "No injuries or suspensions listed for either side on metaratings.ru or tribuna.1xbet.kz (absence of mention, not a confirmed clean report). The CSKA Telegram page returned no posts and khl.ru returned 403, so there is no club or press-conference confirmation. CSKA's goalies: Gamzin, Samonov, Privalov; Shanghai's: Buteets, Khomchenko, Miftakhov.",
-        "lineups": "No starting goalie confirmed or predicted for either team and no lines found; this is the main gap.",
+        "lineups": "Confirmed CSKA lineup (club Telegram t.me/s/cska_hockey, 15:23 UTC, 'Состав ЦСКА на игру'): goalies Gamzin (listed first) and Samonov, the regular pair; skaters include captain Karnaukhov, Nesterov, Sorkin, Kovalenko, Savchuk, Zamula, Hamilton and Roy, a full first-choice group with no sign of rest. Shanghai's lineup not checked. Morning note: No starting goalie confirmed or predicted for either team and no lines found; this is the main gap.",
         "rotation": "CSKA last played 26 Nov (5-1 at Spartak), about four days' rest, no game on 28-29 Nov. Shanghai played 28 Nov (2-3 at Sochi) and are on short rest after travelling to Moscow on a two-game road trip.",
         "motivation": "Western Conference (tribuna.1xbet.kz): CSKA 1st (30 games, 46 points), Shanghai 8th-9th (31 points, sources differ), still in the playoff race. Not a derby. Coaches Igor Nikitin (CSKA) and Mitch Love (Shanghai); no coach change mentioned, not confirmed from a club page.",
         "form": "CSKA last 7: W 5-1 Spartak, L 1-3 Dynamo, W 5-0 Shanghai, W 4-2 Lokomotiv, L 1-2 Amur, W 5-1 Torpedo, W 4-1 Sibir. Shanghai have lost 5 (or 8, sources differ) straight: 2-3 Sochi, 2-3 Lada, 0-5 CSKA, 2-3 Amur, 0-5 Lokomotiv; many one-goal losses.",
         "h2h": "CSKA won the last 5 meetings (5-0 on 20 Nov 2026, 6-5, 2-1, 1-0, 3-2) and 13 of the last 15-16. Several were close, so a one-goal game is plausible.",
-        "odds": "1xBet 3-way regulation (tribuna.1xbet.kz): CSKA 1.428, draw 5.71, Shanghai 6.42, de-vigged about 67.9 / 17.0 / 15.1, about 82% two-way after a pro-rata draw split (a conversion, caveat applies). Winline (metaratings.ru): 3-way 1.35 / 6.00 / 6.80, and CSKA 1.20 including OT/SO with Shanghai 4.50, de-vigging to about 79-83% CSKA. Both agree with Polymarket's 81.5%. Fonbet CSKA -1.5 at 1.70. No Polymarket 24h move. No Stake or Rainbet price.",
+        "odds": "1xBet 3-way regulation (tribuna.1xbet.kz): CSKA 1.428, draw 5.71, Shanghai 6.42, de-vigged about 67.9 / 17.0 / 15.1, about 82% two-way after a pro-rata draw split (a conversion, caveat applies). Winline (metaratings.ru): 3-way 1.35 / 6.00 / 6.80, and CSKA 1.20 including OT/SO with Shanghai 4.50, de-vigging to about 79-83% CSKA. Both agree with Polymarket's 81.5%. Fonbet CSKA -1.5 at 1.70. No Polymarket 24h move. No Stake or Rainbet price. Pre-kickoff (14:51 UTC): Polymarket CSKA 80.5%, -1.2% since first listed.",
         "models": "No bookmaker-free model found. Table gap (46 v 31 points) and the 5-0 last meeting back the favourite.",
         "venue_weather": "CSKA Arena, Moscow, CSKA's home (sportschedule.tv, metaratings.ru, tribuna.1xbet.kz); 19:30 MSK (16:30 UTC). Indoor."
       },
@@ -164,7 +164,8 @@
         "https://metaratings.ru/prognozy/hokkey/cska-shanhajskie-drakony-prognoz-na-match-khl-30-noyabrya-2026-goda/",
         "https://tribuna.1xbet.kz/prognozy/30-11-2026-tsska-vs-shanhai-dragons/",
         "https://vprognoze.ru/topforecast/8267505-cska-moskva-shanhaj-dregons-2026-11-30.html",
-        "https://statshub.sportradar.com/admiral/en/match/62274398"
+        "https://statshub.sportradar.com/admiral/en/match/62274398",
+        "https://t.me/s/cska_hockey"
       ],
       "views": {},
       "prices": []
@@ -271,5 +272,6 @@
       "exclude": true,
       "skipped": true
     }
-  ]
+  ],
+  "stage": "pre_kickoff"
 }
