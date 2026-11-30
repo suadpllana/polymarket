@@ -166,9 +166,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261130",
           "espn_match": "Ottawa Senators at Nashville Predators",
           "decimal": {
-            "home": 1.74,
+            "home": 1.7,
             "draw": null,
-            "away": 2.14
+            "away": 2.2
           },
           "opening": {
             "home": 1.74,
@@ -176,9 +176,9 @@
             "away": 2.14
           },
           "p_devig": {
-            "home": 0.551,
+            "home": 0.563,
             "draw": 0,
-            "away": 0.449
+            "away": 0.437
           },
           "total": 5.5
         },
@@ -188,7 +188,7 @@
           "to": 0.575,
           "relative_change": 0.036
         },
-        "fetched_at": "2026-11-30T12:10:43.156Z"
+        "fetched_at": "2026-11-30T14:51:25.233Z"
       }
     },
     {
@@ -314,7 +314,7 @@
           "to": 0.545,
           "relative_change": -0.052
         },
-        "fetched_at": "2026-11-30T12:10:43.123Z"
+        "fetched_at": "2026-11-30T14:51:25.262Z"
       }
     },
     {
@@ -450,9 +450,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261130",
           "espn_match": "Atalanta at Lecce",
           "decimal": {
-            "home": 3.7,
+            "home": 3.85,
             "draw": 3.75,
-            "away": 1.83
+            "away": 1.8
           },
           "opening": {
             "home": 3.4,
@@ -460,19 +460,19 @@
             "away": 1.87
           },
           "p_devig": {
-            "home": 0.25,
+            "home": 0.24,
             "draw": 0.246,
-            "away": 0.504
+            "away": 0.513
           },
           "total": 3.5
         },
         "move_24h": {
           "side": "away",
           "from": 0.525,
-          "to": 0.515,
-          "relative_change": -0.019
+          "to": 0.525,
+          "relative_change": 0
         },
-        "fetched_at": "2026-11-30T12:10:43.240Z"
+        "fetched_at": "2026-11-30T14:51:25.627Z"
       }
     },
     {
@@ -601,7 +601,7 @@
           "to": 0.465,
           "relative_change": -0.021
         },
-        "fetched_at": "2026-11-30T12:10:43.503Z"
+        "fetched_at": "2026-11-30T14:51:25.604Z"
       }
     },
     {
@@ -614,9 +614,9 @@
       "start": "2026-11-30T20:15:00.000Z",
       "coverage": 2,
       "p_market": {
-        "home": 0.8437,
-        "draw": 0.1028,
-        "away": 0.0535
+        "home": 0.8364,
+        "draw": 0.1072,
+        "away": 0.0565
       },
       "p_first": {
         "home": 0.8437,
@@ -628,77 +628,64 @@
           "key": "home",
           "label": "Match winner",
           "selection": "Sport Lisboa e Benfica",
-          "p_market": 0.8437,
-          "fair_odds": 1.19
+          "p_market": 0.8364,
+          "fair_odds": 1.2
         },
         {
           "key": "ah_home_-1.5",
           "label": "Handicap",
           "selection": "Sport Lisboa e Benfica -1.5",
-          "p_market": 0.625,
-          "fair_odds": 1.6
+          "p_market": 0.615,
+          "fair_odds": 1.63
         },
         {
           "key": "ah_away_+2.5",
           "label": "Handicap",
           "selection": "FC Famalicão +2.5",
-          "p_market": 0.595,
-          "fair_odds": 1.68
+          "p_market": 0.605,
+          "fair_odds": 1.65
+        },
+        {
+          "key": "ah_away_+3.5",
+          "label": "Handicap",
+          "selection": "FC Famalicão +3.5",
+          "p_market": 0.775,
+          "fair_odds": 1.29
         },
         {
           "key": "ou_2.5_over",
           "label": "Total goals",
           "selection": "Over 2.5",
-          "p_market": 0.675,
-          "fair_odds": 1.48
+          "p_market": 0.685,
+          "fair_odds": 1.46
         },
         {
           "key": "ou_3.5_under",
           "label": "Total goals",
           "selection": "Under 3.5",
-          "p_market": 0.56,
-          "fair_odds": 1.79
+          "p_market": 0.535,
+          "fair_odds": 1.87
         },
         {
           "key": "ou_4.5_under",
           "label": "Total goals",
           "selection": "Under 4.5",
-          "p_market": 0.745,
-          "fair_odds": 1.34
+          "p_market": 0.735,
+          "fair_odds": 1.36
         },
         {
           "key": "btts_no",
           "label": "Both teams to score",
           "selection": "No",
-          "p_market": 0.56,
-          "fair_odds": 1.79
-        },
-        {
-          "key": "tt_home_1.5_over",
-          "label": "Sport Lisboa e Benfica goals",
-          "selection": "Over 1.5",
-          "p_market": 0.775,
-          "fair_odds": 1.29
-        },
-        {
-          "key": "tt_home_2.5_over",
-          "label": "Sport Lisboa e Benfica goals",
-          "selection": "Over 2.5",
-          "p_market": 0.535,
-          "fair_odds": 1.87
-        },
-        {
-          "key": "tt_home_3.5_under",
-          "label": "Sport Lisboa e Benfica goals",
-          "selection": "Under 3.5",
-          "p_market": 0.7,
-          "fair_odds": 1.43
+          "p_market": 0.545,
+          "fair_odds": 1.83
         }
       ],
       "legs_first": {
         "home": 0.8437,
         "ah_home_-1.5": 0.625,
         "ah_away_+2.5": 0.595,
+        "ah_away_+3.5": 0.775,
         "ou_2.5_over": 0.675,
         "ou_3.5_under": 0.56,
         "ou_4.5_under": 0.745,
@@ -714,8 +701,9 @@
           "to": 0.835,
           "relative_change": 0
         },
-        "fetched_at": "2026-11-30T12:10:43.684Z"
-      }
+        "fetched_at": "2026-11-30T14:51:25.825Z"
+      },
+      "p_live_at": "2026-11-30T14:51:24.767Z"
     },
     {
       "id": "1468809",
@@ -727,9 +715,9 @@
       "start": "2026-11-30T16:30:00.000Z",
       "coverage": 2,
       "p_market": {
-        "home": 0.815,
+        "home": 0.805,
         "draw": 0,
-        "away": 0.185
+        "away": 0.195
       },
       "p_first": {
         "home": 0.815,
@@ -741,8 +729,8 @@
           "key": "home",
           "label": "Moneyline",
           "selection": "CSKA Moscow",
-          "p_market": 0.815,
-          "fair_odds": 1.23
+          "p_market": 0.805,
+          "fair_odds": 1.24
         }
       ],
       "legs_first": {
@@ -752,11 +740,12 @@
         "move_24h": {
           "side": "home",
           "from": 0.815,
-          "to": 0.8,
-          "relative_change": -0.018
+          "to": 0.805,
+          "relative_change": -0.012
         },
-        "fetched_at": "2026-11-30T12:10:44.167Z"
-      }
+        "fetched_at": "2026-11-30T14:51:26.004Z"
+      },
+      "p_live_at": "2026-11-30T14:51:24.766Z"
     },
     {
       "id": "1468002",
@@ -898,7 +887,7 @@
           "to": 0.655,
           "relative_change": -0.015
         },
-        "fetched_at": "2026-11-30T12:10:43.721Z"
+        "fetched_at": "2026-11-30T14:51:25.779Z"
       }
     },
     {
@@ -1015,11 +1004,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.48,
+          "from": 0.485,
           "to": 0.485,
-          "relative_change": 0.01
+          "relative_change": 0
         },
-        "fetched_at": "2026-11-30T12:10:43.745Z"
+        "fetched_at": "2026-11-30T14:51:25.833Z"
       }
     },
     {
@@ -1161,7 +1150,7 @@
           "to": 0.445,
           "relative_change": 0
         },
-        "fetched_at": "2026-11-30T12:10:44.440Z"
+        "fetched_at": "2026-11-30T14:51:26.100Z"
       }
     }
   ]
