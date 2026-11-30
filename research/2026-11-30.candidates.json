@@ -185,10 +185,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.555,
-          "to": 0.565,
-          "relative_change": 0.018
+          "to": 0.575,
+          "relative_change": 0.036
         },
-        "fetched_at": "2026-11-30T06:51:37.844Z"
+        "fetched_at": "2026-11-30T12:10:43.156Z"
       }
     },
     {
@@ -292,9 +292,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261130",
           "espn_match": "AC Milan at Cagliari",
           "decimal": {
-            "home": 4.4,
-            "draw": 3.6,
-            "away": 1.74
+            "home": 4.3,
+            "draw": 3.55,
+            "away": 1.77
           },
           "opening": {
             "home": 4.6,
@@ -302,19 +302,19 @@
             "away": 1.63
           },
           "p_devig": {
-            "home": 0.211,
-            "draw": 0.257,
-            "away": 0.532
+            "home": 0.215,
+            "draw": 0.261,
+            "away": 0.524
           },
           "total": 2.5
         },
         "move_24h": {
           "side": "away",
           "from": 0.575,
-          "to": 0.555,
-          "relative_change": -0.035
+          "to": 0.545,
+          "relative_change": -0.052
         },
-        "fetched_at": "2026-11-30T06:51:37.932Z"
+        "fetched_at": "2026-11-30T12:10:43.123Z"
       }
     },
     {
@@ -450,9 +450,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261130",
           "espn_match": "Atalanta at Lecce",
           "decimal": {
-            "home": 3.85,
-            "draw": 3.7,
-            "away": 1.8
+            "home": 3.7,
+            "draw": 3.75,
+            "away": 1.83
           },
           "opening": {
             "home": 3.4,
@@ -460,11 +460,11 @@
             "away": 1.87
           },
           "p_devig": {
-            "home": 0.239,
-            "draw": 0.249,
-            "away": 0.512
+            "home": 0.25,
+            "draw": 0.246,
+            "away": 0.504
           },
-          "total": 2.5
+          "total": 3.5
         },
         "move_24h": {
           "side": "away",
@@ -472,7 +472,7 @@
           "to": 0.515,
           "relative_change": -0.019
         },
-        "fetched_at": "2026-11-30T06:51:37.926Z"
+        "fetched_at": "2026-11-30T12:10:43.240Z"
       }
     },
     {
@@ -598,10 +598,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.475,
-          "to": 0.495,
-          "relative_change": 0.042
+          "to": 0.465,
+          "relative_change": -0.021
         },
-        "fetched_at": "2026-11-30T06:51:38.197Z"
+        "fetched_at": "2026-11-30T12:10:43.503Z"
       }
     },
     {
@@ -711,10 +711,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.835,
-          "to": 0.845,
-          "relative_change": 0.012
+          "to": 0.835,
+          "relative_change": 0
         },
-        "fetched_at": "2026-11-30T06:51:38.217Z"
+        "fetched_at": "2026-11-30T12:10:43.684Z"
       }
     },
     {
@@ -752,10 +752,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.815,
-          "to": 0.815,
-          "relative_change": 0
+          "to": 0.8,
+          "relative_change": -0.018
         },
-        "fetched_at": "2026-11-30T06:51:38.301Z"
+        "fetched_at": "2026-11-30T12:10:44.167Z"
       }
     },
     {
@@ -877,8 +877,8 @@
           "espn_match": "Braga at Casa Pia",
           "decimal": {
             "home": 7,
-            "draw": 4.4,
-            "away": 1.45
+            "draw": 4.3,
+            "away": 1.48
           },
           "opening": {
             "home": 6.5,
@@ -886,19 +886,19 @@
             "away": 1.43
           },
           "p_devig": {
-            "home": 0.135,
-            "draw": 0.215,
-            "away": 0.65
+            "home": 0.136,
+            "draw": 0.221,
+            "away": 0.643
           },
           "total": 2.5
         },
         "move_24h": {
           "side": "away",
-          "from": 0.655,
-          "to": 0.665,
-          "relative_change": 0.015
+          "from": 0.665,
+          "to": 0.655,
+          "relative_change": -0.015
         },
-        "fetched_at": "2026-11-30T06:51:38.298Z"
+        "fetched_at": "2026-11-30T12:10:43.721Z"
       }
     },
     {
@@ -1016,10 +1016,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.48,
-          "to": 0.495,
-          "relative_change": 0.031
+          "to": 0.485,
+          "relative_change": 0.01
         },
-        "fetched_at": "2026-11-30T06:51:38.312Z"
+        "fetched_at": "2026-11-30T12:10:43.745Z"
       }
     },
     {
@@ -1139,8 +1139,8 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261130",
           "espn_match": "Galatasaray at Besiktas",
           "decimal": {
-            "home": 2.15,
-            "draw": 3.7,
+            "home": 2.2,
+            "draw": 3.6,
             "away": 3.1
           },
           "opening": {
@@ -1149,11 +1149,11 @@
             "away": 3.35
           },
           "p_devig": {
-            "home": 0.44,
-            "draw": 0.255,
-            "away": 0.305
+            "home": 0.431,
+            "draw": 0.263,
+            "away": 0.306
           },
-          "total": 3.5
+          "total": 2.5
         },
         "move_24h": {
           "side": "home",
@@ -1161,7 +1161,7 @@
           "to": 0.445,
           "relative_change": 0
         },
-        "fetched_at": "2026-11-30T06:51:38.392Z"
+        "fetched_at": "2026-11-30T12:10:44.440Z"
       }
     }
   ]
