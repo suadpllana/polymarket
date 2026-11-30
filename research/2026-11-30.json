@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
-  "researched_at": "2026-11-30T06:59:53Z",
-  "summary": "Thin Monday: 8 of 13 games researched (Primeira Liga, Serie A, La Liga, Süper Lig, KHL and a CS2 series). Two kept at medium: CSKA Moscow at home to Shanghai (KHL; 1xBet and Winline agree with Polymarket at about 80%; CSKA first in the West and won the last meeting 5-0; goalies unconfirmed) and Espanyol v Getafe, used as draw no bet (DraftKings and 22bet agree; Getafe without the suspended Djene and on four straight defeats; the draw is near 30%, so no straight win). Excluded: NIP v NAVI (fixture, round and roster could not be verified). Rated low: Benfica (lost 0-4 at Plzeň on Thursday; single lineup source), Braga at Casa Pia (inconsistent form; Casa Pia have beaten them twice recently; no second price), Atalanta at Lecce (key absentees, draw risk), Trabzonspor at Göztepe (only one second price) and Metallurg at Sibir (goalies unconfirmed). Skipped: Beşiktaş v Galatasaray (derby), Milan at Cagliari (DraftKings drift from -160 to -135), and games under 60% or starting too soon. The slip is two legs at about 1.64, below the usual range: about 63% to land, still negative expected value. It is weak and short of the 1.8 target.",
+  "researched_at": "2026-11-30T12:13:23Z",
+  "summary": "Thin Monday: 8 of 13 games researched (Primeira Liga, Serie A, La Liga, Süper Lig, KHL and a CS2 series). Two kept at medium: CSKA Moscow at home to Shanghai (KHL; 1xBet and Winline agree with Polymarket at about 80%; CSKA first in the West and won the last meeting 5-0; goalies unconfirmed) and Espanyol v Getafe, used as draw no bet (DraftKings and 22bet agree; Getafe without the suspended Djene and on four straight defeats; the draw is near 30%, so no straight win). Excluded: NIP v NAVI (fixture, round and roster could not be verified). Rated low: Braga at Casa Pia (inconsistent form; Casa Pia have beaten them twice recently; no second price), Atalanta at Lecce (key absentees, draw risk), Trabzonspor at Göztepe (only one second price) and Metallurg at Sibir (goalies unconfirmed). Skipped: Beşiktaş v Galatasaray (derby), Milan at Cagliari (DraftKings drift from -160 to -135), and games under 60% or starting too soon.  Midday backup check (12:15 UTC): Espanyol's price fell about 6% after the research (DraftKings -105 to +110), so the price check dropped that leg and the slip shrank to CSKA alone. A full second pass on Benfica (Marco Silva's press conference, three predicted XIs agreeing on a near-first-choice side, Betclic and DraftKings within about 4 points) lifted it to medium; Atalanta's second pass stayed low (no second price). The slip is now CSKA to win and Benfica v Famalicão under 4.5 goals, about 1.57: below the usual range and the 1.8 target, about 59% to land, still negative expected value. It is a weak slip.",
   "games": [
     {
       "id": "1478742",
@@ -44,24 +44,24 @@
         "away": 0.5
       },
       "checks": {
-        "team_news": "Corriere Salentino (28 Nov) and SOS Fanta (27 Nov): Lecce without Kaba (muscle injury, several weeks), Ilic and Pierotti; Berisha and Monteiro back. Atalanta without Carnesecchi (Sportiello in goal), Hien, Kossounou and Pompei; Kristensen back. No suspensions named. No 28/29 Nov press-conference text found.",
-        "lineups": "Corriere Salentino and SOS Fanta agree on the Lecce 4-3-3 (Falcone; Veiga, Gaspar, Tiago Gabriel, Gallo; Coulibaly, Ngom, Maleh; N'Dri, Geubbels, Fatah) and Atalanta's 4-2-3-1 core (Sportiello; Bellanova, Scalvini; Kessié, Ederson; De Ketelaere; Krstović), differing at full-back/centre-back and on Elmas/Rowe/Zalewski. No official XI yet.",
+        "team_news": "Tuttosport (30 Nov), Corriere Salentino (28 Nov) and SOS Fanta (27 Nov): Lecce without Kaba, Ilic and Pierotti; Berisha and Monteiro back; Siebert and Veiga one booking from a ban. Atalanta without Carnesecchi (Sportiello in goal), Hien, Kossounou, Pompei and Raspadori (Tuttosport); Kristensen back. No suspensions. 29 Nov press conferences of Sarri and Di Francesco not found.",
+        "lineups": "Tuttosport, Corriere Salentino, SOS Fanta and Eurosport agree on Lecce's 4-3-3 and on Atalanta's core (Sportiello, Bellanova, Scalvini, Kessié, De Ketelaere, Rowe, Krstović), differing on Kristensen/Kolasinac, Zappacosta/Bernasconi, Gaetano/Ederson and Elmas/Zalewski. No official XIs yet.",
         "rotation": "Coaches Di Francesco (Lecce) and Sarri (Atalanta). Lecce lost at Lazio last time. SOS Fanta hints Sarri may rotate after European football; the date and opponent of Atalanta's latest European game (Conference League) were not found. Expected changes unknown.",
-        "motivation": "Serie A matchday 13; Eurosport says Lecce have 10 points from 12. Current table not retrieved. Not a derby. Sarri established; no manager change in the last 7 days.",
-        "form": "Lecce lost at Lazio. Eurosport's Atalanta form line looked unreliable (it names an odd opponent), so form is treated as unverified.",
+        "motivation": "Serie A matchday 13. Tuttosport: Lecce 10 points (3W 1D 8L), in the relegation zone and needing points; Atalanta 12th with 15 points. Not a derby. Sarri in charge since before October; no manager change in the last 7 days. Lecce have more to play for.",
+        "form": "Tuttosport and Eurosport: Atalanta lost four of five league games, then went unbeaten in four of five (1-0 at Monza, 4-4 v Inter); Sarri was under pressure after 2 points from 6. Lecce have lost 8 of 12. No xG found.",
         "h2h": "Eurosport (unverified): Atalanta unbeaten in six league meetings with Lecce (five wins, one draw), won the last three trips to Lecce 9-0 on aggregate.",
-        "odds": "DraftKings: Lecce 3.85, draw 3.70, Atalanta 1.80, de-vigged 23.9 / 24.9 / 51.2; opened Atalanta 1.87, so it moved toward Atalanta; Polymarket 24h -1.9%, within 3%. No second bookmaker price (Infobetting 403).",
+        "odds": "DraftKings (12:10 UTC): Lecce +270, draw +275, Atalanta -120, de-vigged about 25.0 / 24.7 / 50.4; opened -115, a small move toward Atalanta. No second bookmaker price found (Infobetting 403; Snai, Sisal, Eurobet, bet365 searches returned old fixtures).",
         "models": "No bookmaker-free model found.",
         "venue_weather": "Stadio Via del Mare, Lecce, normal home venue, 18:30 local (17:30 UTC). No weather or pitch information found."
       },
-      "reason": "Stayed close to the market (22.7 / 25.7 / 51.7) and moved the draw up to 27%: Atalanta miss Carnesecchi, Hien, Kossounou and Pompei, may rotate after European football, and Lecce are low-scoring at home. A straight win is not allowed (draw over 25%); no second bookmaker, model, table or confirmed XI, so low.",
+      "reason": "Midday second pass: still low. Stayed close to the market with the draw at 27%: Atalanta miss Carnesecchi, Hien, Kossounou, Pompei and Raspadori, are only 12th with unconvincing form, and a desperate Lecce have more to play for; against that, Lecce have lost 8 of 12 and scored at most once in each of the last six meetings. Still no second bookmaker, model, confirmed XI or press conferences, and Atalanta's latest European game is unknown. A straight win is not allowed (draw over 25%).",
       "main_risk": "A draw: a patched Atalanta defence and possible rotation fail to break down a compact Lecce, or concede late.",
       "sources": [
+        "https://www.tuttosport.com/news/calcio/serie-a/2026/11/30-152892074/lecce-atalanta_probabili_formazioni_aggiornate_e_diretta_dove_si_vede_in_tv_e_streaming",
         "https://www.corrieresalentino.it/2026/11/lecce-atalanta-le-probabili-formazioni-di-francesco-ritrova-berisha-sarri-punta-sul-grande-ex-krstovic/",
         "https://www.sosfanta.com/news/lecce-atalanta-rowe-zalewski-elmas-geubbels-e-stulic-fantacalcio/",
         "https://www.eurosport.it/calcio/serie-a/2026-2027/lecce-atalanta-probabili-formazioni-statistiche-quando-e-dove-vederla_sto23358989/story.shtml",
-        "https://www.tuttomercatoweb.com/serie-a/sarri-finale-ajax-ero-incazzato-errore-concesso-noi-2286259",
-        "https://www.fantacalcio.it/serie-a/calendario/13/2026-27/lecce-atalanta/18079",
+        "https://www.tuttomercatoweb.com/serie-a/kairat-importante-futuro-sarri-turnover-big-riposo-atalanta-2291085",
         "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261130"
       ],
       "views": {},
@@ -103,35 +103,38 @@
     {
       "id": "1444424",
       "exclude": false,
-      "confidence": "low",
+      "confidence": "medium",
       "p": {
-        "home": 0.81,
-        "draw": 0.125,
+        "home": 0.815,
+        "draw": 0.12,
         "away": 0.065
       },
       "checks": {
-        "team_news": "Benfica: Aursnes doubtful with a muscle injury (missed three games, Flashscore); Barreiro out until December at the earliest (thigh); Prestianni back from adductor discomfort; a diadejogo teaser says Prestianni and Aursnes should return to the squad. Famalicão: Szucs recovering from a leg muscle injury, Mattara out, Rodrigo Pinheiro back from suspension. No confirmed Marco Silva or Ricardo Silva press-conference report for 28-29 Nov found.",
-        "lineups": "Only one source gave predicted XIs (Flashscore PT): Benfica 4-2-3-1 Samuel Soares; Bah, Tomás Araújo, Lenglet, Dahl; Palhinha, Sudakov; Schjelderup, Echeverri, Prestianni; Pavlidis. Famalicão 4-2-3-1 Carevic; Pinheiro, Rofino, van Breemen, Bondo; Van de Looi, De Amorim; Beney, Pedro Santos, Sorriso; Koutsias. No second source, no official XIs.",
-        "rotation": "Benfica lost 4-0 at Viktoria Plzeň in the Europa League on Thu 26 Nov, ending a nine-game winning run; next is OFI Crete on 10 Dec, so heavy rotation here looks unlikely (unconfirmed). Famalicão last played on 6 Nov (1-0 v Arouca), three weeks of rest. Benfica's last league game was a 3-2 win at Estrela da Amadora.",
-        "motivation": "Benfica 2nd on 28 points after 11 (9W 1D 1L, 30-10), eight behind unbeaten Porto, so they need the win. Famalicão 11th on 13 points. Not a derby. Marco Silva appointed June 2026; Famalicão's Ricardo Silva took over around 19 Oct and was made permanent in early Nov. No change in the last 7 days.",
-        "form": "Benfica league rounds 6-11: W L W W W W (the loss 1-3 at Porto); 2-2 v Viseu at home. The 0-4 at Plzeň is the concern. Famalicão rounds 6-11: D W L W L W, including 4-0 away wins at Rio Ave and Nacional, but 0-3 at Braga and 1-4 at home to Alverca.",
-        "h2h": "Benfica have won 15 of 16 home games against Famalicão and Famalicão have never won at the Luz (Flashscore, diadejogo). Last meeting, May 2026, 2-2 at Famalicão. Famalicão drew 1-1 at home to Sporting this season. No xG found.",
-        "odds": "DraftKings (ESPN, 06:55 UTC): Benfica 1.17, draw 7.5, Famalicão 13.0, opened -600 / +1100, de-vigged about 80.3 / 12.5 / 7.2. Betclic (Flashscore preview): 1.17 / 7.25 / 13.00, de-vigged about 79.9 / 12.9 / 7.2. Both about 4 points below Polymarket's 84.4%, inside the 5-point band but with little cushion. Small move toward Benfica; no adverse move. No Stake or Rainbet prices.",
-        "models": "No bookmaker-free model forecast found (searches returned only older fixtures).",
-        "venue_weather": "Estádio da Luz, Lisbon, Benfica's normal home ground; 20:15 UTC. No weather or pitch report found."
+        "team_news": "Marco Silva's press conference (29 Nov, A Bola, SL Benfica site) gave no clinical update on Aursnes; Barreiro is out until early 2027; Prestianni has muscle fatigue, not an injury; Tomás Araújo had fatigue but has not missed a game; Pavlidis's workload is being managed; Silva would not say whether Trubin or Samuel Soares starts. Famalicão: Sapo (29 Nov) reports Ricardo Silva saying the whole squad is available (earlier lists had Mattara and Szucs as doubts). No suspensions found.",
+        "lineups": "Predicted XIs from O Jogo, Sapo (29 Nov) and zerozero agree on Benfica 4-2-3-1: Samuel Soares; Bah, Tomás Araújo, Lenglet, Dahl; Palhinha, Sudakov; Schjelderup, Echeverri, Prestianni; Pavlidis (Bola na Rede has Trubin in goal, the only disagreement). Sapo's Famalicão XI: Carevic; Pinheiro, van Breemen, Rofino, Gustavo Garcia; Van de Looi, De Amorim; Beney, Pedro Santos, Sorriso; Koutsias. No official XI yet.",
+        "rotation": "Benfica lost 4-0 at Plzeň on Thu 26 Nov; Silva said the rotation 'desta vez não correu bem', took 'total responsabilidade' and called a reaction 'obrigatória'. Predicted XIs show a first-choice-looking side. Next is OFI Crete on 10 Dec. Famalicão last played on 6 Nov, three weeks of preparation.",
+        "motivation": "Benfica 2nd on 28 points after 11, chasing Porto (36 from 12), and need the three points. Famalicão 10th/11th on 13 points. Not a derby. Marco Silva appointed June 2026; Ricardo Silva took over around 19 Oct, permanent in early Nov. No change in the last 7 days.",
+        "form": "Benfica league 9W 1D 1L, 30-10 (only loss 1-3 at Porto; 2-2 at home to Viseu). Sportsgambler: unbeaten in their last 10 home league games. Famalicão 3W 4D 4L, 15-14; won 4-0 at Nacional and Rio Ave but lost 1-4 at home to Alverca and 0-3 at Braga. No xG found.",
+        "h2h": "Benfica have won 15 of 16 home games against Famalicão, who have never won at the Luz (diadejogo, Flashscore); 23 wins in 31 meetings overall (Sapo). Last meeting, May 2026, 2-2 at Famalicão.",
+        "odds": "DraftKings (12:10 UTC): Benfica -600 (1.17), draw +700, Famalicão +1300, opened -600 / +1100, no move against Benfica; de-vigged about 80.5 / 11.7 / 7.1. Betclic (Flashscore): 1.17 / 7.25 / 13.00, about 80 / 13 / 7. Sportsgambler US prices (28 Nov): Benfica -714, draw +575, Famalicão +1200 (about 82%), Over 2.5 -263, BTTS No -154. Independent books agree with each other and sit within about 4 points of Polymarket's 84.4%. No Stake or Rainbet prices.",
+        "models": "No bookmaker-free model forecast found (Kickoff, Foresportia, Forebet, Opta, ClubElo not found). Bola na Rede predicts 2-1 Benfica (opinion).",
+        "venue_weather": "Estádio da Luz, Lisbon, Benfica's normal home ground, 20:15 UTC. No weather or pitch report found."
       },
-      "reason": "Started from the market (84.4 / 10.3 / 5.3) and moved toward the two bookmakers (about 80 / 13 / 7): 81 / 12.5 / 6.5. Caution for the 0-4 at Plzeň four days ago, injury doubts over Aursnes, no confirmed XIs, a single lineup source and no model. Benfica need the points and dominate this fixture at home. Low because lineups, press conferences and models are missing.",
-      "main_risk": "A post-Plzeň hangover leaves Benfica sloppy against a deep, rested Famalicão and it ends 1-1 or 2-2, as in May and at home to Viseu this season.",
+      "reason": "Midday second pass (full re-research). From the market (84.4 / 10.3 / 5.3) moved toward Betclic and DraftKings (about 80 / 12-13 / 7): 81.5 / 12 / 6.5. This pass closed the morning gaps: Silva's press conference, three predicted XIs agreeing on a near-first-choice side, a mostly available squad and no adverse price move. Remaining doubts (the 0-4 at Plzeň, Aursnes and the goalkeeper unconfirmed, 10 conceded in 11, no model, no official XI) are reflected in the lower home price. Medium because two independent prices agree within about 5 points. The agent's handicap view (Famalicão +2.5 at 0.60) was dropped because handicap legs have underperformed in our record; the under 4.5 goals view is kept.",
+      "main_risk": "A post-Plzeň wobble with a changed back line or goalkeeper lets a rested, compact Famalicão take a point, ending 1-1 or 2-2 as in the last meeting.",
       "sources": [
+        "https://www.abola.pt/noticias/marco-silva-anteve-o-famalicao-apos-derrota-pesada-2026112914063177479",
+        "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/11/29/futebol-marco-silva-antevisao-jogo-benfica-famalicao-12-jornada-liga-betclic",
+        "https://sapo.pt/artigo/benfica-x-fc-famalicao-antevisao-ausencias-e-onzes-provaveis-6b0cb6e4c5870b6e089fbcc3",
+        "https://www.ojogo.pt/futebol/artigo/benfica-pode-fugir-ao-sporting-o-onze-provavel-frente-ao-famalicao/18153730",
+        "https://www.zerozero.pt/jogo/2026-11-30-benfica-fc-famalicao/12278135",
+        "https://www.sportsgambler.com/betting-tips/football/benfica-vs-famalicao-prediction-lineups-odds-2026-11-30/",
         "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-benfica-famalicao-onde-ver-antevisao-formacoes-esperadas-e-odds/rkFshww2/",
-        "https://diadejogo.pt/noticias/benfica-famalicao-a-que-horas-onde-ver-2026-11-30",
-        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Primeira_Liga",
-        "https://www.abola.pt/futebol/jogo/benfica-famalicao-11216356",
-        "https://www.dn.pt/desporto/ricardo-silva-assume-em-definitivo-o-comando-tcnico-do-famalico",
-        "https://www.rtp.pt/noticias/benfica/marco-silva-e-o-novo-treinador-do-benfica-com-contrato-ate-2028_d1746228",
-        "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/conferencia-de-marco-silva-em-direto"
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Primeira_Liga"
       ],
-      "views": {},
+      "views": {
+        "ou_4.5_under": 0.75
+      },
       "prices": []
     },
     {
