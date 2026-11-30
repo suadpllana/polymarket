@@ -1,0 +1,272 @@
+{
+  "date": "2026-11-30",
+  "researched_at": "2026-11-30T06:59:53Z",
+  "summary": "Thin Monday: 8 of 13 games researched (Primeira Liga, Serie A, La Liga, Süper Lig, KHL and a CS2 series). Two kept at medium: CSKA Moscow at home to Shanghai (KHL; 1xBet and Winline agree with Polymarket at about 80%; CSKA first in the West and won the last meeting 5-0; goalies unconfirmed) and Espanyol v Getafe, used as draw no bet (DraftKings and 22bet agree; Getafe without the suspended Djene and on four straight defeats; the draw is near 30%, so no straight win). Excluded: NIP v NAVI (fixture, round and roster could not be verified). Rated low: Benfica (lost 0-4 at Plzeň on Thursday; single lineup source), Braga at Casa Pia (inconsistent form; Casa Pia have beaten them twice recently; no second price), Atalanta at Lecce (key absentees, draw risk), Trabzonspor at Göztepe (only one second price) and Metallurg at Sibir (goalies unconfirmed). Skipped: Beşiktaş v Galatasaray (derby), Milan at Cagliari (DraftKings drift from -160 to -135), and games under 60% or starting too soon. The slip is two legs at about 1.64, below the usual range: about 63% to land, still negative expected value. It is weak and short of the 1.8 target.",
+  "games": [
+    {
+      "id": "1478742",
+      "exclude": true,
+      "reason": "Could not verify the fixture beyond the Polymarket title (NIP v Natus Vincere, Bo3, PGL Major Singapore Stage 2). HLTV and Liquipedia returned 403, and searches found no Stage 2 schedule, Swiss round, standings, elimination or advancement status, or results for either team, and no independent bookmaker price. The only NIP data was a Stage 1 Bo1 page (NIP beat M80; roster adamb/Krimbo/sjuush/stavn/xKacpersky, 1W-4L in the last five series), while a search snippet named different players, so the roster is unconfirmed.",
+      "main_risk": "Fixture, round, stakes and roster unverified, with no independent price to check NAVI's 71.5%.",
+      "sources": [
+        "https://blast.tv/cs/tournaments/pgl-singapore-major-2026/match/a307b935/nip-m80/matchups",
+        "https://rg.org/news/esports/navi-g2-vrs-points-pgl-major-singapore-invite-race",
+        "https://pley.gg/cs2/nip-all-but-safe-as-the-singapore-major-race-heads-to-bucharest/"
+      ]
+    },
+    {
+      "id": "1478740",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1478739",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1308626",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1444413",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1443445",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.23,
+        "draw": 0.27,
+        "away": 0.5
+      },
+      "checks": {
+        "team_news": "Corriere Salentino (28 Nov) and SOS Fanta (27 Nov): Lecce without Kaba (muscle injury, several weeks), Ilic and Pierotti; Berisha and Monteiro back. Atalanta without Carnesecchi (Sportiello in goal), Hien, Kossounou and Pompei; Kristensen back. No suspensions named. No 28/29 Nov press-conference text found.",
+        "lineups": "Corriere Salentino and SOS Fanta agree on the Lecce 4-3-3 (Falcone; Veiga, Gaspar, Tiago Gabriel, Gallo; Coulibaly, Ngom, Maleh; N'Dri, Geubbels, Fatah) and Atalanta's 4-2-3-1 core (Sportiello; Bellanova, Scalvini; Kessié, Ederson; De Ketelaere; Krstović), differing at full-back/centre-back and on Elmas/Rowe/Zalewski. No official XI yet.",
+        "rotation": "Coaches Di Francesco (Lecce) and Sarri (Atalanta). Lecce lost at Lazio last time. SOS Fanta hints Sarri may rotate after European football; the date and opponent of Atalanta's latest European game (Conference League) were not found. Expected changes unknown.",
+        "motivation": "Serie A matchday 13; Eurosport says Lecce have 10 points from 12. Current table not retrieved. Not a derby. Sarri established; no manager change in the last 7 days.",
+        "form": "Lecce lost at Lazio. Eurosport's Atalanta form line looked unreliable (it names an odd opponent), so form is treated as unverified.",
+        "h2h": "Eurosport (unverified): Atalanta unbeaten in six league meetings with Lecce (five wins, one draw), won the last three trips to Lecce 9-0 on aggregate.",
+        "odds": "DraftKings: Lecce 3.85, draw 3.70, Atalanta 1.80, de-vigged 23.9 / 24.9 / 51.2; opened Atalanta 1.87, so it moved toward Atalanta; Polymarket 24h -1.9%, within 3%. No second bookmaker price (Infobetting 403).",
+        "models": "No bookmaker-free model found.",
+        "venue_weather": "Stadio Via del Mare, Lecce, normal home venue, 18:30 local (17:30 UTC). No weather or pitch information found."
+      },
+      "reason": "Stayed close to the market (22.7 / 25.7 / 51.7) and moved the draw up to 27%: Atalanta miss Carnesecchi, Hien, Kossounou and Pompei, may rotate after European football, and Lecce are low-scoring at home. A straight win is not allowed (draw over 25%); no second bookmaker, model, table or confirmed XI, so low.",
+      "main_risk": "A draw: a patched Atalanta defence and possible rotation fail to break down a compact Lecce, or concede late.",
+      "sources": [
+        "https://www.corrieresalentino.it/2026/11/lecce-atalanta-le-probabili-formazioni-di-francesco-ritrova-berisha-sarri-punta-sul-grande-ex-krstovic/",
+        "https://www.sosfanta.com/news/lecce-atalanta-rowe-zalewski-elmas-geubbels-e-stulic-fantacalcio/",
+        "https://www.eurosport.it/calcio/serie-a/2026-2027/lecce-atalanta-probabili-formazioni-statistiche-quando-e-dove-vederla_sto23358989/story.shtml",
+        "https://www.tuttomercatoweb.com/serie-a/sarri-finale-ajax-ero-incazzato-errore-concesso-noi-2286259",
+        "https://www.fantacalcio.it/serie-a/calendario/13/2026-27/lecce-atalanta/18079",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261130"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1444296",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.48,
+        "draw": 0.3,
+        "away": 0.22
+      },
+      "checks": {
+        "team_news": "Previews agree Getafe lose centre-back Djene (suspended after a red card). Other Getafe absences reported inconsistently: Uche (ACL) and Juanmi (long-term knee) out; Carvajal, Abqar and Boselli injured or late fitness tests depending on the site; Davinchi forced off at half-time on Thursday and a doubt; Mangala sent off on Thursday with unclear suspension status. Espanyol: Riedel suspended, Calatrava (knee, season), Kike García and Urko González unavailable, Expósito likely back. No Sarabia or Bordalás press-conference text found.",
+        "lineups": "Two predicted XIs (Mightytips, Tipmantips), both unconfirmed. They agree on the Espanyol keeper (Fortuño), Cabrera, Lozano, Milla, Fernández and on Getafe's front two (Ünal, Satriano), but disagree on Espanyol's back-line shape and midfield.",
+        "rotation": "Espanyol's last game was a 1-0 win at Athletic, after 0-0 v Deportivo and a Copa del Rey exit at Sestao River. Getafe played in the Conference League on Thursday (0-1 Brighton) after a 0-3 home loss to Atlético. No expected rotation found; Getafe's Thursday load and the Mangala/Davinchi issues could force changes.",
+        "motivation": "Espanyol 11th/12th with 15 pts from 13, about 3 points above the drop zone; Getafe 18th with 12 pts (8 scored, 21 conceded). Both need points; not a derby. Eder Sarabia replaced Manolo González on 28 Oct 2026 (33 days ago); Bordalás in post at Getafe.",
+        "form": "Espanyol: W 1-0 Athletic, D 0-0 Deportivo, W 1-0 Villarreal, L 1-2 Sestao (cup), L 1-2 Racing Santander; three league games unbeaten with clean sheets, but five home games without a win. Getafe: L 0-3 Atlético, L 0-2 Villarreal, L 0-1 Brighton, W 3-1 Sevilla, W 3-2 Lebrijana (cup); no goals in their last three and all six league away games lost. No xG found.",
+        "h2h": "Last meeting 21 Mar 2026: Espanyol 1-2 Getafe. Since 2020 about 5 Espanyol wins, 4 Getafe, 1 draw; draws rare in this pairing, but both sides' recent low scoring points to a tight game.",
+        "odds": "DraftKings (ESPN, 06:55 UTC) 1.95 / 3.20 / 4.40, de-vigged about 48.7 / 29.7 / 21.6; opened Espanyol +115, Getafe +245. 22bet (via Mightytips) 2.19 / 3.32 / 3.88, de-vigged about 45.0 / 29.7 / 25.4. Tipmantips Espanyol about 2.02; Football Whispers 2.10. Polymarket 49.5 / 29.5 / 21.0, up 4.2% toward Espanyol in 24h. Independent prices within about 1-4.5 points on Espanyol and 0.2 on the draw. The Espanyol move is explained by Getafe's news (Djene suspended, injuries, four straight defeats). No Stake or Rainbet prices.",
+        "models": "No bookmaker-free forecast found (Forebet 403; no Opta Analyst page for this fixture).",
+        "venue_weather": "RCDE Stadium, Cornellà, Espanyol's home ground, 20:00 UTC. No weather or pitch information found. Getafe travel from Madrid after a Thursday European game."
+      },
+      "reason": "Started from the market (49.5 / 29.5 / 21) and trimmed Espanyol to 48% for five home games without a win, a mid-table side, 22bet lower on Espanyol, no model and unconfirmed lineups; draw 30%, Getafe 22%. The line move toward Espanyol is explained by Getafe's absences and form (Djene suspended, four straight defeats, no goals in three, six straight away losses). A straight win is not allowed (draw over 25%); double chance at about 78% is the only leg considered.",
+      "main_risk": "A low-scoring draw or late Getafe goal: Espanyol have won one of their last six home games and Bordalás's defence-first Getafe suit 0-0 or 1-1.",
+      "sources": [
+        "https://footballwhispers.com/blog/espanyol-vs-getafe-prediction-30-11-2026/",
+        "https://www.mightytips.com/football-predictions/espanyol-vs-getafe-prediction-30-11-2026/",
+        "https://www.tipmantips.com/news/espanyol-v-getafe-tips-prediction-bet-builder-la-liga/",
+        "https://www.soccernews.com/sarabia-named-as-gonzalezs-successor-at-espanyol/407141/",
+        "https://www.comuniate.com/en/noticias/38736/eder-sarabia-appointed-espanyol-coach-through-2028",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261130"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1444424",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.81,
+        "draw": 0.125,
+        "away": 0.065
+      },
+      "checks": {
+        "team_news": "Benfica: Aursnes doubtful with a muscle injury (missed three games, Flashscore); Barreiro out until December at the earliest (thigh); Prestianni back from adductor discomfort; a diadejogo teaser says Prestianni and Aursnes should return to the squad. Famalicão: Szucs recovering from a leg muscle injury, Mattara out, Rodrigo Pinheiro back from suspension. No confirmed Marco Silva or Ricardo Silva press-conference report for 28-29 Nov found.",
+        "lineups": "Only one source gave predicted XIs (Flashscore PT): Benfica 4-2-3-1 Samuel Soares; Bah, Tomás Araújo, Lenglet, Dahl; Palhinha, Sudakov; Schjelderup, Echeverri, Prestianni; Pavlidis. Famalicão 4-2-3-1 Carevic; Pinheiro, Rofino, van Breemen, Bondo; Van de Looi, De Amorim; Beney, Pedro Santos, Sorriso; Koutsias. No second source, no official XIs.",
+        "rotation": "Benfica lost 4-0 at Viktoria Plzeň in the Europa League on Thu 26 Nov, ending a nine-game winning run; next is OFI Crete on 10 Dec, so heavy rotation here looks unlikely (unconfirmed). Famalicão last played on 6 Nov (1-0 v Arouca), three weeks of rest. Benfica's last league game was a 3-2 win at Estrela da Amadora.",
+        "motivation": "Benfica 2nd on 28 points after 11 (9W 1D 1L, 30-10), eight behind unbeaten Porto, so they need the win. Famalicão 11th on 13 points. Not a derby. Marco Silva appointed June 2026; Famalicão's Ricardo Silva took over around 19 Oct and was made permanent in early Nov. No change in the last 7 days.",
+        "form": "Benfica league rounds 6-11: W L W W W W (the loss 1-3 at Porto); 2-2 v Viseu at home. The 0-4 at Plzeň is the concern. Famalicão rounds 6-11: D W L W L W, including 4-0 away wins at Rio Ave and Nacional, but 0-3 at Braga and 1-4 at home to Alverca.",
+        "h2h": "Benfica have won 15 of 16 home games against Famalicão and Famalicão have never won at the Luz (Flashscore, diadejogo). Last meeting, May 2026, 2-2 at Famalicão. Famalicão drew 1-1 at home to Sporting this season. No xG found.",
+        "odds": "DraftKings (ESPN, 06:55 UTC): Benfica 1.17, draw 7.5, Famalicão 13.0, opened -600 / +1100, de-vigged about 80.3 / 12.5 / 7.2. Betclic (Flashscore preview): 1.17 / 7.25 / 13.00, de-vigged about 79.9 / 12.9 / 7.2. Both about 4 points below Polymarket's 84.4%, inside the 5-point band but with little cushion. Small move toward Benfica; no adverse move. No Stake or Rainbet prices.",
+        "models": "No bookmaker-free model forecast found (searches returned only older fixtures).",
+        "venue_weather": "Estádio da Luz, Lisbon, Benfica's normal home ground; 20:15 UTC. No weather or pitch report found."
+      },
+      "reason": "Started from the market (84.4 / 10.3 / 5.3) and moved toward the two bookmakers (about 80 / 13 / 7): 81 / 12.5 / 6.5. Caution for the 0-4 at Plzeň four days ago, injury doubts over Aursnes, no confirmed XIs, a single lineup source and no model. Benfica need the points and dominate this fixture at home. Low because lineups, press conferences and models are missing.",
+      "main_risk": "A post-Plzeň hangover leaves Benfica sloppy against a deep, rested Famalicão and it ends 1-1 or 2-2, as in May and at home to Viseu this season.",
+      "sources": [
+        "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-benfica-famalicao-onde-ver-antevisao-formacoes-esperadas-e-odds/rkFshww2/",
+        "https://diadejogo.pt/noticias/benfica-famalicao-a-que-horas-onde-ver-2026-11-30",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Primeira_Liga",
+        "https://www.abola.pt/futebol/jogo/benfica-famalicao-11216356",
+        "https://www.dn.pt/desporto/ricardo-silva-assume-em-definitivo-o-comando-tcnico-do-famalico",
+        "https://www.rtp.pt/noticias/benfica/marco-silva-e-o-novo-treinador-do-benfica-com-contrato-ate-2028_d1746228",
+        "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/conferencia-de-marco-silva-em-direto"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1468809",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.81,
+        "draw": 0.0,
+        "away": 0.19
+      },
+      "checks": {
+        "team_news": "No injuries or suspensions listed for either side on metaratings.ru or tribuna.1xbet.kz (absence of mention, not a confirmed clean report). The CSKA Telegram page returned no posts and khl.ru returned 403, so there is no club or press-conference confirmation. CSKA's goalies: Gamzin, Samonov, Privalov; Shanghai's: Buteets, Khomchenko, Miftakhov.",
+        "lineups": "No starting goalie confirmed or predicted for either team and no lines found; this is the main gap.",
+        "rotation": "CSKA last played 26 Nov (5-1 at Spartak), about four days' rest, no game on 28-29 Nov. Shanghai played 28 Nov (2-3 at Sochi) and are on short rest after travelling to Moscow on a two-game road trip.",
+        "motivation": "Western Conference (tribuna.1xbet.kz): CSKA 1st (30 games, 46 points), Shanghai 8th-9th (31 points, sources differ), still in the playoff race. Not a derby. Coaches Igor Nikitin (CSKA) and Mitch Love (Shanghai); no coach change mentioned, not confirmed from a club page.",
+        "form": "CSKA last 7: W 5-1 Spartak, L 1-3 Dynamo, W 5-0 Shanghai, W 4-2 Lokomotiv, L 1-2 Amur, W 5-1 Torpedo, W 4-1 Sibir. Shanghai have lost 5 (or 8, sources differ) straight: 2-3 Sochi, 2-3 Lada, 0-5 CSKA, 2-3 Amur, 0-5 Lokomotiv; many one-goal losses.",
+        "h2h": "CSKA won the last 5 meetings (5-0 on 20 Nov 2026, 6-5, 2-1, 1-0, 3-2) and 13 of the last 15-16. Several were close, so a one-goal game is plausible.",
+        "odds": "1xBet 3-way regulation (tribuna.1xbet.kz): CSKA 1.428, draw 5.71, Shanghai 6.42, de-vigged about 67.9 / 17.0 / 15.1, about 82% two-way after a pro-rata draw split (a conversion, caveat applies). Winline (metaratings.ru): 3-way 1.35 / 6.00 / 6.80, and CSKA 1.20 including OT/SO with Shanghai 4.50, de-vigging to about 79-83% CSKA. Both agree with Polymarket's 81.5%. Fonbet CSKA -1.5 at 1.70. No Polymarket 24h move. No Stake or Rainbet price.",
+        "models": "No bookmaker-free model found. Table gap (46 v 31 points) and the 5-0 last meeting back the favourite.",
+        "venue_weather": "CSKA Arena, Moscow, CSKA's home (sportschedule.tv, metaratings.ru, tribuna.1xbet.kz); 19:30 MSK (16:30 UTC). Indoor."
+      },
+      "reason": "Polymarket's 81.5% is matched by 1xBet and Winline (about 79-83% two-way). CSKA lead the West at home, have won 13 of the last 15-16 meetings including 5-0 ten days ago, and Shanghai are on a long losing run and played in Sochi on 28 Nov. Trimmed to 81% because goalies are unconfirmed and several meetings were one-goal games.",
+      "main_risk": "Shanghai's goalie stands on his head or CSKA's backup starts, and a one-goal game goes to overtime or a shootout.",
+      "sources": [
+        "https://sportschedule.tv/sport_event/hc-cska-moscow-vs-shanghai-dragons",
+        "https://metaratings.ru/prognozy/hokkey/cska-shanhajskie-drakony-prognoz-na-match-khl-30-noyabrya-2026-goda/",
+        "https://tribuna.1xbet.kz/prognozy/30-11-2026-tsska-vs-shanhai-dragons/",
+        "https://vprognoze.ru/topforecast/8267505-cska-moskva-shanhaj-dregons-2026-11-30.html",
+        "https://statshub.sportradar.com/admiral/en/match/62274398"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1468002",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.34,
+        "draw": 0.0,
+        "away": 0.66
+      },
+      "checks": {
+        "team_news": "Not found: the Sibir and Metallurg Telegram pages returned no readable post text, and two Russian searches found no injury, suspension or coach-change items for either club in the last 7 days.",
+        "lineups": "No starting goalies or lines found for either side (bookmaker-ratings.ru names none; khl.ru 403). Only one source read.",
+        "rotation": "Sibir hosted Neftekhimik (lost 1:3) on 25 Nov (sportbox). Results on Sat 28 or Sun 29 Nov not found, so a back-to-back is unverified. Metallurg face a long Urals-to-Siberia trip.",
+        "motivation": "bookmaker-ratings.ru: Metallurg 1st in the East with 46 points, Sibir 10th with 28. No derby. Coach situation unverified.",
+        "form": "Last 15 games (bookmaker-ratings.ru): Sibir 6 wins, 9 losses; Metallurg 9 wins, 6 losses. Sibir beat Sochi 5:2, then lost 1:3 at home to Neftekhimik. Goals and home/away splits not found.",
+        "h2h": "Metallurg won 7 of the last 10 meetings; the most recent finished 5:2 to Sibir. Sibir lost both play-off games in Magnitogorsk in spring 2026.",
+        "odds": "One book only: Winline 3-way regulation via bookmaker-ratings.ru: Sibir 4.60, draw 4.70, Metallurg 1.60, de-vigged about 21 / 20 / 59; splitting the draw for overtime gives about 70% Metallurg two-way, in line with Polymarket's flat 68.5%. A derived figure from a single book via an aggregator; no line movement found.",
+        "models": "No bookmaker-free model forecast found.",
+        "venue_weather": "Sibir-Arena, Novosibirsk, Sibir's normal home venue, 12:30 UTC (bookmaker-ratings.ru and the KHL match page in search results). Indoor."
+      },
+      "reason": "Fixture verified and the converted Winline price (about 70%) is consistent with Polymarket's 68.5%. Metallurg lead the East and have won 7 of the last 10 meetings. Starting goalies, back-to-back status and coach news are unknown, and 60-70% favourites have hit about 58% against 65% expected, so Metallurg shaded to 66% and rated low.",
+      "main_risk": "Sibir's goalie steals it or overtime decides it, with Metallurg possibly tired from travel and an unconfirmed goalie.",
+      "sources": [
+        "https://bookmaker-ratings.ru/tips/event-hockey-novosibirsk-magnitogorsk/",
+        "https://news.sportbox.ru/Vidy_sporta/Hokkej/KHL/spbnews_NI1983427_Sochi_poterpel_porazhenije_ot_Sibiri_proigrav_11j_iz_12_poslednih_matchej_v_KKhL",
+        "https://sportmail.ru/hockey-khl/407/match/8129706/",
+        "https://stavka.tv/matches/ice-hockey/01-04-2026-metallurg-magnitogorsk-sibir-novosibirsk",
+        "https://t.me/s/hcsibir",
+        "https://t.me/s/metallurgmg"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1444423",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.13,
+        "draw": 0.23,
+        "away": 0.64
+      },
+      "checks": {
+        "team_news": "Voetbalwedden lists no Casa Pia injuries and Sikou Niakaté as Braga's only injury, without saying whether its lists are official. No club or press-conference source found (A Bola, Record, O Jogo, Maisfutebol searches returned old items; zerozero 403). Team news unverified.",
+        "lineups": "Only one XI source (Voetbalwedden, status unstated). Casa Pia: Sequeira; Geraldes, Kaly, D. Sousa, P. Silva Rosas; Clua, Pérez, Livolant; Rego, Pauwels, Araújo. Braga: Fontes; L. Barišić, Lagerbielke, Arrey-Mbi, Travassos; Moutinho, Gorby, Martínez; Victor, Navarro, Horta. No second source.",
+        "rotation": "Casa Pia (FotMob): Taça loss 0-1 on 21 Nov, then this game, then Rio Ave away on 6 Dec; no European games. Braga: FotMob shows this as their next match, then the Taça at Gil Vicente on 3 Jan; no Braga midweek European game found in late Nov, so rotation risk is unverified.",
+        "motivation": "Casa Pia 16th with 8 points from 11 (GD -14), strong relegation motivation. Braga 8th with 17 points (GD +2), chasing a top-4 finish. Not a derby. Coaches Filipe Coelho (Casa Pia) and Carlos Vicens (Braga, kept for 2026/27 per Flashscore PT); no change in the last 7 days found (not exhaustive).",
+        "form": "Casa Pia last 5 (FotMob): W 1-0 at Alpendorada (Taça), W 2-0 at Estrela, L 0-2 v Sporting, D 1-1 at Alverca, L 0-1 (Taça). Braga league: wins over Famalicão and Rio Ave, losses to Sporting, Gil Vicente and Nacional; inconsistent. No xG found.",
+        "h2h": "Braga won 4-0 at home on 26 Oct 2025; Casa Pia won 2-1 at Rio Maior on 10 May 2025 and 2-1 at Braga on 29 Dec 2024. Not one-sided.",
+        "odds": "DraftKings: Casa Pia 7.0, draw 4.4, Braga 1.45, de-vigged 13.5 / 21.5 / 65.0; opened Braga 1.43, a slight drift against Braga, while Polymarket's 24h move was up (65.5% to 66.5%). No second bookmaker price found.",
+        "models": "No Forebet, Opta or ClubElo forecast found.",
+        "venue_weather": "Estádio Municipal de Rio Maior (Voetbalwedden, Futboltotal); FotMob and BeSoccer list Rio Maior as Casa Pia's 2026/27 home ground and they played Sporting there in Aug 2025, so it is treated as their normal home, not a neutral venue (one Apr 2026 preview listed Pina Manique). Kick-off 20:15 UTC. No weather data found."
+      },
+      "reason": "Started from the market (13 / 21 / 66) and lowered Braga about 2.5 points, mostly to the draw: Braga's league form is inconsistent (three losses in six), Casa Pia have beaten Braga twice recently and need points at home. No confirmed XIs, no second bookmaker and no second lineup source, and this is a 60-70% favourite, so low.",
+      "main_risk": "A draw or Casa Pia upset against an inconsistent Braga.",
+      "sources": [
+        "https://www.voetbalwedden.net/wedstrijden/casa-pia-sc-braga/opstellingen",
+        "https://futboltotal.futbol/partido/casa-pia-vs-sc-braga-primeira-liga-2026-11-30",
+        "https://www.fotmob.com/teams/212821/overview/casa-pia",
+        "https://www.sportsmole.co.uk/football/casa-pia/preview/casa-pia-vs-braga-prediction-team-news-lineups_596156.html",
+        "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-2026-27-sc-braga-perde-estrelas-mas-mantem-treinador-e-espreita-champions/UHei9Vh4/",
+        "https://es.besoccer.com/equipo/casa-pia"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1464312",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.27,
+        "draw": 0.25,
+        "away": 0.48
+      },
+      "checks": {
+        "team_news": "Trabzonspor out: Okay Yokuşlu, Batagov (knee surgery), Dju, Aral Şimşir, Folcarelli. Malinovskyi listed back by A Spor but unavailable by Sports Mole (sources disagree). Savić and Muçi were rested for the CSKA Sofia game and could be available; Fabinho and Savić one yellow from suspension. Göztepe: Andre Henrique expected out; goalkeeper Arda Okan suspended per Sports Mole (A Spor still lists Arda). No press-conference text found, only reports of Reis's remarks.",
+        "lineups": "No official XIs. A Spor and Sports Mole agree on Trabzonspor's keeper (Onana) and front line (Salah, Muçi, Saviolo; Onuachu) but not on the back four and midfield. Göztepe XIs broadly similar except the goalkeeper.",
+        "rotation": "Trabzonspor won 2-1 at CSKA Sofia in the Conference League (90+3 winner) with Savić and Muçi rested; their return looks like key players coming back rather than heavy rotation. Next league game Çorum. No evidence of 5+ changes.",
+        "motivation": "Trabzonspor 2nd on 28 points from 12, three behind Galatasaray; Göztepe 10th on 18. Not a derby. Reis took over in September and Stoilov has coached Göztepe since before Dec 2025, so no change in the last 7 days.",
+        "form": "Trabzonspor: 7 straight league wins, 3 straight clean sheets, 8 conceded in 12, 6 from 6 at home but 3W 1D 2L away. Göztepe: league W W W W L W, but 14 of 18 points away; at home 1W 1D 3L from 5. KickOff xG estimate 1.3 v 1.8.",
+        "h2h": "Trabzonspor won 2-1 at Göztepe in Dec 2025; 1-1 at Trabzon in May 2026; Göztepe won 2-1 at home in Oct 2024. KickOff's most likely scoreline 1-1.",
+        "odds": "One bookmaker: bet365 via KickOff: Göztepe 3.10, draw 3.60, Trabzonspor 2.00, de-vigged about 29.3 / 25.2 / 45.4, about 4 points below Polymarket's 49.5% on the away side. Polymarket 24h +3.1% toward Trabzonspor. Nesine/İddaa and OddsPortal prices not found (Forebet 403).",
+        "models": "KickOff algorithm: Trabzonspor 49%, Göztepe 28%, draw 23%. Sports Mole predicts 1-2. No ClubElo or Opta numbers.",
+        "venue_weather": "Gürsel Aksel Stadium, İzmir, Göztepe's own ground; 16:00 UTC. Trabzonspor travel after a midweek trip to Sofia. No weather or pitch report found."
+      },
+      "reason": "Stayed close to the market, moving the draw up to 25% and the away side to 48%, in line with bet365 and KickOff's most likely 1-1. Trabzonspor are strong on form but only 3W 1D 2L away, the lineup is unconfirmed after a midweek European trip, and only one independent price was found. A straight win is not allowed; double chance (about 73%) and draw no bet (64%) are possible only with more evidence, so low.",
+      "main_risk": "A 1-1 or 0-0 draw, or a Göztepe win, with Trabzonspor tired after Sofia or Savić and Muçi not fully fit.",
+      "sources": [
+        "https://www.kickoff.co.uk/turkish-super-lig-predictions-stats-odds/goztepespor-vs-trabzonspor/",
+        "https://www.sportsmole.co.uk/football/goztepe-sk/preview/goztepe-sk-vs-trabzonspor-prediction-team-news-lineups_610081.html",
+        "https://www.aspor.com.tr/trabzonspor/2026/11/30/trabzonspor-icin-liderlik-firsati-iste-thomas-reisin-goztepe-maci-11i",
+        "https://www.haber61.net/trabzonspor/thomas-reis-ten-avrupa-zaferi-sonrasi-net-mesaj-mutlu-ve-gururluyum/650700"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1464722",
+      "exclude": true,
+      "skipped": true
+    }
+  ]
+}
