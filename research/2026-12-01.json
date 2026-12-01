@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
-  "researched_at": "2026-12-01T07:04:43Z",
-  "summary": "No bet this morning. A thin midweek cup day: 18 of 75 games researched (Asian Champions League, DFB-Pokal, Coppa Italia, Copa del Rey, KNVB Beker, League One, Israeli league, KHL and a CS2 decider), and none reached medium confidence. Cup favourites (Inter, Stuttgart, NAC, Go Ahead Eagles, Athletic, Alavés) stay low because rotation could not be confirmed: Inter and NAC got second passes and stayed low (Inter rest Thuram, Barella and their goalkeeper; NAC's coach and expected XI were not found). Excluded: Betis (predicted XIs expect eight or more changes at Extremadura), Maccabi Tel Aviv (venue unclear, listed at Netanya), Reading and Luton (fixture context could not be verified). Rated low: Vissel Kobe, Kashiwa, Johor and Beijing Guoan (no lineups, rotation unknown, mostly a single price), Huddersfield (draw-prone opponent, model at 53%), Avtomobilist and Traktor (goalies unconfirmed, regulation-only prices) and TheMongolz v NAVI (no verified second price). Skipped: women's qualifiers (rule), Bayern (DraftKings drift from -750 to -340), Gladbach and Plymouth (drifts against the favourite). The midday check will look again once more team news is out.",
+  "researched_at": "2026-12-01T12:12:44Z",
+  "summary": "No bet this morning. A thin midweek cup day: 18 of 75 games researched (Asian Champions League, DFB-Pokal, Coppa Italia, Copa del Rey, KNVB Beker, League One, Israeli league, KHL and a CS2 decider), and none reached medium confidence. Cup favourites (Inter, Stuttgart, NAC, Go Ahead Eagles, Athletic, Alavés) stay low because rotation could not be confirmed: Inter and NAC got second passes and stayed low (Inter rest Thuram, Barella and their goalkeeper; NAC's coach and expected XI were not found). Excluded: Betis (predicted XIs expect eight or more changes at Extremadura), Maccabi Tel Aviv (venue unclear, listed at Netanya), Reading and Luton (fixture context could not be verified). Rated low: Vissel Kobe, Kashiwa, Johor and Beijing Guoan (no lineups, rotation unknown, mostly a single price), Huddersfield (draw-prone opponent, model at 53%), Avtomobilist and Traktor (goalies unconfirmed, regulation-only prices) and TheMongolz v NAVI (no verified second price). Skipped: women's qualifiers (rule), Bayern (DraftKings drift from -750 to -340), Gladbach and Plymouth (drifts against the favourite). Midday backup check (12:15 UTC): second passes on Inter, Stuttgart, Go Ahead Eagles and Reading found nothing to lift them: Inter are now excluded (predicted XIs show up to seven changes from Saturday), Stuttgart still have no press conference or second XI, and Go Ahead Eagles and Reading still lack confirmed team news and a second price. No leg reaches medium, so today is a no-bet day rather than a forced slip.",
   "games": [
     {
       "id": "1484433",
@@ -197,23 +197,24 @@
         "away": 0.07
       },
       "checks": {
-        "team_news": "Not found: several Dutch-language searches for injuries, suspensions and a GAE or TOP Oss press conference returned nothing on this tie; the voetbalwedden.net preview has no injury or lineup information.",
+        "team_news": "Deventer Voetbal (30 Nov): GAE's Margaret probably not fully recovered; Haug's place in goal open. No TOP Oss team news; no Oosting press conference found.",
         "lineups": "No predicted or official XI found for either side (voetbalwedden.net lineup page empty; footballcritic 403).",
-        "rotation": "Unverified and the key risk: GAE lost 4-0 at PSV on Saturday; coach J. Oosting; no quote on changes and no confirmed next league fixture. 5+ changes not confirmed, so no exclusion.",
+        "rotation": "Unconfirmed: the only signal is a Deventer Voetbal columnist's guess of few changes (Flataker could start). No coach quote and no next league fixture found. 5+ changes not confirmed.",
         "motivation": "KNVB Beker 2nd round, single leg (voetbalwedden.net: 20:00, ESPN). Eredivisie side v an Eerste Divisie side. No derby or managerial change found. League tables not checked.",
-        "form": "Not found beyond the 0-4 at PSV; a July 2026 friendly finished GAE 4-1 TOP Oss.",
+        "form": "TOP Oss joint 12th in the Eerste Divisie, won their last two (2-1 at De Graafschap, 1-0 v Roda JC) and won 2-1 at PEC Zwolle in the cup's first round. GAE beat Telstar 3-2 and HFC in the cup, then lost 0-4 at PSV.",
         "h2h": "voetbalwedden.net last five: GAE 4-1 (friendly, Jul 2026), TOP Oss 0-4 GAE (Mar 2021), GAE 1-0 (Jan 2021), TOP Oss 1-2 GAE (Sep 2019), TOP Oss 1-0 GAE (Apr 2019). Old sample.",
         "odds": "DraftKings (ESPN, 06:55 UTC) 1.14 / 7.0 / 11.0, unchanged, de-vigged about 79.0 / 12.9 / 8.2. voetbalwedden.net: bet365 1.13 / 7.50 / 13.00 (about 80.8%), Unibet 1.15 / 7.50 / 13.00, TonyBet 1.14 / 7.00 / 12.00, BetMGM 1.16 / 7.50 / 10.50 (capture time not shown). Polymarket 82.6% is 2-4 points above the books; its +12.2% 24h jump is not matched by bookmaker moves.",
         "models": "No bookmaker-free model found.",
         "venue_weather": "De Adelaarshorst, Deventer, GAE's home ground; 20:00 UTC. Single leg with extra time and penalties if level after 90 minutes (pouletips.nl). Pitch and weather not checked."
       },
-      "reason": "Moved from Polymarket (82.6 / 11.7 / 5.6) toward the bookmakers (about 79-81 / 12-13 / 7-8): the Polymarket jump is unexplained, and a possibly rotated GAE after a 0-4 at PSV raises draw and upset risk. Rotation, lineups and press conferences unverified, so low.",
+      "reason": "Midday second pass: still low. Bookmakers de-vig to about 79-81% (Polymarket 82.6%, its jump unexplained). The only rotation signal is a columnist's guess, Margaret is doubtful, and TOP Oss are in form and beat PEC Zwolle away in the first round. No coach quote, predicted XI, model or GAE league context found.",
       "main_risk": "A rotated GAE held to a draw after 90 minutes by a lower-division side, or a late TOP Oss goal.",
       "sources": [
+        "https://www.deventervoetbal.nl/goaheadeagles/adelaarsoog/adelaarsoog-op-top-thuis/",
+        "https://www.voetbalnieuws.nl/nieuws/2165072/deze-eredivisie-clubs-komen-dinsdag-in-actie-in-de-knvb-beker-vn.html",
         "https://www.voetbalwedden.net/wedstrijden/go-ahead-eagles-top-oss/voorbeschouwing",
-        "https://pouletips.nl/knvb-beker/wedstrijd/go-ahead-eagles-top-oss/",
-        "https://nos.nl/l/2628739",
-        "https://www.espn.com/soccer/match/_/gameId/574588/top-oss-go-ahead-eagles"
+        "https://www.kowetfans.nl/oosting-blikt-vooruit-op-knvb-beker-zij-hebben-goede-spelers/",
+        "https://pouletips.nl/knvb-beker/wedstrijd/go-ahead-eagles-top-oss/"
       ],
       "views": {},
       "prices": []
@@ -258,37 +259,18 @@
     },
     {
       "id": "1469826",
-      "exclude": false,
-      "confidence": "low",
-      "p": {
-        "home": 0.77,
-        "draw": 0.15,
-        "away": 0.08
-      },
-      "checks": {
-        "team_news": "Goal (1 Dec): Bastoni out for weeks, Bonny not ready (joins the group Wednesday per Internews24); Calhanoglu absent (reason reported differently); Josep Martínez a minor issue, so Provedel plays; Stones back from a long layoff and unsure to start. Genoa: Sky lists Colombo and Baldanzi injured, Goal lists Baldanzi and Ostigard out.",
-        "lineups": "Predicted XIs disagree: Sky Sport and LaPresse have Provedel; Pavard, Stones, Carlos Augusto; Spence, Jones, Stankovic, Mkhitaryan, Luis Henrique; Lautaro, Pio Esposito, with Thuram rested; Diretta.it has Bisseck, Diouf and Thuram; Fantamaster lists Bastoni (reported out). Genoa 3-4-2-1 in most sources. No official XIs.",
-        "rotation": "Chivu (via Gazzetta, Il Globo, Goal): 'Rispettiamo e onoriamo questa competizione, soprattutto perché siamo i detentori del trofeo' and 'Non voglio che si pensi che sia qualcosa di sperimentale'; Stankovic 'probabilmente giocherà'; Provedel in goal as planned. Goal calls it a robust turnover; Internews24 says four changes; Thuram and Barella rested. Saturday's 4-0 XI not found, so the change count (4-6 possible) is unconfirmed; Lautaro and Jones appear in most XIs.",
-        "motivation": "Coppa Italia round of 16, single tie; Inter are the holders and say they want to defend it. Not a derby. No manager change found (not specifically searched).",
-        "form": "Inter 4-0 Genoa on 28 Nov (LaPresse, Fantamaster). Broader form not retrieved.",
-        "h2h": "Most recent: Inter 4-0 Genoa, 28 Nov. Earlier results not retrieved.",
-        "odds": "DraftKings (ESPN, 06:55 UTC): Inter 1.24, draw 6.5, Genoa 11.0; opened -425 / +850 (Genoa drifted out); de-vigged about 76.7 / 14.6 / 8.7. Diretta.it: bet365 1.25 / 6.00 / 10.00, Sisal 1.22 / 6.50 / 10.00, GoldBet 1.22 / 6.30 / 10.00. Polymarket 79.1%, within about 2-3 points.",
-        "models": "No bookmaker-free model found.",
-        "venue_weather": "San Siro, Milan, 21:00 local (20:00 UTC); referee Crezzini. No weather or pitch information. Goal says a draw after 90 minutes goes straight to penalties; not officially confirmed."
-      },
-      "reason": "Second pass: still low. Polymarket and DraftKings, bet365, Sisal and GoldBet agree within about 2-3 points, and Chivu says he is taking the cup seriously with Lautaro and Jones expected, but the rotation is real (Provedel, Thuram and Barella rested, Stankovic starting, Stones doubtful), the exact change count is unconfirmed (4-6), XIs disagree, no model was found and 90-minute settlement is unverified.",
-      "main_risk": "Heavier rotation than expected lets Genoa, beaten 4-0 on Saturday, hold Inter to a draw after 90 minutes or equalise late.",
+      "exclude": true,
+      "reason": "Midday pass: rotation too heavy. Saturday's 4-0 XI (SOS Fanta official lineup, Sky Sport): Provedel; Bisseck, Akanji, Carlos Augusto; Diouf, Barella, Sučić, Jones, Dimarco; Thuram, Lautaro. The Sky Sport and LaPresse predicted XI for this cup tie (Provedel; Pavard, Stones, Carlos Augusto; Spence, Jones, Stanković, Mkhitaryan, Luis Henrique; Lautaro, Pio Esposito) is 7 changes; Goal calls it a 'robust' turnover with Thuram and Barella rested, Internews24 says four. Predictions range from about 4 to 7 changes, so the expected 5+ changes meet the cup-rotation exclusion. No official XI yet.",
+      "main_risk": "A heavily rotated Inter fails to break Genoa down and the tie is level after 90 minutes.",
       "sources": [
-        "https://www.shango.media/gazzetta-dello-sport-chivu-onoriamo-la-coppa-italia-siamo-campioni-stankovic-tutti-devono-dimostrare-12103506",
-        "https://ilglobo.com/news/inter-chivu-non-snobba-la-coppa-italia-ma-contro-il-genoa-spazio-al-turnover-155515/",
-        "https://www.goal.com/it/notizie/chi-gioca-inter-genoa-di-coppa-italia-e-il-possibile-turnover-per-chivu-stankovic-a-centrocampo-confermato-provedel/blt9d65d6ad12808bc9",
+        "https://www.sosfanta.com/squadra/inter/inter-genoa-le-formazioni-ufficiali-j-martinez-in-tribuna-il-motivo-la-scelta-su-thuram-pio-el-sha-e-sucic/",
         "https://sport.sky.it/calcio/coppa-italia/2026/11/30/inter-genoa-probabili-formazioni-ottavi",
+        "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/inter-genoa/risultato-gol",
         "https://www.lapresse.it/calcio/2026/12/01/coppa-italia-2026-oggi-inter-genoa-orario-probabili-formazioni-e-dove-vederla-in-tv-in-chiaro/",
-        "https://www.diretta.it/news/calcio-coppa-italia-coppa-italia-inter-genoa-dove-vedere-la-partita-probabili-formazioni-e-quote/v1dKCMxg/",
-        "https://www.internews24.com/probabili-formazioni-inter-genoa-chivu-coppa-italia/"
-      ],
-      "views": {},
-      "prices": []
+        "https://www.goal.com/it/notizie/chi-gioca-inter-genoa-di-coppa-italia-e-il-possibile-turnover-per-chivu-stankovic-a-centrocampo-confermato-provedel/blt9d65d6ad12808bc9",
+        "https://www.internews24.com/probabili-formazioni-inter-genoa-chivu-coppa-italia/",
+        "https://www.calcio.com/pronostici/pronostico-inter-genoa-analisi-e-probabili-formazioni-01122026-coppa-italia"
+      ]
     },
     {
       "id": "1469001",
@@ -506,15 +488,36 @@
     },
     {
       "id": "1455005",
-      "exclude": true,
-      "reason": "Could not verify the 1 Dec 2026 fixture details or any current team news: four searches returned only 2025/26 material and BBC Sport was blocked. Only royals.org's table dated 30 Nov 2026 was readable (Reading 8th, 25 pts; Doncaster 21st, 13 pts), without a fixture list. No managerial-change, injury, rotation, second-bookmaker or model data found, so a 64% favourite cannot be cleared.",
-      "main_risk": "Unknown team news and rotation after Saturday, and an unexplained move toward Reading (DraftKings -155 to -200); a draw is the likely failure.",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.63,
+        "draw": 0.21,
+        "away": 0.16
+      },
+      "checks": {
+        "team_news": "Sports Mole (29 Nov): Reading without Benn Ward and Paddy Lane (WhoScored: Ward close to a return, Lane out until the new year). Doncaster's Alfie May may return after being ineligible against parent club Huddersfield. No club press conference found.",
+        "lineups": "One predicted XI (Sports Mole): Reading Pereira; Godwin-Malife, O'Connor, Knight, Roberts; Rinomhota, Wing; Lisbie, Earthy, Kyerewaa; Marriott. Doncaster Simkin; Sterry, Grehan, Pearson, Senior; Bailey, Broadbent; Thomas, Hutchinson, Gotts; May. No second source.",
+        "rotation": "Reading won 4-1 at Sheffield Wednesday on Saturday (three days' rest). Doncaster lost 2-3 to Huddersfield on Thursday, mostly with 10 men. No expected changes reported; league game only.",
+        "motivation": "Table (royals.org, 30 Nov): Reading 8th, 25 pts from 17, about two off the play-offs; Doncaster 21st, 13 pts from 15, in the relegation zone. Both have something to play for; not a derby. Managers Leam Richardson (Reading, per 29 Nov previews; one odds site claims his tenure ended in Aug 2026, unconfirmed) and Grant McCann (Doncaster).",
+        "form": "Reading last six: W D L L L D (Sports Mole), the 4-1 win ending a winless run; 5 of 8 home league games won (+9), season xG 1.92. Doncaster: 1 point from 12, 14 conceded in four (including 1-6 at MK Dons), 5 of 8 away games lost, season xG 1.15.",
+        "h2h": "12 meetings: Reading 8, Doncaster 1, 3 draws (Stats Zone); last season Doncaster won 1-0 in April 2026 and it was 1-1 at Reading in Oct 2025.",
+        "odds": "DraftKings: Reading -215 (about 1.47), draw +380, Doncaster +500; opened -155 / +350; de-vigged about 66 / 19 / 15. Polymarket 64.3 / 20.3 (24h +3.2%). The move is plausibly explained by Reading's 4-1 win and Doncaster's 10-man defeat, not confirmed. No second independent bookmaker found.",
+        "models": "Vitibet model Reading 60% (search snippet). Tipsters all pick Reading.",
+        "venue_weather": "Select Car Leasing Stadium, Reading, 20:00 UTC. No weather or pitch information."
+      },
+      "reason": "Midday retry. Trimmed Reading to 63% with the draw at 21%: Reading at home with strong xG against a struggling Doncaster, but Reading's form was poor before Saturday, the last two meetings were a draw and a Doncaster win, there is no second bookmaker and only one lineup source, and this is a 60-70% favourite, so low.",
+      "main_risk": "A draw or narrow result, with Reading's volatile form and a Doncaster side boosted by May's return.",
       "sources": [
         "https://www.royals.org/table.php",
-        "https://www.sportsmole.co.uk/football/reading/preview/reading-vs-doncaster-prediction-team-news-lineups_584180.html",
-        "https://www.fotmob.com/matches/reading-vs-doncaster/37jwiu",
-        "https://www.skysports.com/football/reading-vs-doncaster-rovers/live/533932"
-      ]
+        "https://www.sportsmole.co.uk/football/reading/preview/reading-vs-doncaster-prediction-team-news-lineups_610138.html",
+        "https://www.mightytips.com/football-predictions/reading-vs-doncaster-prediction-01-12-2026/",
+        "https://www.thestatszone.com/reading-vs-doncaster-rovers-preview-prediction-244548",
+        "https://www.whoscored.com/matches/1989496/preview/england-league-one-2026-2027-reading-doncaster",
+        "https://hellorayo.co.uk/greatest-hits/berkshire-north-hampshire/news/leam-richardson-appointed-reading-fc-manager"
+      ],
+      "views": {},
+      "prices": []
     },
     {
       "id": "1454997",
