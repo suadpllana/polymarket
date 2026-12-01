@@ -237,9 +237,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201",
           "espn_match": "Ipswich Town at Coventry City",
           "decimal": {
-            "home": 2.4,
+            "home": 2.45,
             "draw": 3.45,
-            "away": 2.95
+            "away": 2.85
           },
           "opening": {
             "home": 2.25,
@@ -247,19 +247,19 @@
             "away": 2.95
           },
           "p_devig": {
-            "home": 0.399,
-            "draw": 0.277,
-            "away": 0.324
+            "home": 0.389,
+            "draw": 0.276,
+            "away": 0.335
           },
           "total": 2.5
         },
         "move_24h": {
           "side": "home",
-          "from": 0.405,
-          "to": 0.405,
-          "relative_change": 0
+          "from": 0.395,
+          "to": 0.385,
+          "relative_change": -0.025
         },
-        "fetched_at": "2026-12-01T06:51:52.950Z"
+        "fetched_at": "2026-12-01T12:10:13.341Z"
       }
     },
     {
@@ -296,11 +296,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.655,
+          "from": 0.66,
           "to": 0.665,
-          "relative_change": 0.015
+          "relative_change": 0.008
         },
-        "fetched_at": "2026-12-01T06:51:52.923Z"
+        "fetched_at": "2026-12-01T12:10:13.456Z"
       }
     },
     {
@@ -341,7 +341,7 @@
           "to": 0.655,
           "relative_change": 0.008
         },
-        "fetched_at": "2026-12-01T06:51:53.034Z"
+        "fetched_at": "2026-12-01T12:10:13.468Z"
       }
     },
     {
@@ -379,10 +379,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.58,
-          "to": 0.58,
-          "relative_change": 0
+          "to": 0.575,
+          "relative_change": -0.009
         },
-        "fetched_at": "2026-12-01T06:51:53.041Z"
+        "fetched_at": "2026-12-01T12:10:13.418Z"
       }
     },
     {
@@ -420,10 +420,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.545,
-          "to": 0.55,
-          "relative_change": 0.009
+          "to": 0.555,
+          "relative_change": 0.018
         },
-        "fetched_at": "2026-12-01T06:51:53.034Z"
+        "fetched_at": "2026-12-01T12:10:13.899Z"
       }
     },
     {
@@ -622,11 +622,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.73,
+          "from": 0.785,
           "to": 0.845,
-          "relative_change": 0.158
+          "relative_change": 0.076
         },
-        "fetched_at": "2026-12-01T06:51:53.141Z"
+        "fetched_at": "2026-12-01T12:10:13.779Z"
       }
     },
     {
@@ -663,11 +663,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.735,
+          "from": 0.825,
           "to": 0.825,
-          "relative_change": 0.122
+          "relative_change": 0
         },
-        "fetched_at": "2026-12-01T06:51:53.130Z"
+        "fetched_at": "2026-12-01T12:10:13.751Z"
       }
     },
     {
@@ -704,11 +704,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.735,
+          "from": 0.775,
           "to": 0.805,
-          "relative_change": 0.095
+          "relative_change": 0.039
         },
-        "fetched_at": "2026-12-01T06:51:53.129Z"
+        "fetched_at": "2026-12-01T12:10:13.761Z"
       }
     },
     {
@@ -988,10 +988,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.785,
-          "to": 0.795,
-          "relative_change": 0.013
+          "to": 0.805,
+          "relative_change": 0.025
         },
-        "fetched_at": "2026-12-01T06:51:53.229Z"
+        "fetched_at": "2026-12-01T12:10:13.998Z"
       }
     },
     {
@@ -1108,11 +1108,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.76,
+          "from": 0.765,
           "to": 0.775,
-          "relative_change": 0.02
+          "relative_change": 0.013
         },
-        "fetched_at": "2026-12-01T06:51:53.232Z"
+        "fetched_at": "2026-12-01T12:10:14.166Z"
       }
     },
     {
@@ -1165,11 +1165,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.71,
+          "from": 0.745,
           "to": 0.745,
-          "relative_change": 0.049
+          "relative_change": 0
         },
-        "fetched_at": "2026-12-01T06:51:53.555Z"
+        "fetched_at": "2026-12-01T12:10:14.080Z"
       }
     },
     {
@@ -1206,11 +1206,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.74,
-          "to": 0.745,
-          "relative_change": 0.007
+          "from": 0.745,
+          "to": 0.725,
+          "relative_change": -0.027
         },
-        "fetched_at": "2026-12-01T06:51:53.514Z"
+        "fetched_at": "2026-12-01T12:10:14.183Z"
       }
     },
     {
@@ -1307,7 +1307,7 @@
           "to": 0.735,
           "relative_change": -0.013
         },
-        "fetched_at": "2026-12-01T06:51:53.409Z"
+        "fetched_at": "2026-12-01T12:10:14.281Z"
       }
     },
     {
@@ -1353,10 +1353,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.72,
-          "to": 0.725,
-          "relative_change": 0.007
+          "to": 0.755,
+          "relative_change": 0.049
         },
-        "fetched_at": "2026-12-01T06:51:53.546Z"
+        "fetched_at": "2026-12-01T12:10:14.398Z"
       }
     },
     {
@@ -1393,11 +1393,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.725,
-          "to": 0.715,
-          "relative_change": -0.014
+          "from": 0.72,
+          "to": 0.725,
+          "relative_change": 0.007
         },
-        "fetched_at": "2026-12-01T06:51:53.821Z"
+        "fetched_at": "2026-12-01T12:10:14.440Z"
       }
     },
     {
@@ -1443,10 +1443,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.695,
-          "to": 0.69,
-          "relative_change": -0.007
+          "to": 0.655,
+          "relative_change": -0.058
         },
-        "fetched_at": "2026-12-01T06:51:53.828Z"
+        "fetched_at": "2026-12-01T12:10:14.465Z"
       }
     },
     {
@@ -1492,10 +1492,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.375,
-          "to": 0.685,
-          "relative_change": 0.827
+          "to": 0.67,
+          "relative_change": 0.787
         },
-        "fetched_at": "2026-12-01T06:51:53.906Z"
+        "fetched_at": "2026-12-01T12:10:14.785Z"
       }
     },
     {
@@ -1580,11 +1580,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.675,
-          "to": 0.665,
-          "relative_change": -0.015
+          "from": 0.67,
+          "to": 0.675,
+          "relative_change": 0.007
         },
-        "fetched_at": "2026-12-01T06:51:53.751Z"
+        "fetched_at": "2026-12-01T12:10:14.674Z"
       }
     },
     {
@@ -2089,11 +2089,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.66,
-          "to": 0.645,
-          "relative_change": -0.023
+          "from": 0.635,
+          "to": 0.675,
+          "relative_change": 0.063
         },
-        "fetched_at": "2026-12-01T06:51:54.494Z"
+        "fetched_at": "2026-12-01T12:10:14.761Z"
       }
     },
     {
@@ -2190,7 +2190,7 @@
           "to": 0.645,
           "relative_change": -0.044
         },
-        "fetched_at": "2026-12-01T06:51:54.488Z"
+        "fetched_at": "2026-12-01T12:10:14.754Z"
       }
     },
     {
@@ -2275,11 +2275,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.625,
-          "to": 0.645,
-          "relative_change": 0.032
+          "from": 0.645,
+          "to": 0.665,
+          "relative_change": 0.031
         },
-        "fetched_at": "2026-12-01T06:51:54.427Z"
+        "fetched_at": "2026-12-01T12:10:15.003Z"
       }
     },
     {
@@ -2364,11 +2364,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.64,
-          "to": 0.645,
+          "from": 0.66,
+          "to": 0.665,
           "relative_change": 0.008
         },
-        "fetched_at": "2026-12-01T06:51:54.465Z"
+        "fetched_at": "2026-12-01T12:10:14.995Z"
       }
     },
     {
@@ -2437,11 +2437,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.575,
-          "to": 0.625,
-          "relative_change": 0.087
+          "from": 0.605,
+          "to": 0.615,
+          "relative_change": 0.017
         },
-        "fetched_at": "2026-12-01T06:51:54.674Z"
+        "fetched_at": "2026-12-01T12:10:14.976Z"
       }
     },
     {
@@ -2498,7 +2498,7 @@
           "to": 0.625,
           "relative_change": 0.008
         },
-        "fetched_at": "2026-12-01T06:51:54.753Z"
+        "fetched_at": "2026-12-01T12:10:15.015Z"
       }
     },
     {
@@ -2543,11 +2543,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.67,
-          "to": 0.62,
-          "relative_change": -0.075
+          "from": 0.71,
+          "to": 0.64,
+          "relative_change": -0.099
         },
-        "fetched_at": "2026-12-01T06:51:54.834Z"
+        "fetched_at": "2026-12-01T12:10:15.297Z"
       }
     },
     {
@@ -2640,11 +2640,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.57,
+          "from": 0.58,
           "to": 0.615,
-          "relative_change": 0.079
+          "relative_change": 0.06
         },
-        "fetched_at": "2026-12-01T06:51:54.705Z"
+        "fetched_at": "2026-12-01T12:10:15.221Z"
       }
     },
     {
@@ -2770,11 +2770,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.605,
+          "from": 0.6,
           "to": 0.585,
-          "relative_change": -0.033
+          "relative_change": -0.025
         },
-        "fetched_at": "2026-12-01T06:51:55.027Z"
+        "fetched_at": "2026-12-01T12:10:15.209Z"
       }
     },
     {
@@ -2827,11 +2827,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.63,
-          "to": 0.585,
-          "relative_change": -0.071
+          "from": 0.64,
+          "to": 0.605,
+          "relative_change": -0.055
         },
-        "fetched_at": "2026-12-01T06:51:55.138Z"
+        "fetched_at": "2026-12-01T12:10:15.216Z"
       }
     },
     {
@@ -2900,11 +2900,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.565,
-          "to": 0.585,
-          "relative_change": 0.035
+          "from": 0.575,
+          "to": 0.58,
+          "relative_change": 0.009
         },
-        "fetched_at": "2026-12-01T06:51:55.106Z"
+        "fetched_at": "2026-12-01T12:10:15.583Z"
       }
     },
     {
@@ -2958,10 +2958,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.555,
-          "to": 0.565,
-          "relative_change": 0.018
+          "to": 0.585,
+          "relative_change": 0.054
         },
-        "fetched_at": "2026-12-01T06:51:55.414Z"
+        "fetched_at": "2026-12-01T12:10:15.586Z"
       }
     },
     {
@@ -3015,10 +3015,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.575,
-          "to": 0.56,
-          "relative_change": -0.026
+          "to": 0.57,
+          "relative_change": -0.009
         },
-        "fetched_at": "2026-12-01T06:51:55.414Z"
+        "fetched_at": "2026-12-01T12:10:15.580Z"
       }
     },
     {
@@ -3095,11 +3095,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.58,
-          "to": 0.555,
-          "relative_change": -0.043
+          "from": 0.585,
+          "to": 0.525,
+          "relative_change": -0.103
         },
-        "fetched_at": "2026-12-01T06:51:55.358Z"
+        "fetched_at": "2026-12-01T12:10:15.525Z"
       }
     },
     {
@@ -3185,10 +3185,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.595,
-          "to": 0.545,
-          "relative_change": -0.084
+          "to": 0.535,
+          "relative_change": -0.101
         },
-        "fetched_at": "2026-12-01T06:51:55.405Z"
+        "fetched_at": "2026-12-01T12:10:15.759Z"
       }
     },
     {
@@ -3281,11 +3281,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.54,
+          "from": 0.545,
           "to": 0.545,
-          "relative_change": 0.009
+          "relative_change": 0
         },
-        "fetched_at": "2026-12-01T06:51:55.648Z"
+        "fetched_at": "2026-12-01T12:10:15.835Z"
       }
     },
     {
@@ -3354,11 +3354,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.52,
-          "to": 0.535,
-          "relative_change": 0.029
+          "from": 0.525,
+          "to": 0.525,
+          "relative_change": 0
         },
-        "fetched_at": "2026-12-01T06:51:55.649Z"
+        "fetched_at": "2026-12-01T12:10:15.814Z"
       }
     },
     {
@@ -3484,10 +3484,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.53,
-          "to": 0.525,
-          "relative_change": -0.009
+          "to": 0.515,
+          "relative_change": -0.028
         },
-        "fetched_at": "2026-12-01T06:51:55.680Z"
+        "fetched_at": "2026-12-01T12:10:15.764Z"
       }
     },
     {
@@ -3532,11 +3532,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.51,
+          "from": 0.515,
           "to": 0.505,
-          "relative_change": -0.01
+          "relative_change": -0.019
         },
-        "fetched_at": "2026-12-01T06:51:55.714Z"
+        "fetched_at": "2026-12-01T12:10:16.165Z"
       }
     },
     {
@@ -3581,11 +3581,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.435,
-          "to": 0.505,
-          "relative_change": 0.161
+          "from": 0.45,
+          "to": 0.5,
+          "relative_change": 0.111
         },
-        "fetched_at": "2026-12-01T06:51:56.018Z"
+        "fetched_at": "2026-12-01T12:10:16.148Z"
       }
     },
     {
@@ -3630,11 +3630,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.42,
-          "to": 0.5,
-          "relative_change": 0.19
+          "from": 0.43,
+          "to": 0.495,
+          "relative_change": 0.151
         },
-        "fetched_at": "2026-12-01T06:51:56.002Z"
+        "fetched_at": "2026-12-01T12:10:16.125Z"
       }
     },
     {
@@ -3680,10 +3680,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.48,
-          "to": 0.495,
-          "relative_change": 0.031
+          "to": 0.505,
+          "relative_change": 0.052
         },
-        "fetched_at": "2026-12-01T06:51:56.002Z"
+        "fetched_at": "2026-12-01T12:10:16.125Z"
       }
     },
     {
@@ -3744,11 +3744,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.495,
+          "from": 0.49,
           "to": 0.485,
-          "relative_change": -0.02
+          "relative_change": -0.01
         },
-        "fetched_at": "2026-12-01T06:51:55.901Z"
+        "fetched_at": "2026-12-01T12:10:16.360Z"
       }
     },
     {
@@ -3809,11 +3809,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.53,
-          "to": 0.485,
-          "relative_change": -0.085
+          "from": 0.495,
+          "to": 0.49,
+          "relative_change": -0.01
         },
-        "fetched_at": "2026-12-01T06:51:56.459Z"
+        "fetched_at": "2026-12-01T12:10:16.454Z"
       }
     },
     {
@@ -3858,11 +3858,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.4,
-          "to": 0.48,
-          "relative_change": 0.2
+          "from": 0.47,
+          "to": 0.46,
+          "relative_change": -0.021
         },
-        "fetched_at": "2026-12-01T06:51:56.326Z"
+        "fetched_at": "2026-12-01T12:10:16.483Z"
       }
     },
     {
@@ -3956,10 +3956,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.485,
-          "to": 0.475,
-          "relative_change": -0.021
+          "to": 0.465,
+          "relative_change": -0.041
         },
-        "fetched_at": "2026-12-01T06:51:56.207Z"
+        "fetched_at": "2026-12-01T12:10:16.373Z"
       }
     },
     {
@@ -4005,10 +4005,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.48,
-          "to": 0.475,
-          "relative_change": -0.01
+          "to": 0.495,
+          "relative_change": 0.031
         },
-        "fetched_at": "2026-12-01T06:51:56.219Z"
+        "fetched_at": "2026-12-01T12:10:16.692Z"
       }
     },
     {
@@ -4069,11 +4069,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.485,
-          "to": 0.475,
-          "relative_change": -0.021
+          "from": 0.475,
+          "to": 0.48,
+          "relative_change": 0.011
         },
-        "fetched_at": "2026-12-01T06:51:56.648Z"
+        "fetched_at": "2026-12-01T12:10:16.685Z"
       }
     },
     {
@@ -4126,11 +4126,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.47,
+          "from": 0.475,
           "to": 0.475,
-          "relative_change": 0.011
+          "relative_change": 0
         },
-        "fetched_at": "2026-12-01T06:51:56.648Z"
+        "fetched_at": "2026-12-01T12:10:16.682Z"
       }
     },
     {
@@ -4199,11 +4199,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.63,
+          "from": 0.455,
           "to": 0.475,
-          "relative_change": -0.246
+          "relative_change": 0.044
         },
-        "fetched_at": "2026-12-01T06:51:56.723Z"
+        "fetched_at": "2026-12-01T12:10:16.773Z"
       }
     },
     {
@@ -4264,11 +4264,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.575,
+          "from": 0.475,
           "to": 0.465,
-          "relative_change": -0.191
+          "relative_change": -0.021
         },
-        "fetched_at": "2026-12-01T06:51:56.728Z"
+        "fetched_at": "2026-12-01T12:10:17.052Z"
       }
     },
     {
@@ -4353,11 +4353,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.42,
-          "to": 0.465,
-          "relative_change": 0.107
+          "from": 0.445,
+          "to": 0.475,
+          "relative_change": 0.067
         },
-        "fetched_at": "2026-12-01T06:51:57.015Z"
+        "fetched_at": "2026-12-01T12:10:16.984Z"
       }
     },
     {
@@ -4451,10 +4451,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.455,
-          "to": 0.465,
-          "relative_change": 0.022
+          "to": 0.425,
+          "relative_change": -0.066
         },
-        "fetched_at": "2026-12-01T06:51:57.028Z"
+        "fetched_at": "2026-12-01T12:10:17.009Z"
       }
     },
     {
@@ -4789,11 +4789,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.44,
-          "to": 0.455,
-          "relative_change": 0.034
+          "from": 0.445,
+          "to": 0.425,
+          "relative_change": -0.045
         },
-        "fetched_at": "2026-12-01T06:51:57.267Z"
+        "fetched_at": "2026-12-01T12:10:17.011Z"
       }
     },
     {
@@ -4863,10 +4863,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.475,
-          "to": 0.455,
-          "relative_change": -0.042
+          "to": 0.48,
+          "relative_change": 0.011
         },
-        "fetched_at": "2026-12-01T06:51:57.314Z"
+        "fetched_at": "2026-12-01T12:10:17.236Z"
       }
     },
     {
@@ -4927,11 +4927,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.34,
-          "to": 0.455,
-          "relative_change": 0.338
+          "from": 0.345,
+          "to": 0.38,
+          "relative_change": 0.101
         },
-        "fetched_at": "2026-12-01T06:51:57.239Z"
+        "fetched_at": "2026-12-01T12:10:17.252Z"
       }
     },
     {
@@ -4993,10 +4993,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.445,
-          "to": 0.445,
-          "relative_change": 0
+          "to": 0.44,
+          "relative_change": -0.011
         },
-        "fetched_at": "2026-12-01T06:51:57.250Z"
+        "fetched_at": "2026-12-01T12:10:17.285Z"
       }
     },
     {
@@ -5065,11 +5065,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.46,
-          "to": 0.445,
-          "relative_change": -0.033
+          "from": 0.455,
+          "to": 0.465,
+          "relative_change": 0.022
         },
-        "fetched_at": "2026-12-01T06:51:57.495Z"
+        "fetched_at": "2026-12-01T12:10:17.257Z"
       }
     },
     {
@@ -5122,11 +5122,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.345,
-          "to": 0.425,
-          "relative_change": 0.232
+          "from": 0.465,
+          "to": 0.435,
+          "relative_change": -0.065
         },
-        "fetched_at": "2026-12-01T06:51:57.595Z"
+        "fetched_at": "2026-12-01T12:10:17.509Z"
       }
     },
     {
@@ -5188,10 +5188,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.41,
-          "to": 0.415,
-          "relative_change": 0.012
+          "to": 0.425,
+          "relative_change": 0.037
         },
-        "fetched_at": "2026-12-01T06:51:57.516Z"
+        "fetched_at": "2026-12-01T12:10:17.501Z"
       }
     },
     {
@@ -5284,11 +5284,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.415,
-          "to": 0.415,
-          "relative_change": 0
+          "from": 0.42,
+          "to": 0.435,
+          "relative_change": 0.036
         },
-        "fetched_at": "2026-12-01T06:51:57.502Z"
+        "fetched_at": "2026-12-01T12:10:17.517Z"
       }
     },
     {
@@ -5341,11 +5341,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.37,
-          "to": 0.405,
-          "relative_change": 0.095
+          "from": 0.385,
+          "to": 0.4,
+          "relative_change": 0.039
         },
-        "fetched_at": "2026-12-01T06:51:57.859Z"
+        "fetched_at": "2026-12-01T12:10:17.560Z"
       }
     },
     {
@@ -5398,11 +5398,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.265,
-          "to": 0.405,
-          "relative_change": 0.528
+          "from": 0.405,
+          "to": 0.365,
+          "relative_change": -0.099
         },
-        "fetched_at": "2026-12-01T06:51:57.912Z"
+        "fetched_at": "2026-12-01T12:10:17.876Z"
       }
     },
     {
@@ -5480,10 +5480,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.41,
-          "to": 0.405,
-          "relative_change": -0.012
+          "to": 0.425,
+          "relative_change": 0.037
         },
-        "fetched_at": "2026-12-01T06:51:57.938Z"
+        "fetched_at": "2026-12-01T12:10:17.755Z"
       }
     },
     {
@@ -5540,7 +5540,7 @@
           "to": 0.385,
           "relative_change": -0.072
         },
-        "fetched_at": "2026-12-01T06:51:57.778Z"
+        "fetched_at": "2026-12-01T12:10:17.781Z"
       }
     },
     {
@@ -5609,11 +5609,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.395,
-          "to": 0.375,
-          "relative_change": -0.051
+          "from": 0.365,
+          "to": 0.385,
+          "relative_change": 0.055
         },
-        "fetched_at": "2026-12-01T06:51:58.207Z"
+        "fetched_at": "2026-12-01T12:10:17.847Z"
       }
     },
     {
@@ -5867,12 +5867,12 @@
       },
       "data": {
         "move_24h": {
-          "side": "away",
-          "from": 0.375,
-          "to": 0.37,
-          "relative_change": -0.013
+          "side": "home",
+          "from": 0.37,
+          "to": 0.375,
+          "relative_change": 0.014
         },
-        "fetched_at": "2026-12-01T06:51:58.209Z"
+        "fetched_at": "2026-12-01T12:10:18.198Z"
       }
     },
     {
@@ -5909,11 +5909,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.4,
-          "to": 0.017,
-          "relative_change": -0.957
+          "from": 0.0045000000000000005,
+          "to": 0.006500000000000001,
+          "relative_change": 0.444
         },
-        "fetched_at": "2026-12-01T06:51:58.393Z"
+        "fetched_at": "2026-12-01T12:10:18.090Z"
       }
     }
   ]
