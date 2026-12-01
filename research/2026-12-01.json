@@ -1,0 +1,793 @@
+{
+  "date": "2026-12-01",
+  "researched_at": "2026-12-01T07:04:43Z",
+  "summary": "No bet this morning. A thin midweek cup day: 18 of 75 games researched (Asian Champions League, DFB-Pokal, Coppa Italia, Copa del Rey, KNVB Beker, League One, Israeli league, KHL and a CS2 decider), and none reached medium confidence. Cup favourites (Inter, Stuttgart, NAC, Go Ahead Eagles, Athletic, Alavés) stay low because rotation could not be confirmed: Inter and NAC got second passes and stayed low (Inter rest Thuram, Barella and their goalkeeper; NAC's coach and expected XI were not found). Excluded: Betis (predicted XIs expect eight or more changes at Extremadura), Maccabi Tel Aviv (venue unclear, listed at Netanya), Reading and Luton (fixture context could not be verified). Rated low: Vissel Kobe, Kashiwa, Johor and Beijing Guoan (no lineups, rotation unknown, mostly a single price), Huddersfield (draw-prone opponent, model at 53%), Avtomobilist and Traktor (goalies unconfirmed, regulation-only prices) and TheMongolz v NAVI (no verified second price). Skipped: women's qualifiers (rule), Bayern (DraftKings drift from -750 to -340), Gladbach and Plymouth (drifts against the favourite). The midday check will look again once more team news is out.",
+  "games": [
+    {
+      "id": "1484433",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.34,
+        "draw": 0,
+        "away": 0.66
+      },
+      "checks": {
+        "team_news": "No roster change or stand-in found for either side (navi.gg and two searches); unverified rather than confirmed clean.",
+        "lineups": "Not confirmed; HLTV, egamersworld and tips.gg returned 403. Map vetoes known only at the start.",
+        "rotation": "Stage 2 round 5 decider. NAVI lost round 4 to NIP 1-2; TheMongolz lost round 4 to Astralis 1-2. Same schedule load. navi.gg and egamersworld list different start times (30 Nov 12:00 CET v 1 Dec 11:00), not reconciled.",
+        "motivation": "Both 2-2 in Stage 2; winner advances to Stage 3, loser out. Equal, maximal stakes.",
+        "form": "NAVI 2-2 at this Major including the loss to NIP. TheMongolz beat Lynn Vision and FlyQuest, lost to THE ONE and Astralis. NAVI took bronze at IEM Beijing 2026 but were swept 0-2 by TheMongolz there in November.",
+        "h2h": "2026 meetings: NAVI lead 3-2 (navi.gg); TheMongolz won the most recent, 2-0 at IEM Beijing in November.",
+        "odds": "Polymarket NAVI 69.5%, up from 65.5% in 24h. Search-snippet prices only (pages not opened): Thunderpick 2.80 / 1.38 and another listing 2.88 / 1.42 (about 67% NAVI); a third 2.36 / 1.50 (about 61%). Not independently verified.",
+        "models": "No current HLTV ranking or Valve standing found; a week-old Polymarket Stage 3 qualification page is stale.",
+        "venue_weather": "PGL Major Singapore 2026, LAN in Singapore, neutral for both."
+      },
+      "reason": "Bo3 Stage 2 decider at the Singapore Major. NAVI are favoured by the market and by snippet prices of about 61-67%, but lost to NIP in round 4, were swept by TheMongolz in their last meeting, and the Polymarket move toward NAVI is unexplained. Trimmed to 66%; low because the only independent prices are unverified snippets and this is a 60-70% favourite.",
+      "main_risk": "NAVI's volatility in a bo3 decider: TheMongolz can win it on map picks, as they did 2-0 in November.",
+      "sources": [
+        "https://navi.gg/en/publications/pgl-major-singapore-2026-vs-mongolz",
+        "https://egamersworld.com/counterstrike/match/EkelrEtLNEx/the-mongolz-vs-navi--W8jg7b9EE",
+        "https://tips.gg/article/pgl-singapore-major-2026-stage-2-round-4-recap-round-5-betting-predictions-event-story/",
+        "https://www.freetips.com/esports/the-mongolz-vs-natus-vincere-betting-predictions-20261130-0036/",
+        "https://www.lines.com/prediction-markets/sports/esports/pgl-major-singapore-2026-qualify-to-stage-3",
+        "https://rg.org/news/esports/navi-betboom-iem-beijing-2026-third-place-bronze-singapore-major"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1484480",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1449627",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1473533",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.36,
+        "draw": 0,
+        "away": 0.64
+      },
+      "checks": {
+        "team_news": "No injury or suspension information found (sportmail match page, Lada fan Telegram page; Traktor's Telegram page returned no posts). No coach change found, not confirmed on club sites.",
+        "lineups": "No expected or confirmed starting goalie for either team; Mishurov played for Lada in the 0:1 loss to Lokomotiv on 27 Nov. Goalies are the biggest unknown.",
+        "rotation": "Lada last played 27 Nov (0:1 v Lokomotiv); Traktor 26 Nov (3:2 OT v Avtomobilist). No game on 29-30 Nov found for either, not proven. Traktor travel from Chelyabinsk to Togliatti.",
+        "motivation": "Sportmail: Lada 31 GP, 4 wins, 19 losses, goals 50:102, 23 pts; Traktor 32 GP, 11 wins, 11 losses, goals 83:84, 47 pts. Lada far weaker. No derby.",
+        "form": "Lada last five: L 0:1 Lokomotiv, W 3:2 Shanghai, L 2:7, L 1:3, W 4:3 OT. Traktor: W 3:2 OT Avtomobilist, W 5:2 v Lada (24 Nov), L 1:4 Sibir, W v SKA. Traktor's goal difference is only about even.",
+        "h2h": "Traktor dominate: 5:2 (24 Nov 2026), 4:2 (Feb 2026), 6:1 (Dec 2025), 6:0, 4:1, 5:0 (2025); sportmail mentions an eight-game Traktor winning streak over Lada. Earlier 2023-24 meetings included several OT games.",
+        "odds": "Only a 3-way regulation price (sportmail; identical at Fonbet, Winline, Paribet): Lada 3.50, draw 4.30, Traktor 1.87, de-vigged about 27 / 22 / 51; a rough conversion gives Traktor about 62-64% two-way, a little below Polymarket's 66.5%. No two-way price found. Polymarket moved 65.5% to 66.5% in 24h.",
+        "models": "No bookmaker-free model found.",
+        "venue_weather": "Lada Arena, Togliatti, Lada's home rink; 18:00 local (15:00 UTC). Indoor."
+      },
+      "reason": "Traktor are far better than Lada and have won all six recent meetings, but their own goal difference is only even, goalies and back-to-backs are unverified, and the only price is a 3-way regulation line converting slightly below the market. Trimmed to 64%; a 60-70% favourite, so low.",
+      "main_risk": "An overtime coin flip or a strong Lada goalie at home, with both starters unknown.",
+      "sources": [
+        "https://sportmail.ru/hockey-khl/407/match/8129423/",
+        "https://t.me/s/hclada",
+        "https://t.me/s/hc_traktor",
+        "https://www.sport-express.ru/hockey/L/matchcenter/129406/",
+        "https://www.sports.ru/betting/blogs/1119726.html"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1473322",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.62,
+        "draw": 0.0,
+        "away": 0.38
+      },
+      "checks": {
+        "team_news": "No injury reports found. Sportmail notes Barys goalie Hunter Shepard terminated his contract on 17 Nov, so Barys' goalie situation is unclear. No coach change found (not proven absent).",
+        "lineups": "No expected or confirmed starting goalies found for either team (Avtomobilist's Telegram page showed only a stub).",
+        "rotation": "Avtomobilist last played 26 Nov (2-3 OT at Traktor), Barys 27 Nov (7-4 v SKA); no game on 29-30 Nov found, but lists may be incomplete. Barys travel from Astana.",
+        "motivation": "Sportmail: Avtomobilist 30 GP, 46 pts (GF 81, GA 72); Barys 32 GP, 47 pts (GF 101, GA 91). Both mid-table; the favourite is not clearly better in the table. No derby.",
+        "form": "Avtomobilist: L 0-1 at Sibir, W 4-2 at Torpedo, L 2-4 v Dynamo Moscow, L 2-3 OT at Traktor (3 losses in 4, weak scoring). Barys: L 1-3 at Avangard, L 1-2 at Dynamo Minsk, W v Severstal, W 7-4 v SKA.",
+        "h2h": "Last 10: Avtomobilist 6, Barys 4; recent results alternate (Avto 4-1 on 26 Oct 2026, Barys 4-1 on 14 Oct 2026), several via OT/SO.",
+        "odds": "Only a 3-way regulation price: Winline/Paribet/Fonbet 1.75 / 4.30 / 4.05 (identical across books), de-vigged about 54 / 22 / 24, converting to about 66-67% after OT, near Polymarket's 65.5%; not an independent two-way price. Polymarket moved 65.0% to 65.5% in 24h.",
+        "models": "No bookmaker-free model found; the near-equal table does not back a 65% favourite.",
+        "venue_weather": "UGMK Arena, Yekaterinburg, 14:00 UTC, Avtomobilist's home. Indoor."
+      },
+      "reason": "Started from 65.5% and moved down to 62%: near-equal teams in the table, Avtomobilist have lost 3 of 4 with weak scoring, goalies unconfirmed, and only a 3-way regulation price found. A 60-70% favourite, so low.",
+      "main_risk": "Goalie variance and overtime in a volatile series, with Avtomobilist on a poor run.",
+      "sources": [
+        "https://bookmaker-ratings.ru/tips/event-hockey-avtomobilist-barys/",
+        "https://sportmail.ru/hockey-khl/407/match/8129424/",
+        "https://t.me/s/hc_avto",
+        "https://www.sport-express.net/hockey/L/matchcenter/124521/",
+        "https://www.nur.kz/sport/hockey/2323145-kanadskiy-legioner-pokinul-barys-iz-za-tyazheloy-travmy/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1474663",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1473755",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1483516",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.84,
+        "draw": 0.1,
+        "away": 0.06
+      },
+      "checks": {
+        "team_news": "No injury, suspension or doubt list found for either side after two searches plus the Jets' site and J.League English news. Kobe coach Michael Skibbe, Jets coach Mark Milligan; no coaching change found, but no 29-30 Nov press conference either.",
+        "lineups": "No predicted or confirmed XIs found (a listing says not yet available; dailysports.net 403).",
+        "rotation": "Kobe beat JEF United 3-1 in J1 on 28 Nov (Sports Mole), three days before this game, and reportedly lost 3-1 to Cong An in the ACL on 24 Nov. Kobe's next fixture not found; whether Skibbe rotates is unknown. No confirmed heavy rotation, but a real doubt.",
+        "motivation": "Sports Mole East table after 5 games: Kashima 13, Kobe 12 (2nd), Gamba 11; Newcastle Jets 16th with 0 points (7 scored, 21 conceded), effectively out. Kobe not mathematically through and the top-2 seeding is contested. Kobe 5th in J1 (mid-season). Not a derby.",
+        "form": "Kobe: beat JEF 3-1 on 28 Nov; earlier ACL wins 2-0 v Jeonbuk and 3-2 v Ratchaburi; J1 record 9W 3D 4L, 27-17. Jets: 0W 5L in the ACL, including 7-1 at Kashima and 5-2 at Kyoto. A-League form not found.",
+        "h2h": "No recent competitive meeting found.",
+        "odds": "DraftKings (ESPN, 06:55 UTC): Kobe -800 (1.125), draw +850, Jets +1500, de-vigged about 86.5 / 9.4 / 5.1, consistent with Polymarket 86.3 / 9.2 / 4.5. Opened -550 / +1100, so the price moved toward Kobe; Polymarket +4.8% in 24h. No second bookmaker found.",
+        "models": "No Opta, ClubElo or Forebet forecast found.",
+        "venue_weather": "Noevir Stadium Kobe, normal home venue; 7pm local (10:00 UTC). Jets travel from Australia (9-10 hour flight, 2-hour time difference). No weather or pitch information."
+      },
+      "reason": "The Jets are 0-5 with a -14 goal difference and nothing to play for, and Kobe still want the top-2 seeding, so Kobe are a heavy favourite. Shaded to 84% because Kobe play three days after a league game with rotation unknown, no lineups or team news were found, and there is no independent second price, so low.",
+      "main_risk": "A rotated Kobe held to a draw or beaten by a late Jets goal against a low block.",
+      "sources": [
+        "https://newcastlejetsfc.com.au/?p=328509",
+        "https://www.jleague.jp/en/news/article/35210/",
+        "https://www.sportsmole.co.uk/football/afc-champions-league/",
+        "https://www.sportsmole.co.uk/football/j1-league/",
+        "https://sportscafe.in/football/live/international/afc-champions-league/kob-vs-new-6726165/match-details",
+        "https://www.thestar.com.my/sport/football/2026/10/27/soccer-komatsu-header-seals-another-asian-champions-league-win-for-kobe",
+        "https://www.espn.com/soccer/standings/_/league/AFC.CHAMPIONS/sort/points"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1416976",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.82,
+        "draw": 0.12,
+        "away": 0.06
+      },
+      "checks": {
+        "team_news": "No injury, suspension or doubt information found (searches, voetbalwedden.net, pouletips.nl, nac.nl). NAC's head coach is unclear: Voetbalkrant (7 Sep 2026) reports Carl Hoefkens sacked after five matchdays with assistants in temporary charge; no dated report of a permanent replacement found. Well over 7 days ago, so not an exclusion.",
+        "lineups": "No confirmed or predicted XI from a reliable source (pouletips.nl formations only).",
+        "rotation": "Unverified: no coach words or expected-changes report found. NAC's next league game is Sunday 6 Dec at home to Volendam (nac.nl), so rotation is plausible. A 5+ change side cannot be ruled out. Single-leg second round with extra time and penalties.",
+        "motivation": "NAC play in the Eerste Divisie (second tier), not the Eredivisie; an undated Voetbalkrant table shows them 2nd with 34 points after 17 matchdays, promotion contenders. Genemuiden are sixth in the Derde Divisie A (bsiderats.nl), an amateur side two tiers below. No derby.",
+        "form": "Genemuiden beat FC Dordrecht 3-2 in the first round (28 Oct 2026) and lost 2-3 at Staphorst (22 Sep). An unverified summary gives NAC four wins and a 0-0 in their last five. No xG.",
+        "h2h": "No recent competitive meetings found.",
+        "odds": "DraftKings (ESPN): NAC 1.14, draw 6.5, Genemuiden 13.0; opened -800 / +1000. voetbalwedden.net: bet365 1.15 / 7.00-7.50 / 13-14, BetMGM 1.15 / 6.75 / 13.50, TonyBet 1.14 / 6.60 / 13.00, Unibet 1.15 / 7.00 / 14.00; de-vigged about 84 / 12 / 6, agreeing with Polymarket's 84.2%. Polymarket +15.8% toward NAC in 24h, unexplained.",
+        "models": "Pouletips.nl model (90 minutes): NAC 79%, draw 14%, Genemuiden 7%.",
+        "venue_weather": "Rat Verlegh Stadion, Breda, NAC's home ground (nac.nl, bsiderats.nl); 19:00 UTC. No weather or pitch report."
+      },
+      "reason": "Second pass: still low. Bookmakers agree with the market at about 84%, and a second-placed Eerste Divisie side at home to a sixth-placed Derde Divisie amateur team supports a big favourite. But no coach quotes or expected XI were found, a league game on Sunday makes rotation plausible, the Pouletips model is lower (79%), NAC have lost to amateurs in the cup before (Barendrecht, Oct 2024), and the 15.8% jump is unexplained.",
+      "main_risk": "A heavily rotated NAC held level or beaten by an organised amateur side over 90 minutes.",
+      "sources": [
+        "https://www.voetbalwedden.net/wedstrijden/genemuiden-nac-breda/voorbeschouwing",
+        "https://pouletips.nl/knvb-beker/wedstrijd/nac-breda-genemuiden/",
+        "https://www.nac.nl/wedstrijden",
+        "https://www.bsiderats.nl/nieuws/nac-thuis-tegen-sc-genemuiden-in-tweede-ronde-beker",
+        "https://www.voetbalkrant.com/nieuws/2026-09-07/carl-hoefkens-verrassend-ontslagen-na-amper-vijf-speeldagen",
+        "https://www.omroepbrabant.nl/nieuws/6026258/NAC-ontslaat-trainer-Carl-Hoefkens:-'Genoodzaakt-deze-stap-te-nemen'"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1416979",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.8,
+        "draw": 0.13,
+        "away": 0.07
+      },
+      "checks": {
+        "team_news": "Not found: several Dutch-language searches for injuries, suspensions and a GAE or TOP Oss press conference returned nothing on this tie; the voetbalwedden.net preview has no injury or lineup information.",
+        "lineups": "No predicted or official XI found for either side (voetbalwedden.net lineup page empty; footballcritic 403).",
+        "rotation": "Unverified and the key risk: GAE lost 4-0 at PSV on Saturday; coach J. Oosting; no quote on changes and no confirmed next league fixture. 5+ changes not confirmed, so no exclusion.",
+        "motivation": "KNVB Beker 2nd round, single leg (voetbalwedden.net: 20:00, ESPN). Eredivisie side v an Eerste Divisie side. No derby or managerial change found. League tables not checked.",
+        "form": "Not found beyond the 0-4 at PSV; a July 2026 friendly finished GAE 4-1 TOP Oss.",
+        "h2h": "voetbalwedden.net last five: GAE 4-1 (friendly, Jul 2026), TOP Oss 0-4 GAE (Mar 2021), GAE 1-0 (Jan 2021), TOP Oss 1-2 GAE (Sep 2019), TOP Oss 1-0 GAE (Apr 2019). Old sample.",
+        "odds": "DraftKings (ESPN, 06:55 UTC) 1.14 / 7.0 / 11.0, unchanged, de-vigged about 79.0 / 12.9 / 8.2. voetbalwedden.net: bet365 1.13 / 7.50 / 13.00 (about 80.8%), Unibet 1.15 / 7.50 / 13.00, TonyBet 1.14 / 7.00 / 12.00, BetMGM 1.16 / 7.50 / 10.50 (capture time not shown). Polymarket 82.6% is 2-4 points above the books; its +12.2% 24h jump is not matched by bookmaker moves.",
+        "models": "No bookmaker-free model found.",
+        "venue_weather": "De Adelaarshorst, Deventer, GAE's home ground; 20:00 UTC. Single leg with extra time and penalties if level after 90 minutes (pouletips.nl). Pitch and weather not checked."
+      },
+      "reason": "Moved from Polymarket (82.6 / 11.7 / 5.6) toward the bookmakers (about 79-81 / 12-13 / 7-8): the Polymarket jump is unexplained, and a possibly rotated GAE after a 0-4 at PSV raises draw and upset risk. Rotation, lineups and press conferences unverified, so low.",
+      "main_risk": "A rotated GAE held to a draw after 90 minutes by a lower-division side, or a late TOP Oss goal.",
+      "sources": [
+        "https://www.voetbalwedden.net/wedstrijden/go-ahead-eagles-top-oss/voorbeschouwing",
+        "https://pouletips.nl/knvb-beker/wedstrijd/go-ahead-eagles-top-oss/",
+        "https://nos.nl/l/2628739",
+        "https://www.espn.com/soccer/match/_/gameId/574588/top-oss-go-ahead-eagles"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1453441",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1483517",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.77,
+        "draw": 0.15,
+        "away": 0.08
+      },
+      "checks": {
+        "team_news": "No injury, suspension or doubt information found for either side after four searches plus J.League ACLE pages; sportscafe lists squad info as not yet available. Brayan Perea (Cong An) in good scoring form. No 29-30 Nov press conferences found.",
+        "lineups": "No predicted or confirmed XI found (Voetbalwedden: not yet announced).",
+        "rotation": "Not verified: neither side's last or next fixture could be confirmed, so rotation size is unknown.",
+        "motivation": "J.League ACLE East table (25 Nov, after 5 games): Kashiwa 4th on 10 (GD +6), Cong An 9th on 7 (GD -1), on the top-8 line. Top 8 qualify; neither secured, and Cong An need points. No derby. Manager changes not found.",
+        "form": "Kashiwa 3W 1D 1L in the ACLE, 10 scored, 4 conceded (5-1 v Port at home, 0-0 at Ratchaburi). Cong An 2W 1D 2L, 7 scored, 8 conceded. No xG or home/away split.",
+        "h2h": "No previous meeting found. Kashiwa's possession style has produced a goalless draw against Ratchaburi, so the draw route is real.",
+        "odds": "DraftKings (ESPN, 06:55 UTC): 1.21 / 7.0 / 11.0, unchanged since opening, de-vigged about 79.6 / 13.6 / 7.8, close to Polymarket 79.6 / 12.7 / 7.65. Polymarket 24h +0.6%. No second independent bookmaker found.",
+        "models": "No bookmaker-free model found.",
+        "venue_weather": "Sankyo Frontier Kashiwa Stadium, Kashiwa, home venue; 10:00 UTC. Cong An travel from Vietnam (5-6 hours). Weather and pitch not found."
+      },
+      "reason": "Started from about 80% and trimmed to 77% with the draw at 15%: team news, lineups, rotation and a second price could not be verified, Cong An are on the top-8 line and need points, and Kashiwa have drawn 0-0 despite dominance. Positives: 4th, +6 GD, a 5-1 home win, no drift. Only DraftKings agrees with Polymarket, not independent enough for medium.",
+      "main_risk": "A draw or narrow result in which Kashiwa's possession fails to convert against a Cong An side with an in-form striker, possibly with Kashiwa rotating.",
+      "sources": [
+        "https://www.jleague.jp/en/acle/standings/2026/",
+        "https://www.jleague.jp/en/news/article/35266/",
+        "https://www.jleague.jp/en/news/article/35111/",
+        "https://sportscafe.in/football/live/international/afc-champions-league/kas-vs-cng-an-nhn-dn-6726163/match-details",
+        "https://www.voetbalwedden.net/wedstrijden/cong-an-ha-noi-kashiwa-reysol/opstellingen",
+        "https://dailysports.net/stat/football/cong-an-ha-noi-vs-kashiwa-reysol/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1469826",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.77,
+        "draw": 0.15,
+        "away": 0.08
+      },
+      "checks": {
+        "team_news": "Goal (1 Dec): Bastoni out for weeks, Bonny not ready (joins the group Wednesday per Internews24); Calhanoglu absent (reason reported differently); Josep Martínez a minor issue, so Provedel plays; Stones back from a long layoff and unsure to start. Genoa: Sky lists Colombo and Baldanzi injured, Goal lists Baldanzi and Ostigard out.",
+        "lineups": "Predicted XIs disagree: Sky Sport and LaPresse have Provedel; Pavard, Stones, Carlos Augusto; Spence, Jones, Stankovic, Mkhitaryan, Luis Henrique; Lautaro, Pio Esposito, with Thuram rested; Diretta.it has Bisseck, Diouf and Thuram; Fantamaster lists Bastoni (reported out). Genoa 3-4-2-1 in most sources. No official XIs.",
+        "rotation": "Chivu (via Gazzetta, Il Globo, Goal): 'Rispettiamo e onoriamo questa competizione, soprattutto perché siamo i detentori del trofeo' and 'Non voglio che si pensi che sia qualcosa di sperimentale'; Stankovic 'probabilmente giocherà'; Provedel in goal as planned. Goal calls it a robust turnover; Internews24 says four changes; Thuram and Barella rested. Saturday's 4-0 XI not found, so the change count (4-6 possible) is unconfirmed; Lautaro and Jones appear in most XIs.",
+        "motivation": "Coppa Italia round of 16, single tie; Inter are the holders and say they want to defend it. Not a derby. No manager change found (not specifically searched).",
+        "form": "Inter 4-0 Genoa on 28 Nov (LaPresse, Fantamaster). Broader form not retrieved.",
+        "h2h": "Most recent: Inter 4-0 Genoa, 28 Nov. Earlier results not retrieved.",
+        "odds": "DraftKings (ESPN, 06:55 UTC): Inter 1.24, draw 6.5, Genoa 11.0; opened -425 / +850 (Genoa drifted out); de-vigged about 76.7 / 14.6 / 8.7. Diretta.it: bet365 1.25 / 6.00 / 10.00, Sisal 1.22 / 6.50 / 10.00, GoldBet 1.22 / 6.30 / 10.00. Polymarket 79.1%, within about 2-3 points.",
+        "models": "No bookmaker-free model found.",
+        "venue_weather": "San Siro, Milan, 21:00 local (20:00 UTC); referee Crezzini. No weather or pitch information. Goal says a draw after 90 minutes goes straight to penalties; not officially confirmed."
+      },
+      "reason": "Second pass: still low. Polymarket and DraftKings, bet365, Sisal and GoldBet agree within about 2-3 points, and Chivu says he is taking the cup seriously with Lautaro and Jones expected, but the rotation is real (Provedel, Thuram and Barella rested, Stankovic starting, Stones doubtful), the exact change count is unconfirmed (4-6), XIs disagree, no model was found and 90-minute settlement is unverified.",
+      "main_risk": "Heavier rotation than expected lets Genoa, beaten 4-0 on Saturday, hold Inter to a draw after 90 minutes or equalise late.",
+      "sources": [
+        "https://www.shango.media/gazzetta-dello-sport-chivu-onoriamo-la-coppa-italia-siamo-campioni-stankovic-tutti-devono-dimostrare-12103506",
+        "https://ilglobo.com/news/inter-chivu-non-snobba-la-coppa-italia-ma-contro-il-genoa-spazio-al-turnover-155515/",
+        "https://www.goal.com/it/notizie/chi-gioca-inter-genoa-di-coppa-italia-e-il-possibile-turnover-per-chivu-stankovic-a-centrocampo-confermato-provedel/blt9d65d6ad12808bc9",
+        "https://sport.sky.it/calcio/coppa-italia/2026/11/30/inter-genoa-probabili-formazioni-ottavi",
+        "https://www.lapresse.it/calcio/2026/12/01/coppa-italia-2026-oggi-inter-genoa-orario-probabili-formazioni-e-dove-vederla-in-tv-in-chiaro/",
+        "https://www.diretta.it/news/calcio-coppa-italia-coppa-italia-inter-genoa-dove-vedere-la-partita-probabili-formazioni-e-quote/v1dKCMxg/",
+        "https://www.internews24.com/probabili-formazioni-inter-genoa-chivu-coppa-italia/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1469001",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.755,
+        "draw": 0.15,
+        "away": 0.095
+      },
+      "checks": {
+        "team_news": "Not found: no injury or suspension list and no Hoeneß press conference (29/30 Nov) in four searches or on the bundesliga.com match page.",
+        "lineups": "One source only: bundesliga.com predicted Stuttgart 3-4-2-1 with Bredlow in goal, Hendriks, Chabot, Jaquez, Mittelstädt, Stiller, Promel, Leweling, Nartey, Undav, Pejcinovic; Dresden 4-2-3-1 with Grill, Rossipal, Müller, Muhamedbegović, Sterner, Raschl, Wagner, Bobzien, Hauptmann, Čović, Daferner. No second source, so agreement untested; Bredlow and Pejcinovic hint at rotation.",
+        "rotation": "Unverified: Stuttgart played Frankfurt on Saturday and at Inter last Wednesday, but no result or XI was found for either, so expected changes are unknown. Cup rotation is the main risk and stays unresolved; 5+ changes not confirmed, so no exclusion.",
+        "motivation": "DFB-Pokal round of 16, single leg; both play to progress. No derby. Dresden are a 2. Bundesliga side (table not reliably found). Coach situations not verified.",
+        "form": "Stuttgart reached the last 16 with 4-0 at Hansa Rostock and 1-0 at Paderborn. Dresden won 6-0 at Westfalia Rhynern in round 1. No current form, xG or splits found.",
+        "h2h": "Only the 2022 DFB-Pokal first round found: Dresden 0-1 Stuttgart.",
+        "odds": "DraftKings (ESPN, 06:55 UTC): Stuttgart 1.26 (-390), draw 6.5, Dresden 9.0, de-vigged about 75.8 / 14.7 / 9.5; opened -425 / +750, a drift of about 1.7%. Polymarket 77.1 / 13.9 / 9.0 (24h toward Stuttgart). Wincomparator aggregator: best Stuttgart 1.24 (1xbet), Dresden 12.5 (Betsson); weak support.",
+        "models": "Wincomparator algorithm 76.75 / 15.88 / 7.38 (commercial, not independent). No Opta, ClubElo or Forebet page found.",
+        "venue_weather": "MHPArena, Stuttgart (home), 17:00 UTC. No weather or pitch information."
+      },
+      "reason": "Market, DraftKings and an aggregator model agree around 76-77%, so stayed near the market, trimming Stuttgart and raising the draw to 15%: rotation after Inter and Frankfurt is unverified, no press conference or second predicted XI was found, and whether the market settles on 90 minutes was not checked. Low because the key cup risk could not be confirmed.",
+      "main_risk": "Heavy Stuttgart rotation after Inter and Frankfurt, a low-block Dresden, and a level score after 90 minutes.",
+      "sources": [
+        "https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/vfb-stuttgart-vs-sg-dynamo-dresden/lineup",
+        "https://www.wincomparator.com/predictions/stuttgart-dynamo-dresden-8947295/",
+        "https://www.fotmob.com/de/teams/8480/overview/players",
+        "https://www.espn.com/soccer/team/_/id/7017",
+        "https://www.stuttgarter-zeitung.de/sport/vfb-stuttgart-im-dfb-pokal-auf-diesen-gegner-trifft-der-vfb-im-achtelfinale-79630313.html",
+        "https://www.sport1.de/news/fussball/dfb-pokal/2022/07/sieg-in-dresden-stuttgart-meistert-erste-pokal-hurde-knapp"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1454076",
+      "exclude": true,
+      "reason": "Expected heavy rotation. Fixture verified (Copa del Rey 2nd round, single leg, Francisco de la Hera, Almendralejo, 20:00 UTC; Extremadura a 1ª RFEF side). Betis lost 0-1 to Rayo on Sat 28 Nov. Two predicted XIs (muchodeporte, elmira) expect a 'rotación masiva' (Conde, Ortiz, Llorente, Valentín Gómez, Bernal, Fidalgo, Deossa, Riquelme, Parrott and others), 5+ and likely 8+ changes from the Rayo side, with Parrott saved for Sunday's league game. VAVEL says the 21-man list includes regulars, so the XI is not official, but the expected 5+ changes meet the cup-rotation exclusion. Absent: Lo Celso (sprain), Ruibal (suspended). No second bookmaker price found; the market moved toward Betis (DraftKings -270 to -320) against the rotation signal.",
+      "main_risk": "A heavily rotated Betis, after a league defeat and with a league game on Sunday, drawing or losing at a lower-division home side over 90 minutes.",
+      "sources": [
+        "https://www.muchodeporte.com/real-betis/el-posible-once-del-betis-ante-el-extremadura-en-la-segunda-ronda-de-la-copa-del-rey/",
+        "https://www.elmira.es/articulo/futbol/posible-alineacion-real-betis-extremadura-copa-rey-once-garantias-evitar-sustos/20261130145927631813.html",
+        "https://www.vavel.com/es/futbol/2026/11/30/betis/1281575-conozcamos-a-los-elegidos-para-el-encuentro-de-copa-del-rey.html",
+        "https://www.alairelibre.cl/futbol/extremadura-vs-betis-horario-donde-ver-copa-del-rey-2026/"
+      ]
+    },
+    {
+      "id": "1454077",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.09,
+        "draw": 0.2,
+        "away": 0.71
+      },
+      "checks": {
+        "team_news": "Athletic out: Dani Vivian (calf), Gorka Guruzeta (ACL), Maroan Sannadi (hamstring), Unai Egiluz (ACL); Yuri Berchiche a doubt after asking to come off at Málaga (FutbolFantasy, 30 Nov). Terzić reported no new absences. No Numancia injury list published (Goal).",
+        "lineups": "No predicted XI found from any source (FutbolFantasy's lineup page and bet365 News not readable). Numancia reportedly play five at the back in the Copa (Terzić).",
+        "rotation": "Athletic's coach is Edin Terzić (announced 5 May 2026). On 30 Nov he said there will be 'unas cuantas rotaciones' (a few), as against Prat, because of the short turnaround, without a number (SoriaNoticias, COPE). Athletic won 4-3 at Málaga on Sat 28 Nov. 5+ changes not confirmed, not ruled out.",
+        "motivation": "Copa del Rey second round, single leg at Numancia. Numancia lead Segunda Federación Group V with one league loss and beat Real Oviedo in the previous round; a full stadium expected. Terzić says he takes the Copa seriously. Not a derby.",
+        "form": "Numancia lead their Segunda Federación group. Athletic won a wild 4-3 at Málaga. Goals, xG and splits not found.",
+        "h2h": "No recent competitive meeting verified.",
+        "odds": "Polymarket Athletic 74.4%, draw 17.3%, Numancia 8.4% (little move). DraftKings (ESPN): Athletic -300, draw +450, Numancia +800 (opened -320), de-vigged about 73 / 17.5 / 9.5. No second independent bookmaker found.",
+        "models": "No bookmaker-free model found.",
+        "venue_weather": "Los Pajaritos, Soria, 21:00 local (20:00 UTC). Cold, high-altitude city in December; no forecast or pitch report found."
+      },
+      "reason": "Fixture verified (Infobae/EFE). Market and DraftKings agree at about 73-74%. Shaded Athletic to 71% with the draw at 20% because Terzić has confirmed 'a few' rotations three days after a 4-3 game, Yuri is a doubt, there is no predicted XI, and the cold and pitch in Soria are unchecked. Low because rotation size is unknown and there is no second price.",
+      "main_risk": "A rotated Athletic on a cold, poor pitch against a compact five-back Numancia, level after 90 minutes or a late equaliser.",
+      "sources": [
+        "https://www.infobae.com/espana/agencias/2026/11/23/numancia-athletic-atletico-paso-sevilla-y-extremadura-betis-en-segunda-ronda/",
+        "https://sorianoticias.com/noticia/2026-11-30-edin-terzi-anuncia-rotaciones-en-el-athletic-ante-el-numancia-ellos-estan-listos-para-competir-120-minutos-si-hace-falta-139495",
+        "https://www.futbolfantasy.com/copa-del-rey/noticias/155975-el-athletic-ultima-la-copa-pendiente-de-yuri-y-sin-nueva",
+        "https://www.cope.es/emisoras/pais-vasco/deportes-vizcaya/noticias/terzic-activa-copa-athletic-percibe-ilusion-competicion-20261130_3485204.html",
+        "https://www.beinsports.com/en-us/soccer/la-liga/articles/terzic-announced-as-valverdes-successor-at-athletic-2026-05-05"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1469752",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454160",
+      "exclude": true,
+      "reason": "Venue unclear: FotMob lists this fixture (Ligat ha'Al round 12, 1 Dec, 18:00 UTC) at Netanya Stadium rather than Kiryat Shmona, as was the Feb 2026 meeting (Sports Mole), pointing to a displaced home ground, while Starting11 still shows Kiryat Shmona Municipal Stadium; not confirmed on a club or league page. No confirmed lineups, independent odds, manager-change check or table found either.",
+      "main_risk": "Displaced or unclear venue with conflicting listings, and little else verified; Kiryat Shmona have lost 4 of 5 but Maccabi lost 2-3 to Hapoel Tel Aviv recently.",
+      "sources": [
+        "https://www.fotmob.com/matches/hapoel-ironi-kiryat-shmona-vs-maccabi-tel-aviv-fc/th9b4",
+        "https://starting11.com/fixtures/ironi-kiryat-shmona-vs-maccabi-tel-aviv",
+        "https://www.sportsmole.co.uk/football/israeli-premier-league/ironi-kiryat-shmona-vs-maccabi-tel-aviv_game_239101.html"
+      ]
+    },
+    {
+      "id": "1454073",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.12,
+        "draw": 0.21,
+        "away": 0.67
+      },
+      "checks": {
+        "team_news": "Alavés coach Quique Sánchez Flores. FutbolFantasy (30 Nov): Hugo Novoa (hamstring), Carlos Benavídez (adductor), Facundo Garcés and Mikel Rodríguez (both ACL) out; Ángel Pérez muscular fatigue; Lucas Boyé back after a virus; 21 players listed. Gimnástica injuries not found (coach Mario Gutiérrez gave the pre-match press conference).",
+        "lineups": "No predicted XI found (only the 21-man list readable; Ceroacero 403).",
+        "rotation": "FutbolFantasy says Quique announced rotations, with three reserve-team players in the cup squad; in the previous round he changed all lines including the goalkeeper. Alavés won at the Bernabéu at the weekend and play again in the league on Friday 4 Dec, so heavy rotation is likely; 5+ changes not confirmed.",
+        "motivation": "Alavés ninth in Primera, three points off Europe. Gimnástica low in Segunda Federación, just ended an 11-game winless run, knocked out UD Ourense 3-1; about 2,000 tickets sold. No derby; no manager change found.",
+        "form": "Gimnástica: poor league run but a cup win over Ourense. Alavés: won at Real Madrid in the league, beat Anaitasuna in the cup first round. No xG found.",
+        "h2h": "Sources disagree (Ceroacero lists four Copa meetings; another site none; one piece recalls a Gimnástica penalty win in Dec 2000); not verified.",
+        "odds": "Polymarket Alavés 71.7%, draw 18.2%. DraftKings (ESPN) Gimnástica +750, draw +425, Alavés -280 (opened -290); Polymarket 24h -1.4%. No second bookmaker found.",
+        "models": "No bookmaker-free model found.",
+        "venue_weather": "Campos de El Malecón, Torrelavega (about 6,000), the lower-division side's home; 20:00 UTC. Pitch and weather not found."
+      },
+      "reason": "Shaded Alavés about 5 points to 67% with the draw at 21%: Quique announced rotations with reserve players, a league game follows on Friday, four injuries, a motivated home amateur side and an unknown pitch, and no second price or model. Low because the XI and number of changes are unconfirmed.",
+      "main_risk": "Heavy Alavés rotation on a poor pitch against a motivated home side, leading to a 90-minute draw or a late equaliser.",
+      "sources": [
+        "https://futbolfantasy.com/copa-del-rey/noticias/156002-el-alaves-ultima-la-copa-con-boye-recuperado-y-cuatro-ba",
+        "https://cantabrialdia.com/gimnastica-copa-del-rey-deportivo-alaves-malecon/",
+        "https://eldiariocantabria.publico.es/deportes/licencia-para-sonar/20261130170351202351.html",
+        "https://www.gasteizhoy.com/alaves-copa-segunda-ronda-2026/",
+        "https://www.comuniate.com/noticias/38063/quique-avisa-con-rotaciones-y-abre-la-puerta-a-los-menos-habituales-ante-el-athletic"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1454069",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1484639",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1455004",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1483519",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.63,
+        "draw": 0.22,
+        "away": 0.15
+      },
+      "checks": {
+        "team_news": "No injury, suspension or doubt reports found for either side after three searches (English and Korean) plus starting11 and sportscafe. No 29-30 Nov press conferences found.",
+        "lineups": "No confirmed or named predicted XIs. starting11 rates JDT 'Mixed' (76% of XI kept over 6 games) and Daejeon 'Rotates' (35% kept).",
+        "rotation": "starting11 says Daejeon played a K League 1 match three days earlier, so rotation is likely; opponent, result and changes not confirmed. JDT's last and next fixtures not found.",
+        "motivation": "Table and stakes not reliably verified (sources conflict; the AFC MD6 page found was last season's). J.League's ACLE East table (25 Nov) has Johor 7th on 8 and Daejeon 10th on 7 after 5 games. Daejeon manager Hwang Sun-hong; JDT's manager unclear (Xisco Muñoz per The Star). No change in the last 7 days found, not ruled out. No derby.",
+        "form": "Daejeon reportedly beat Kyoto 1-0 at home and lost 0-1 to Vissel Kobe; JDT beat Pohang 2-0 on 12 Oct. No xG or home/away split.",
+        "h2h": "No previous meeting found.",
+        "odds": "Only DraftKings (ESPN, 06:55 UTC): Johor -230 (1.43), draw +380 (4.8), Daejeon +550 (6.5), de-vigged about 66.5 / 18.5 / 13.5, close to Polymarket's 66%. Opened -190 / +450; Polymarket 24h +5.6% toward Johor; the move is unexplained beyond likely Daejeon rotation. No second bookmaker found.",
+        "models": "No bookmaker-free model found.",
+        "venue_weather": "Sultan Ibrahim Stadium, Johor Bahru, JDT's home ground; 12:15 UTC. Daejeon travel from Korea three days after a league game. No weather or pitch information."
+      },
+      "reason": "Stayed close to the market (66 / 20 / 14) and shaded Johor to 63% with the draw at 22%: table, stakes, team news and lineups are missing, only one bookmaker was found, and the move toward Johor is unexplained. A 60-70% favourite, so low.",
+      "main_risk": "A draw or upset against a rotated, deep-sitting Daejeon; JDT have drawn 0-0 at home in this competition before despite heavy dominance.",
+      "sources": [
+        "https://starting11.com/fixtures/johor-darul-takzim-fc-vs-daejeon-citizen",
+        "https://sportscafe.in/football/live/international/afc-champions-league/joh-vs-dae-6726170/match-details",
+        "https://www.thestar.com.my/sport/football/2026/11/03/jdt-brace-for-a-different-beastin-acl-elite",
+        "https://www.jleague.jp/en/acle/standings/2026/",
+        "https://www.starnewskorea.com/en/sports/2026/10/27/2026102720365332190"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1483520",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.63,
+        "draw": 0.2,
+        "away": 0.17
+      },
+      "checks": {
+        "team_news": "No injury or suspension reports found (voetbalwedden.net lists no absences; sportscafe 'no information yet'). No press-conference quotes from Nick Montgomery (Beijing) or Ratchaburi's coach.",
+        "lineups": "No predicted or confirmed XIs found; heavy rotation cannot be ruled out.",
+        "rotation": "The Chinese Super League season appears finished (Beijing 3rd; Wikipedia, Flashscore), so no league distraction, but no next-fixture or XI evidence on rotation.",
+        "motivation": "J.League's ACLE East table (25 Nov): Beijing 8th on 7, Ratchaburi bottom end with 2 points after 5 games. Both still have something to play for around the top-8 line. Montgomery appointed 8 Jan; Ratchaburi's manager not checked. No derby.",
+        "form": "Beijing 2W 1D 2L in the league phase, 12 scored, 13 conceded (a leaky defence). Ratchaburi 0W 2D 3L, 7 scored, 11 conceded. No xG found.",
+        "h2h": "No previous meetings found.",
+        "odds": "Polymarket 65.7 / 18.7 / 15.7. DraftKings (ESPN) 1.45 / 5.0 / 5.75, de-vigged about 64-65%; bet365 (voetbalwedden.net) 1.42 / 5.00 / 5.50, about 66%; BetMGM 1.47 / 4.75 / 5.50, about 64%. All agree within about 2 points. DraftKings moved from -185 to -220 toward Beijing; Polymarket 24h +2.3%.",
+        "models": "No bookmaker-free model found.",
+        "venue_weather": "Workers' Stadium, Beijing (grass), 20:15 local. Ratchaburi travel about 3,500 km to a cold December evening. No forecast or pitch report found."
+      },
+      "reason": "Polymarket, DraftKings, bet365 and BetMGM agree on about 64-66% for Beijing, but lineups, rotation, stakes and weather are missing and Beijing have conceded 13 in 5. Took Beijing to 63% and the draw to 20%; a 60-70% favourite with key facts missing, so low despite price agreement.",
+      "main_risk": "A rotated or flat Beijing in the cold against a Ratchaburi side that scores, ending in a draw or narrow upset.",
+      "sources": [
+        "https://www.voetbalwedden.net/wedstrijden/beijing-guoan-ratchaburi-fc/opstellingen",
+        "https://sportscafe.in/football/live/international/afc-champions-league/bei-vs-rat-6726168/match-details",
+        "https://news.cgtn.com/news/2026-09-16/Beijing-Guoan-extend-unbeaten-run-in-AFC-Champions-League-Elite-opener-1QtTRdo2stW/p.html",
+        "https://en.wikipedia.org/wiki/2026_Beijing_Guoan_F.C._season",
+        "https://www.flashscoreusa.com/news/soccer-super-league-aloisi-s-chengdu-completes-one-of-the-great-bottlejobs-in-footballing-history/vLbCKjI6/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1416977",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1469753",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1455005",
+      "exclude": true,
+      "reason": "Could not verify the 1 Dec 2026 fixture details or any current team news: four searches returned only 2025/26 material and BBC Sport was blocked. Only royals.org's table dated 30 Nov 2026 was readable (Reading 8th, 25 pts; Doncaster 21st, 13 pts), without a fixture list. No managerial-change, injury, rotation, second-bookmaker or model data found, so a 64% favourite cannot be cleared.",
+      "main_risk": "Unknown team news and rotation after Saturday, and an unexplained move toward Reading (DraftKings -155 to -200); a draw is the likely failure.",
+      "sources": [
+        "https://www.royals.org/table.php",
+        "https://www.sportsmole.co.uk/football/reading/preview/reading-vs-doncaster-prediction-team-news-lineups_584180.html",
+        "https://www.fotmob.com/matches/reading-vs-doncaster/37jwiu",
+        "https://www.skysports.com/football/reading-vs-doncaster-rovers/live/533932"
+      ]
+    },
+    {
+      "id": "1454997",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.62,
+        "draw": 0.24,
+        "away": 0.14
+      },
+      "checks": {
+        "team_news": "Sports Mole (1 Dec): Huddersfield's Bali Mumba suspended; Archie Collins went off injured at Doncaster (Ledson may replace him). Stevenage's Carl Piergianni suspended (five yellows). No press conference from Drury or Revell found (htafc.com video page empty; Squawka 403).",
+        "lineups": "One predicted XI source (Sports Mole): Huddersfield back three with Ledson in midfield and Fletcher up front; Stevenage back four with Magennis up front. No second source; no confirmed XIs.",
+        "rotation": "League One only, no cup or European games. Huddersfield won 3-2 at Doncaster last time; Stevenage drew 0-0 with Blackpool. Forced changes only (Mumba, Piergianni, possibly Collins); no sign of heavy rotation, no manager quotes.",
+        "motivation": "KickOff table: Huddersfield 2nd (16 played, 32 pts, GD +16) in a promotion race; Stevenage 13th (21 pts), six off the play-offs. Not a derby. Drury permanent since mid-2026; Revell listed as Stevenage manager; no change in the last 7 days.",
+        "form": "Huddersfield last six: W W D D L W. Stevenage: L D D W D D, three draws in four and three straight league clean sheets. KickOff last 20: Huddersfield 10W 7D 3L (40-23), Stevenage 7W 7D 6L (21-17).",
+        "h2h": "KickOff: Huddersfield won the last 3 home league meetings (1-0, 2-1, 2-1).",
+        "odds": "DraftKings (06:55 UTC) 1.53 / 4.0 / 6.5, de-vigged about 61.8 / 23.6 / 14.6; opened -200 / +475. bet365 (KickOff) 1.45 / 4.20 / 6.50, de-vigged about 63.8 / 22.0 / 14.2. Polymarket 64.2 / 23.1 / 12.7 (24h +0.8%). bet365 home DNB 1.14.",
+        "models": "KickOff algorithm 53 / 24 / 23, most likely 1-1, clearly below the market. Sports Mole predicts 1-0.",
+        "venue_weather": "John Smith's Stadium, Huddersfield, 19:45 UTC, normal home venue. No weather or pitch report found."
+      },
+      "reason": "Moved 2 points from home to draw and away: KickOff's model has only 53% for Huddersfield and Stevenage are draw-prone with three straight clean sheets; Mumba is suspended and Collins a doubt. bet365 and DraftKings agree with Polymarket within about 5 points and Huddersfield have the motivation edge. Low because of one lineup source, no press conferences, the model gap, and the weak record of 60-70% favourites.",
+      "main_risk": "A low-scoring draw (0-0 or 1-1) against a Stevenage side that has drawn 3 of 4 with three clean sheets.",
+      "sources": [
+        "https://www.sportsmole.co.uk/football/huddersfield-town/preview/huddersfield-vs-stevenage-prediction-team-news-lineups_610110.html",
+        "https://www.kickoff.co.uk/english-league-one-predictions-stats-odds/huddersfield-vs-stevenage/",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Stevenage_F.C._season",
+        "https://www.yorkshirepost.co.uk/sport/football/why-huddersfield-towns-martin-drury-felt-he-had-to-come-out-of-the-shadows-8646462"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1454668",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454681",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454454",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1455003",
+      "exclude": true,
+      "reason": "Could not verify the 1 Dec 2026 fixture context from today's sources: three searches and fetches returned only older Blackpool v Luton items (Sep 2025 Sports Mole preview, Jan 2026 fixture), with no team news, no manager status for either side in the last 7 days, no current table and no second bookmaker price (BBC Sport blocked). The manager-change, rotation, motivation and drift checks cannot be cleared for a 61% favourite whose price shortened sharply (DraftKings -150 to -175, Polymarket +7.9%) without explanation.",
+      "main_risk": "An unexplained move toward Luton with no news found; a draw or Blackpool home upset cannot be ruled out.",
+      "sources": [
+        "https://www.sportsmole.co.uk/football/blackpool/preview/blackpool-vs-luton-prediction-team-news-lineups_582508.html",
+        "https://www.blackpoolgazette.co.uk/sport/football/blackpool-fc/blackpool-v-luton-town-build-up-team-news-and-match-updates-3481386",
+        "https://www.lutontown.co.uk/en/news/tuesday-night-at-bloomfield-road",
+        "https://www.bbc.co.uk/sport/football/league-one/table"
+      ]
+    },
+    {
+      "id": "1484637",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454690",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454931",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454075",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1484715",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1484045",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1455002",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454068",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454998",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454696",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1468999",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1483429",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1469406",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1453927",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1453925",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454699",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454070",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454182",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1455001",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454074",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454684",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454678",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1416974",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1416975",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454071",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454512",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1483518",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454996",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454158",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454675",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454687",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454995",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1470110",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454693",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454999",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1453928",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454072",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1455000",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454672",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454159",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1483521",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1454157",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1457381",
+      "exclude": true,
+      "skipped": true
+    }
+  ]
+}
