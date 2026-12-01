@@ -1,0 +1,5920 @@
+{
+  "date": "2026-12-01",
+  "window": {
+    "start": "2026-12-01T07:21:06.579Z",
+    "end": "2026-12-01T22:00:00.000Z"
+  },
+  "games_in_window": 83,
+  "games": [
+    {
+      "id": "1484433",
+      "league": "CS2",
+      "sport": "esports",
+      "event": "Counter-Strike: TheMongolz vs Natus Vincere (BO3) - PGL Major Singapore Stage 2",
+      "home": "TheMongolz",
+      "away": "Natus Vincere",
+      "start": "2026-12-01T11:00:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.305,
+        "draw": 0,
+        "away": 0.695
+      },
+      "p_first": {
+        "home": 0.305,
+        "draw": 0,
+        "away": 0.695
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Natus Vincere",
+          "p_market": 0.695,
+          "fair_odds": 1.44
+        }
+      ],
+      "legs_first": {
+        "away": 0.695
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.655,
+          "to": 0.695,
+          "relative_change": 0.061
+        },
+        "fetched_at": "2026-12-01T06:51:52.915Z"
+      }
+    },
+    {
+      "id": "1484480",
+      "league": "CS2",
+      "sport": "esports",
+      "event": "Counter-Strike: 100 Thieves vs FlyQuest (BO3) - PGL Major Singapore Stage 2",
+      "home": "100 Thieves",
+      "away": "FlyQuest",
+      "start": "2026-12-01T08:30:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.685,
+        "draw": 0,
+        "away": 0.315
+      },
+      "p_first": {
+        "home": 0.685,
+        "draw": 0,
+        "away": 0.315
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "100 Thieves",
+          "p_market": 0.685,
+          "fair_odds": 1.46
+        }
+      ],
+      "legs_first": {
+        "home": 0.685
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.69,
+          "to": 0.685,
+          "relative_change": -0.007
+        },
+        "fetched_at": "2026-12-01T06:51:52.908Z"
+      }
+    },
+    {
+      "id": "1449627",
+      "league": "Premier League",
+      "sport": "football",
+      "event": "Coventry City FC vs. Ipswich Town FC",
+      "home": "Coventry City FC",
+      "away": "Ipswich Town FC",
+      "start": "2026-12-01T20:00:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.4033,
+        "draw": 0.2734,
+        "away": 0.3233
+      },
+      "p_first": {
+        "home": 0.4033,
+        "draw": 0.2734,
+        "away": 0.3233
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Coventry City FC or Draw",
+          "p_market": 0.6767,
+          "fair_odds": 1.48
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Ipswich Town FC or Draw",
+          "p_market": 0.5967,
+          "fair_odds": 1.68
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Coventry City FC",
+          "p_market": 0.6767,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "Ipswich Town FC +1.5",
+          "p_market": 0.805,
+          "fair_odds": 1.24
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.805,
+          "fair_odds": 1.24
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.565,
+          "fair_odds": 1.77
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.645,
+          "fair_odds": 1.55
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.815,
+          "fair_odds": 1.23
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.615,
+          "fair_odds": 1.63
+        },
+        {
+          "key": "tt_home_0.5_over",
+          "label": "Coventry City FC goals",
+          "selection": "Over 0.5",
+          "p_market": 0.795,
+          "fair_odds": 1.26
+        },
+        {
+          "key": "tt_home_1.5_under",
+          "label": "Coventry City FC goals",
+          "selection": "Under 1.5",
+          "p_market": 0.535,
+          "fair_odds": 1.87
+        },
+        {
+          "key": "tt_home_2.5_under",
+          "label": "Coventry City FC goals",
+          "selection": "Under 2.5",
+          "p_market": 0.79,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "tt_away_0.5_over",
+          "label": "Ipswich Town FC goals",
+          "selection": "Over 0.5",
+          "p_market": 0.76,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "tt_away_1.5_under",
+          "label": "Ipswich Town FC goals",
+          "selection": "Under 1.5",
+          "p_market": 0.6,
+          "fair_odds": 1.67
+        },
+        {
+          "key": "tt_away_2.5_under",
+          "label": "Ipswich Town FC goals",
+          "selection": "Under 2.5",
+          "p_market": 0.83,
+          "fair_odds": 1.2
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.6767,
+        "away_draw": 0.5967,
+        "home_dnb": 0.6767,
+        "ah_away_+1.5": 0.805,
+        "ou_1.5_over": 0.805,
+        "ou_2.5_over": 0.565,
+        "ou_3.5_under": 0.645,
+        "ou_4.5_under": 0.815,
+        "btts_yes": 0.615,
+        "tt_home_0.5_over": 0.795,
+        "tt_home_1.5_under": 0.535,
+        "tt_home_2.5_under": 0.79,
+        "tt_away_0.5_over": 0.76,
+        "tt_away_1.5_under": 0.6,
+        "tt_away_2.5_under": 0.83
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201",
+          "espn_match": "Ipswich Town at Coventry City",
+          "decimal": {
+            "home": 2.4,
+            "draw": 3.45,
+            "away": 2.95
+          },
+          "opening": {
+            "home": 2.25,
+            "draw": 3.55,
+            "away": 2.95
+          },
+          "p_devig": {
+            "home": 0.399,
+            "draw": 0.277,
+            "away": 0.324
+          },
+          "total": 2.5
+        },
+        "move_24h": {
+          "side": "home",
+          "from": 0.405,
+          "to": 0.405,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-01T06:51:52.950Z"
+      }
+    },
+    {
+      "id": "1473533",
+      "league": "KHL",
+      "sport": "ice_hockey",
+      "event": "KHL: Lada Togliatti vs. Traktor",
+      "home": "Lada Togliatti",
+      "away": "Traktor",
+      "start": "2026-12-01T15:00:00.000Z",
+      "coverage": 2,
+      "p_market": {
+        "home": 0.335,
+        "draw": 0,
+        "away": 0.665
+      },
+      "p_first": {
+        "home": 0.335,
+        "draw": 0,
+        "away": 0.665
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Moneyline",
+          "selection": "Traktor",
+          "p_market": 0.665,
+          "fair_odds": 1.5
+        }
+      ],
+      "legs_first": {
+        "away": 0.665
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.655,
+          "to": 0.665,
+          "relative_change": 0.015
+        },
+        "fetched_at": "2026-12-01T06:51:52.923Z"
+      }
+    },
+    {
+      "id": "1473322",
+      "league": "KHL",
+      "sport": "ice_hockey",
+      "event": "KHL: Avtomobilist Yekaterinburg vs. Barys Astana",
+      "home": "Avtomobilist Yekaterinburg",
+      "away": "Barys Astana",
+      "start": "2026-12-01T14:00:00.000Z",
+      "coverage": 2,
+      "p_market": {
+        "home": 0.655,
+        "draw": 0,
+        "away": 0.345
+      },
+      "p_first": {
+        "home": 0.655,
+        "draw": 0,
+        "away": 0.345
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Moneyline",
+          "selection": "Avtomobilist Yekaterinburg",
+          "p_market": 0.655,
+          "fair_odds": 1.53
+        }
+      ],
+      "legs_first": {
+        "home": 0.655
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.65,
+          "to": 0.655,
+          "relative_change": 0.008
+        },
+        "fetched_at": "2026-12-01T06:51:53.034Z"
+      }
+    },
+    {
+      "id": "1474663",
+      "league": "Liiga",
+      "sport": "ice_hockey",
+      "event": "Jukurit Mikkeli vs. HPK Hameenlinna",
+      "home": "Jukurit Mikkeli",
+      "away": "HPK Hameenlinna",
+      "start": "2026-12-01T16:30:00.000Z",
+      "coverage": 2,
+      "p_market": {
+        "home": 0.58,
+        "draw": 0,
+        "away": 0.42
+      },
+      "p_first": {
+        "home": 0.58,
+        "draw": 0,
+        "away": 0.42
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Moneyline",
+          "selection": "Jukurit Mikkeli",
+          "p_market": 0.58,
+          "fair_odds": 1.72
+        }
+      ],
+      "legs_first": {
+        "home": 0.58
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.58,
+          "to": 0.58,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-01T06:51:53.041Z"
+      }
+    },
+    {
+      "id": "1473755",
+      "league": "KHL",
+      "sport": "ice_hockey",
+      "event": "KHL: Ak Bars Kazan vs. Salavat Yulaev Ufa",
+      "home": "Ak Bars Kazan",
+      "away": "Salavat Yulaev Ufa",
+      "start": "2026-12-01T16:00:00.000Z",
+      "coverage": 2,
+      "p_market": {
+        "home": 0.55,
+        "draw": 0,
+        "away": 0.45
+      },
+      "p_first": {
+        "home": 0.55,
+        "draw": 0,
+        "away": 0.45
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Moneyline",
+          "selection": "Ak Bars Kazan",
+          "p_market": 0.55,
+          "fair_odds": 1.82
+        }
+      ],
+      "legs_first": {
+        "home": 0.55
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.545,
+          "to": 0.55,
+          "relative_change": 0.009
+        },
+        "fetched_at": "2026-12-01T06:51:53.034Z"
+      }
+    },
+    {
+      "id": "1483516",
+      "league": "AFC Champions League Elite",
+      "sport": "football",
+      "event": "Vissel Kobe vs. Newcastle United Jets",
+      "home": "Vissel Kobe",
+      "away": "Newcastle United Jets",
+      "start": "2026-12-01T10:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.8632,
+        "draw": 0.0918,
+        "away": 0.045
+      },
+      "p_first": {
+        "home": 0.8632,
+        "draw": 0.0918,
+        "away": 0.045
+      },
+      "legs_in_range": [
+        {
+          "key": "ah_home_-1.5",
+          "label": "Handicap",
+          "selection": "Vissel Kobe -1.5",
+          "p_market": 0.695,
+          "fair_odds": 1.44
+        },
+        {
+          "key": "ah_away_+3.5",
+          "label": "Handicap",
+          "selection": "Newcastle United Jets +3.5",
+          "p_market": 0.7,
+          "fair_odds": 1.43
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.765,
+          "fair_odds": 1.31
+        },
+        {
+          "key": "ou_3.5_over",
+          "label": "Total goals",
+          "selection": "Over 3.5",
+          "p_market": 0.565,
+          "fair_odds": 1.77
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.635,
+          "fair_odds": 1.57
+        },
+        {
+          "key": "ou_5.5_under",
+          "label": "Total goals",
+          "selection": "Under 5.5",
+          "p_market": 0.795,
+          "fair_odds": 1.26
+        }
+      ],
+      "legs_first": {
+        "ah_home_-1.5": 0.695,
+        "ah_away_+3.5": 0.7,
+        "ou_2.5_over": 0.765,
+        "ou_3.5_over": 0.565,
+        "ou_4.5_under": 0.635,
+        "ou_5.5_under": 0.795
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.825,
+          "to": 0.865,
+          "relative_change": 0.048
+        },
+        "fetched_at": "2026-12-01T06:51:53.036Z"
+      }
+    },
+    {
+      "id": "1483516",
+      "league": "AFC Champions League Elite",
+      "sport": "football",
+      "event": "Vissel Kobe vs. Newcastle United Jets",
+      "home": "Vissel Kobe",
+      "away": "Newcastle United Jets",
+      "start": "2026-12-01T10:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.8632,
+        "draw": 0.0918,
+        "away": 0.045
+      },
+      "p_first": {
+        "home": 0.8632,
+        "draw": 0.0918,
+        "away": 0.045
+      },
+      "legs_in_range": [
+        {
+          "key": "ah_home_-1.5",
+          "label": "Handicap",
+          "selection": "Vissel Kobe -1.5",
+          "p_market": 0.695,
+          "fair_odds": 1.44
+        },
+        {
+          "key": "ah_away_+3.5",
+          "label": "Handicap",
+          "selection": "Newcastle United Jets +3.5",
+          "p_market": 0.7,
+          "fair_odds": 1.43
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.765,
+          "fair_odds": 1.31
+        },
+        {
+          "key": "ou_3.5_over",
+          "label": "Total goals",
+          "selection": "Over 3.5",
+          "p_market": 0.565,
+          "fair_odds": 1.77
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.635,
+          "fair_odds": 1.57
+        },
+        {
+          "key": "ou_5.5_under",
+          "label": "Total goals",
+          "selection": "Under 5.5",
+          "p_market": 0.795,
+          "fair_odds": 1.26
+        }
+      ],
+      "legs_first": {
+        "ah_home_-1.5": 0.695,
+        "ah_away_+3.5": 0.7,
+        "ou_2.5_over": 0.765,
+        "ou_3.5_over": 0.565,
+        "ou_4.5_under": 0.635,
+        "ou_5.5_under": 0.795
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.825,
+          "to": 0.865,
+          "relative_change": 0.048
+        },
+        "fetched_at": "2026-12-01T06:51:53.126Z"
+      }
+    },
+    {
+      "id": "1416976",
+      "league": "KNVB Beker",
+      "sport": "football",
+      "event": "NAC Breda vs. SC Genemuiden",
+      "home": "NAC Breda",
+      "away": "SC Genemuiden",
+      "start": "2026-12-01T19:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.8423,
+        "draw": 0.1104,
+        "away": 0.0473
+      },
+      "p_first": {
+        "home": 0.8423,
+        "draw": 0.1104,
+        "away": 0.0473
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "NAC Breda",
+          "p_market": 0.8423,
+          "fair_odds": 1.19
+        }
+      ],
+      "legs_first": {
+        "home": 0.8423
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.73,
+          "to": 0.845,
+          "relative_change": 0.158
+        },
+        "fetched_at": "2026-12-01T06:51:53.141Z"
+      }
+    },
+    {
+      "id": "1416979",
+      "league": "KNVB Beker",
+      "sport": "football",
+      "event": "Go Ahead Eagles vs. TOP Oss",
+      "home": "Go Ahead Eagles",
+      "away": "TOP Oss",
+      "start": "2026-12-01T20:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.8264,
+        "draw": 0.1172,
+        "away": 0.0564
+      },
+      "p_first": {
+        "home": 0.8264,
+        "draw": 0.1172,
+        "away": 0.0564
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Go Ahead Eagles",
+          "p_market": 0.8264,
+          "fair_odds": 1.21
+        }
+      ],
+      "legs_first": {
+        "home": 0.8264
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.735,
+          "to": 0.825,
+          "relative_change": 0.122
+        },
+        "fetched_at": "2026-12-01T06:51:53.130Z"
+      }
+    },
+    {
+      "id": "1453441",
+      "league": "UEFA Women's World Cup Qualifiers",
+      "sport": "football",
+      "event": "Slovenia vs. Netherlands",
+      "home": "Slovenia",
+      "away": "Netherlands",
+      "start": "2026-12-01T15:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.0685,
+        "draw": 0.1279,
+        "away": 0.8036
+      },
+      "p_first": {
+        "home": 0.0685,
+        "draw": 0.1279,
+        "away": 0.8036
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Netherlands",
+          "p_market": 0.8036,
+          "fair_odds": 1.24
+        }
+      ],
+      "legs_first": {
+        "away": 0.8036
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.735,
+          "to": 0.805,
+          "relative_change": 0.095
+        },
+        "fetched_at": "2026-12-01T06:51:53.129Z"
+      }
+    },
+    {
+      "id": "1483517",
+      "league": "AFC Champions League Elite",
+      "sport": "football",
+      "event": "Kashiwa Reysol vs. Cong An Ha Noi FC",
+      "home": "Kashiwa Reysol",
+      "away": "Cong An Ha Noi FC",
+      "start": "2026-12-01T10:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.7964,
+        "draw": 0.127,
+        "away": 0.0765
+      },
+      "p_first": {
+        "home": 0.7964,
+        "draw": 0.127,
+        "away": 0.0765
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Kashiwa Reysol",
+          "p_market": 0.7964,
+          "fair_odds": 1.26
+        },
+        {
+          "key": "ah_home_-1.5",
+          "label": "Handicap",
+          "selection": "Kashiwa Reysol -1.5",
+          "p_market": 0.595,
+          "fair_odds": 1.68
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Cong An Ha Noi FC +2.5",
+          "p_market": 0.62,
+          "fair_odds": 1.61
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.715,
+          "fair_odds": 1.4
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.695,
+          "fair_odds": 1.44
+        },
+        {
+          "key": "ou_5.5_under",
+          "label": "Total goals",
+          "selection": "Under 5.5",
+          "p_market": 0.84,
+          "fair_odds": 1.19
+        },
+        {
+          "key": "tt_home_2.5_over",
+          "label": "Kashiwa Reysol goals",
+          "selection": "Over 2.5",
+          "p_market": 0.54,
+          "fair_odds": 1.85
+        }
+      ],
+      "legs_first": {
+        "home": 0.7964,
+        "ah_home_-1.5": 0.595,
+        "ah_away_+2.5": 0.62,
+        "ou_2.5_over": 0.715,
+        "ou_4.5_under": 0.695,
+        "ou_5.5_under": 0.84,
+        "tt_home_2.5_over": 0.54
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.79,
+          "to": 0.795,
+          "relative_change": 0.006
+        },
+        "fetched_at": "2026-12-01T06:51:53.228Z"
+      }
+    },
+    {
+      "id": "1483517",
+      "league": "AFC Champions League Elite",
+      "sport": "football",
+      "event": "Kashiwa Reysol vs. Cong An Ha Noi FC",
+      "home": "Kashiwa Reysol",
+      "away": "Cong An Ha Noi FC",
+      "start": "2026-12-01T10:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.7964,
+        "draw": 0.127,
+        "away": 0.0765
+      },
+      "p_first": {
+        "home": 0.7964,
+        "draw": 0.127,
+        "away": 0.0765
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Kashiwa Reysol",
+          "p_market": 0.7964,
+          "fair_odds": 1.26
+        },
+        {
+          "key": "ah_home_-1.5",
+          "label": "Handicap",
+          "selection": "Kashiwa Reysol -1.5",
+          "p_market": 0.595,
+          "fair_odds": 1.68
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Cong An Ha Noi FC +2.5",
+          "p_market": 0.62,
+          "fair_odds": 1.61
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.715,
+          "fair_odds": 1.4
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.695,
+          "fair_odds": 1.44
+        },
+        {
+          "key": "ou_5.5_under",
+          "label": "Total goals",
+          "selection": "Under 5.5",
+          "p_market": 0.84,
+          "fair_odds": 1.19
+        },
+        {
+          "key": "tt_home_2.5_over",
+          "label": "Kashiwa Reysol goals",
+          "selection": "Over 2.5",
+          "p_market": 0.54,
+          "fair_odds": 1.85
+        }
+      ],
+      "legs_first": {
+        "home": 0.7964,
+        "ah_home_-1.5": 0.595,
+        "ah_away_+2.5": 0.62,
+        "ou_2.5_over": 0.715,
+        "ou_4.5_under": 0.695,
+        "ou_5.5_under": 0.84,
+        "tt_home_2.5_over": 0.54
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.79,
+          "to": 0.795,
+          "relative_change": 0.006
+        },
+        "fetched_at": "2026-12-01T06:51:53.236Z"
+      }
+    },
+    {
+      "id": "1469826",
+      "league": "Coppa Italia",
+      "sport": "football",
+      "event": "FC Internazionale Milano vs. Genoa CFC",
+      "home": "FC Internazionale Milano",
+      "away": "Genoa CFC",
+      "start": "2026-12-01T20:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.7908,
+        "draw": 0.1386,
+        "away": 0.0706
+      },
+      "p_first": {
+        "home": 0.7908,
+        "draw": 0.1386,
+        "away": 0.0706
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "FC Internazionale Milano",
+          "p_market": 0.7908,
+          "fair_odds": 1.26
+        },
+        {
+          "key": "ah_home_-1.5",
+          "label": "Handicap",
+          "selection": "FC Internazionale Milano -1.5",
+          "p_market": 0.565,
+          "fair_odds": 1.77
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Genoa CFC +2.5",
+          "p_market": 0.655,
+          "fair_odds": 1.53
+        },
+        {
+          "key": "ah_away_+3.5",
+          "label": "Handicap",
+          "selection": "Genoa CFC +3.5",
+          "p_market": 0.825,
+          "fair_odds": 1.21
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.835,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.615,
+          "fair_odds": 1.63
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.6,
+          "fair_odds": 1.67
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.775,
+          "fair_odds": 1.29
+        },
+        {
+          "key": "btts_no",
+          "label": "Both teams to score",
+          "selection": "No",
+          "p_market": 0.55,
+          "fair_odds": 1.82
+        }
+      ],
+      "legs_first": {
+        "home": 0.7908,
+        "ah_home_-1.5": 0.565,
+        "ah_away_+2.5": 0.655,
+        "ah_away_+3.5": 0.825,
+        "ou_1.5_over": 0.835,
+        "ou_2.5_over": 0.615,
+        "ou_3.5_under": 0.6,
+        "ou_4.5_under": 0.775,
+        "btts_no": 0.55
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.785,
+          "to": 0.795,
+          "relative_change": 0.013
+        },
+        "fetched_at": "2026-12-01T06:51:53.229Z"
+      }
+    },
+    {
+      "id": "1469001",
+      "league": "DFB-Pokal",
+      "sport": "football",
+      "event": "VfB Stuttgart vs. SG Dynamo Dresden",
+      "home": "VfB Stuttgart",
+      "away": "SG Dynamo Dresden",
+      "start": "2026-12-01T17:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.7707,
+        "draw": 0.139,
+        "away": 0.0903
+      },
+      "p_first": {
+        "home": 0.7707,
+        "draw": 0.139,
+        "away": 0.0903
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "VfB Stuttgart",
+          "p_market": 0.7707,
+          "fair_odds": 1.3
+        },
+        {
+          "key": "ah_home_-1.5",
+          "label": "Handicap",
+          "selection": "VfB Stuttgart -1.5",
+          "p_market": 0.58,
+          "fair_odds": 1.72
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "SG Dynamo Dresden +2.5",
+          "p_market": 0.625,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.77,
+          "fair_odds": 1.3
+        },
+        {
+          "key": "ou_3.5_over",
+          "label": "Total goals",
+          "selection": "Over 3.5",
+          "p_market": 0.575,
+          "fair_odds": 1.74
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.63,
+          "fair_odds": 1.59
+        },
+        {
+          "key": "ou_5.5_under",
+          "label": "Total goals",
+          "selection": "Under 5.5",
+          "p_market": 0.785,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.605,
+          "fair_odds": 1.65
+        },
+        {
+          "key": "tt_home_2.5_over",
+          "label": "VfB Stuttgart goals",
+          "selection": "Over 2.5",
+          "p_market": 0.58,
+          "fair_odds": 1.72
+        },
+        {
+          "key": "tt_away_0.5_over",
+          "label": "SG Dynamo Dresden goals",
+          "selection": "Over 0.5",
+          "p_market": 0.64,
+          "fair_odds": 1.56
+        },
+        {
+          "key": "tt_away_1.5_under",
+          "label": "SG Dynamo Dresden goals",
+          "selection": "Under 1.5",
+          "p_market": 0.74,
+          "fair_odds": 1.35
+        }
+      ],
+      "legs_first": {
+        "home": 0.7707,
+        "ah_home_-1.5": 0.58,
+        "ah_away_+2.5": 0.625,
+        "ou_2.5_over": 0.77,
+        "ou_3.5_over": 0.575,
+        "ou_4.5_under": 0.63,
+        "ou_5.5_under": 0.785,
+        "btts_yes": 0.605,
+        "tt_home_2.5_over": 0.58,
+        "tt_away_0.5_over": 0.64,
+        "tt_away_1.5_under": 0.74
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.76,
+          "to": 0.775,
+          "relative_change": 0.02
+        },
+        "fetched_at": "2026-12-01T06:51:53.232Z"
+      }
+    },
+    {
+      "id": "1454076",
+      "league": "Copa del Rey",
+      "sport": "football",
+      "event": "CD Extremadura vs. Real Betis Balompié",
+      "home": "CD Extremadura",
+      "away": "Real Betis Balompié",
+      "start": "2026-12-01T20:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.0965,
+        "draw": 0.157,
+        "away": 0.7465
+      },
+      "p_first": {
+        "home": 0.0965,
+        "draw": 0.157,
+        "away": 0.7465
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Real Betis Balompié",
+          "p_market": 0.7465,
+          "fair_odds": 1.34
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.65,
+          "fair_odds": 1.54
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.57,
+          "fair_odds": 1.75
+        }
+      ],
+      "legs_first": {
+        "away": 0.7465,
+        "ou_2.5_over": 0.65,
+        "ou_3.5_under": 0.57
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.71,
+          "to": 0.745,
+          "relative_change": 0.049
+        },
+        "fetched_at": "2026-12-01T06:51:53.555Z"
+      }
+    },
+    {
+      "id": "1454077",
+      "league": "Copa del Rey",
+      "sport": "football",
+      "event": "CD Numancia vs. Athletic Club",
+      "home": "CD Numancia",
+      "away": "Athletic Club",
+      "start": "2026-12-01T20:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.0836,
+        "draw": 0.1729,
+        "away": 0.7435
+      },
+      "p_first": {
+        "home": 0.0836,
+        "draw": 0.1729,
+        "away": 0.7435
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Athletic Club",
+          "p_market": 0.7435,
+          "fair_odds": 1.34
+        }
+      ],
+      "legs_first": {
+        "away": 0.7435
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.74,
+          "to": 0.745,
+          "relative_change": 0.007
+        },
+        "fetched_at": "2026-12-01T06:51:53.514Z"
+      }
+    },
+    {
+      "id": "1469752",
+      "league": "DFB-Pokal",
+      "sport": "football",
+      "event": "FC Bayern München vs. Hertha BSC",
+      "home": "FC Bayern München",
+      "away": "Hertha BSC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.7395,
+        "draw": 0.1507,
+        "away": 0.1098
+      },
+      "p_first": {
+        "home": 0.7395,
+        "draw": 0.1507,
+        "away": 0.1098
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "FC Bayern München",
+          "p_market": 0.7395,
+          "fair_odds": 1.35
+        },
+        {
+          "key": "ah_home_-1.5",
+          "label": "Handicap",
+          "selection": "FC Bayern München -1.5",
+          "p_market": 0.535,
+          "fair_odds": 1.87
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Hertha BSC +2.5",
+          "p_market": 0.675,
+          "fair_odds": 1.48
+        },
+        {
+          "key": "ah_away_+3.5",
+          "label": "Handicap",
+          "selection": "Hertha BSC +3.5",
+          "p_market": 0.83,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.72,
+          "fair_odds": 1.39
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.685,
+          "fair_odds": 1.46
+        },
+        {
+          "key": "ou_5.5_under",
+          "label": "Total goals",
+          "selection": "Under 5.5",
+          "p_market": 0.835,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.58,
+          "fair_odds": 1.72
+        }
+      ],
+      "legs_first": {
+        "home": 0.7395,
+        "ah_home_-1.5": 0.535,
+        "ah_away_+2.5": 0.675,
+        "ah_away_+3.5": 0.83,
+        "ou_2.5_over": 0.72,
+        "ou_4.5_under": 0.685,
+        "ou_5.5_under": 0.835,
+        "btts_yes": 0.58
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.745,
+          "to": 0.735,
+          "relative_change": -0.013
+        },
+        "fetched_at": "2026-12-01T06:51:53.409Z"
+      }
+    },
+    {
+      "id": "1454160",
+      "league": "Israeli Premier League",
+      "sport": "football",
+      "event": "Hapoel Ironi Kiryat Shmona FC vs. Maccabi Tel Aviv FC",
+      "home": "Hapoel Ironi Kiryat Shmona FC",
+      "away": "Maccabi Tel Aviv FC",
+      "start": "2026-12-01T18:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.1134,
+        "draw": 0.1631,
+        "away": 0.7235
+      },
+      "p_first": {
+        "home": 0.1134,
+        "draw": 0.1631,
+        "away": 0.7235
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Maccabi Tel Aviv FC",
+          "p_market": 0.7235,
+          "fair_odds": 1.38
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.73,
+          "fair_odds": 1.37
+        }
+      ],
+      "legs_first": {
+        "away": 0.7235,
+        "ou_4.5_under": 0.73
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.72,
+          "to": 0.725,
+          "relative_change": 0.007
+        },
+        "fetched_at": "2026-12-01T06:51:53.546Z"
+      }
+    },
+    {
+      "id": "1454073",
+      "league": "Copa del Rey",
+      "sport": "football",
+      "event": "RS Gimnástica de Torrelavega vs. Deportivo Alavés",
+      "home": "RS Gimnástica de Torrelavega",
+      "away": "Deportivo Alavés",
+      "start": "2026-12-01T20:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.1015,
+        "draw": 0.182,
+        "away": 0.7165
+      },
+      "p_first": {
+        "home": 0.1015,
+        "draw": 0.182,
+        "away": 0.7165
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Deportivo Alavés",
+          "p_market": 0.7165,
+          "fair_odds": 1.4
+        }
+      ],
+      "legs_first": {
+        "away": 0.7165
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.725,
+          "to": 0.715,
+          "relative_change": -0.014
+        },
+        "fetched_at": "2026-12-01T06:51:53.821Z"
+      }
+    },
+    {
+      "id": "1454069",
+      "league": "Copa del Rey",
+      "sport": "football",
+      "event": "Reus FC Reddis vs. Real Racing Club",
+      "home": "Reus FC Reddis",
+      "away": "Real Racing Club",
+      "start": "2026-12-01T18:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.1334,
+        "draw": 0.1782,
+        "away": 0.6885
+      },
+      "p_first": {
+        "home": 0.1334,
+        "draw": 0.1782,
+        "away": 0.6885
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Real Racing Club",
+          "p_market": 0.6885,
+          "fair_odds": 1.45
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Real Racing Club",
+          "p_market": 0.8667,
+          "fair_odds": 1.19
+        }
+      ],
+      "legs_first": {
+        "away": 0.6885,
+        "away_dnb": 0.8667
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.695,
+          "to": 0.69,
+          "relative_change": -0.007
+        },
+        "fetched_at": "2026-12-01T06:51:53.828Z"
+      }
+    },
+    {
+      "id": "1484639",
+      "league": "Azerbaijan Cup",
+      "sport": "football",
+      "event": "Turan Tovuz vs. FK Kapaz",
+      "home": "Turan Tovuz",
+      "away": "FK Kapaz",
+      "start": "2026-12-01T15:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.685,
+        "draw": 0.19,
+        "away": 0.125
+      },
+      "p_first": {
+        "home": 0.685,
+        "draw": 0.19,
+        "away": 0.125
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Turan Tovuz",
+          "p_market": 0.685,
+          "fair_odds": 1.46
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Turan Tovuz",
+          "p_market": 0.875,
+          "fair_odds": 1.18
+        }
+      ],
+      "legs_first": {
+        "home": 0.685,
+        "home_dnb": 0.875
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.375,
+          "to": 0.685,
+          "relative_change": 0.827
+        },
+        "fetched_at": "2026-12-01T06:51:53.906Z"
+      }
+    },
+    {
+      "id": "1455004",
+      "league": "League One",
+      "sport": "football",
+      "event": "Plymouth Argyle FC vs. Bromley FC",
+      "home": "Plymouth Argyle FC",
+      "away": "Bromley FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.6634,
+        "draw": 0.2031,
+        "away": 0.1334
+      },
+      "p_first": {
+        "home": 0.6634,
+        "draw": 0.2031,
+        "away": 0.1334
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Plymouth Argyle FC",
+          "p_market": 0.6634,
+          "fair_odds": 1.51
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Plymouth Argyle FC",
+          "p_market": 0.8665,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "Bromley FC +1.5",
+          "p_market": 0.575,
+          "fair_odds": 1.74
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.805,
+          "fair_odds": 1.24
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.575,
+          "fair_odds": 1.74
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.65,
+          "fair_odds": 1.54
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.815,
+          "fair_odds": 1.23
+        }
+      ],
+      "legs_first": {
+        "home": 0.6634,
+        "home_dnb": 0.8665,
+        "ah_away_+1.5": 0.575,
+        "ou_1.5_over": 0.805,
+        "ou_2.5_over": 0.575,
+        "ou_3.5_under": 0.65,
+        "ou_4.5_under": 0.815
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.675,
+          "to": 0.665,
+          "relative_change": -0.015
+        },
+        "fetched_at": "2026-12-01T06:51:53.751Z"
+      }
+    },
+    {
+      "id": "1483519",
+      "league": "AFC Champions League Elite",
+      "sport": "football",
+      "event": "Johor Darul Ta'zim vs. Daejeon Citizen FC",
+      "home": "Johor Darul Ta'zim",
+      "away": "Daejeon Citizen FC",
+      "start": "2026-12-01T12:15:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.6603,
+        "draw": 0.1995,
+        "away": 0.1402
+      },
+      "p_first": {
+        "home": 0.6603,
+        "draw": 0.1995,
+        "away": 0.1402
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Johor Darul Ta'zim",
+          "p_market": 0.6603,
+          "fair_odds": 1.51
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Johor Darul Ta'zim",
+          "p_market": 0.8598,
+          "fair_odds": 1.21
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "Daejeon Citizen FC +1.5",
+          "p_market": 0.57,
+          "fair_odds": 1.75
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Daejeon Citizen FC +2.5",
+          "p_market": 0.77,
+          "fair_odds": 1.3
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.835,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.62,
+          "fair_odds": 1.61
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.61,
+          "fair_odds": 1.64
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.79,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        }
+      ],
+      "legs_first": {
+        "home": 0.6603,
+        "home_dnb": 0.8598,
+        "ah_away_+1.5": 0.57,
+        "ah_away_+2.5": 0.77,
+        "ou_1.5_over": 0.835,
+        "ou_2.5_over": 0.62,
+        "ou_3.5_under": 0.61,
+        "ou_4.5_under": 0.79,
+        "btts_yes": 0.555
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.63,
+          "to": 0.665,
+          "relative_change": 0.056
+        },
+        "fetched_at": "2026-12-01T06:51:54.113Z"
+      }
+    },
+    {
+      "id": "1483519",
+      "league": "AFC Champions League Elite",
+      "sport": "football",
+      "event": "Johor Darul Ta'zim vs. Daejeon Citizen FC",
+      "home": "Johor Darul Ta'zim",
+      "away": "Daejeon Citizen FC",
+      "start": "2026-12-01T12:15:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.6603,
+        "draw": 0.1995,
+        "away": 0.1402
+      },
+      "p_first": {
+        "home": 0.6603,
+        "draw": 0.1995,
+        "away": 0.1402
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Johor Darul Ta'zim",
+          "p_market": 0.6603,
+          "fair_odds": 1.51
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Johor Darul Ta'zim",
+          "p_market": 0.8598,
+          "fair_odds": 1.21
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "Daejeon Citizen FC +1.5",
+          "p_market": 0.57,
+          "fair_odds": 1.75
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Daejeon Citizen FC +2.5",
+          "p_market": 0.77,
+          "fair_odds": 1.3
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.835,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.62,
+          "fair_odds": 1.61
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.61,
+          "fair_odds": 1.64
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.79,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        }
+      ],
+      "legs_first": {
+        "home": 0.6603,
+        "home_dnb": 0.8598,
+        "ah_away_+1.5": 0.57,
+        "ah_away_+2.5": 0.77,
+        "ou_1.5_over": 0.835,
+        "ou_2.5_over": 0.62,
+        "ou_3.5_under": 0.61,
+        "ou_4.5_under": 0.79,
+        "btts_yes": 0.555
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.63,
+          "to": 0.665,
+          "relative_change": 0.056
+        },
+        "fetched_at": "2026-12-01T06:51:54.112Z"
+      }
+    },
+    {
+      "id": "1483520",
+      "league": "AFC Champions League Elite",
+      "sport": "football",
+      "event": "Beijing Guoan vs. Ratchaburi FC",
+      "home": "Beijing Guoan",
+      "away": "Ratchaburi FC",
+      "start": "2026-12-01T12:15:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.6566,
+        "draw": 0.1868,
+        "away": 0.1566
+      },
+      "p_first": {
+        "home": 0.6566,
+        "draw": 0.1868,
+        "away": 0.1566
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Beijing Guoan",
+          "p_market": 0.6566,
+          "fair_odds": 1.52
+        },
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Beijing Guoan or Draw",
+          "p_market": 0.8434,
+          "fair_odds": 1.19
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Beijing Guoan",
+          "p_market": 0.8434,
+          "fair_odds": 1.24
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "Ratchaburi FC +1.5",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Ratchaburi FC +2.5",
+          "p_market": 0.755,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.685,
+          "fair_odds": 1.46
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.545,
+          "fair_odds": 1.83
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.73,
+          "fair_odds": 1.37
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.605,
+          "fair_odds": 1.65
+        },
+        {
+          "key": "tt_away_0.5_over",
+          "label": "Ratchaburi FC goals",
+          "selection": "Over 0.5",
+          "p_market": 0.665,
+          "fair_odds": 1.5
+        },
+        {
+          "key": "tt_away_1.5_under",
+          "label": "Ratchaburi FC goals",
+          "selection": "Under 1.5",
+          "p_market": 0.72,
+          "fair_odds": 1.39
+        }
+      ],
+      "legs_first": {
+        "home": 0.6566,
+        "home_draw": 0.8434,
+        "home_dnb": 0.8434,
+        "ah_away_+1.5": 0.555,
+        "ah_away_+2.5": 0.755,
+        "ou_2.5_over": 0.685,
+        "ou_3.5_under": 0.545,
+        "ou_4.5_under": 0.73,
+        "btts_yes": 0.605,
+        "tt_away_0.5_over": 0.665,
+        "tt_away_1.5_under": 0.72
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.64,
+          "to": 0.655,
+          "relative_change": 0.023
+        },
+        "fetched_at": "2026-12-01T06:51:54.226Z"
+      }
+    },
+    {
+      "id": "1483520",
+      "league": "AFC Champions League Elite",
+      "sport": "football",
+      "event": "Beijing Guoan vs. Ratchaburi FC",
+      "home": "Beijing Guoan",
+      "away": "Ratchaburi FC",
+      "start": "2026-12-01T12:15:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.6566,
+        "draw": 0.1868,
+        "away": 0.1566
+      },
+      "p_first": {
+        "home": 0.6566,
+        "draw": 0.1868,
+        "away": 0.1566
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Beijing Guoan",
+          "p_market": 0.6566,
+          "fair_odds": 1.52
+        },
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Beijing Guoan or Draw",
+          "p_market": 0.8434,
+          "fair_odds": 1.19
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Beijing Guoan",
+          "p_market": 0.8434,
+          "fair_odds": 1.24
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "Ratchaburi FC +1.5",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Ratchaburi FC +2.5",
+          "p_market": 0.755,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.685,
+          "fair_odds": 1.46
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.545,
+          "fair_odds": 1.83
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.73,
+          "fair_odds": 1.37
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.605,
+          "fair_odds": 1.65
+        },
+        {
+          "key": "tt_away_0.5_over",
+          "label": "Ratchaburi FC goals",
+          "selection": "Over 0.5",
+          "p_market": 0.665,
+          "fair_odds": 1.5
+        },
+        {
+          "key": "tt_away_1.5_under",
+          "label": "Ratchaburi FC goals",
+          "selection": "Under 1.5",
+          "p_market": 0.72,
+          "fair_odds": 1.39
+        }
+      ],
+      "legs_first": {
+        "home": 0.6566,
+        "home_draw": 0.8434,
+        "home_dnb": 0.8434,
+        "ah_away_+1.5": 0.555,
+        "ah_away_+2.5": 0.755,
+        "ou_2.5_over": 0.685,
+        "ou_3.5_under": 0.545,
+        "ou_4.5_under": 0.73,
+        "btts_yes": 0.605,
+        "tt_away_0.5_over": 0.665,
+        "tt_away_1.5_under": 0.72
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.64,
+          "to": 0.655,
+          "relative_change": 0.023
+        },
+        "fetched_at": "2026-12-01T06:51:54.218Z"
+      }
+    },
+    {
+      "id": "1416977",
+      "league": "KNVB Beker",
+      "sport": "football",
+      "event": "Amsterdamsche FC vs. VPV Purmersteijn",
+      "home": "Amsterdamsche FC",
+      "away": "VPV Purmersteijn",
+      "start": "2026-12-01T19:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.6482,
+        "draw": 0.1986,
+        "away": 0.1532
+      },
+      "p_first": {
+        "home": 0.6482,
+        "draw": 0.1986,
+        "away": 0.1532
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Amsterdamsche FC",
+          "p_market": 0.6482,
+          "fair_odds": 1.54
+        },
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Amsterdamsche FC or Draw",
+          "p_market": 0.8468,
+          "fair_odds": 1.18
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Amsterdamsche FC",
+          "p_market": 0.8468,
+          "fair_odds": 1.24
+        }
+      ],
+      "legs_first": {
+        "home": 0.6482,
+        "home_draw": 0.8468,
+        "home_dnb": 0.8468
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.66,
+          "to": 0.645,
+          "relative_change": -0.023
+        },
+        "fetched_at": "2026-12-01T06:51:54.494Z"
+      }
+    },
+    {
+      "id": "1469753",
+      "league": "DFB-Pokal",
+      "sport": "football",
+      "event": "Borussia Mönchengladbach vs. SV Darmstadt 98",
+      "home": "Borussia Mönchengladbach",
+      "away": "SV Darmstadt 98",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.6466,
+        "draw": 0.2068,
+        "away": 0.1466
+      },
+      "p_first": {
+        "home": 0.6466,
+        "draw": 0.2068,
+        "away": 0.1466
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Borussia Mönchengladbach",
+          "p_market": 0.6466,
+          "fair_odds": 1.55
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Borussia Mönchengladbach",
+          "p_market": 0.8534,
+          "fair_odds": 1.23
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "SV Darmstadt 98 +1.5",
+          "p_market": 0.585,
+          "fair_odds": 1.71
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "SV Darmstadt 98 +2.5",
+          "p_market": 0.78,
+          "fair_odds": 1.28
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.84,
+          "fair_odds": 1.19
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.635,
+          "fair_odds": 1.57
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.595,
+          "fair_odds": 1.68
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.78,
+          "fair_odds": 1.28
+        }
+      ],
+      "legs_first": {
+        "home": 0.6466,
+        "home_dnb": 0.8534,
+        "ah_away_+1.5": 0.585,
+        "ah_away_+2.5": 0.78,
+        "ou_1.5_over": 0.84,
+        "ou_2.5_over": 0.635,
+        "ou_3.5_under": 0.595,
+        "ou_4.5_under": 0.78
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.675,
+          "to": 0.645,
+          "relative_change": -0.044
+        },
+        "fetched_at": "2026-12-01T06:51:54.488Z"
+      }
+    },
+    {
+      "id": "1455005",
+      "league": "League One",
+      "sport": "football",
+      "event": "Reading FC vs. Doncaster Rovers FC",
+      "home": "Reading FC",
+      "away": "Doncaster Rovers FC",
+      "start": "2026-12-01T20:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.6434,
+        "draw": 0.2032,
+        "away": 0.1534
+      },
+      "p_first": {
+        "home": 0.6434,
+        "draw": 0.2032,
+        "away": 0.1534
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Reading FC",
+          "p_market": 0.6434,
+          "fair_odds": 1.55
+        },
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Reading FC or Draw",
+          "p_market": 0.8466,
+          "fair_odds": 1.18
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Reading FC",
+          "p_market": 0.8466,
+          "fair_odds": 1.24
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.835,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.635,
+          "fair_odds": 1.57
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.59,
+          "fair_odds": 1.69
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.77,
+          "fair_odds": 1.3
+        }
+      ],
+      "legs_first": {
+        "home": 0.6434,
+        "home_draw": 0.8466,
+        "home_dnb": 0.8466,
+        "ou_1.5_over": 0.835,
+        "ou_2.5_over": 0.635,
+        "ou_3.5_under": 0.59,
+        "ou_4.5_under": 0.77
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.625,
+          "to": 0.645,
+          "relative_change": 0.032
+        },
+        "fetched_at": "2026-12-01T06:51:54.427Z"
+      }
+    },
+    {
+      "id": "1454997",
+      "league": "League One",
+      "sport": "football",
+      "event": "Huddersfield Town AFC vs. Stevenage FC",
+      "home": "Huddersfield Town AFC",
+      "away": "Stevenage FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.6418,
+        "draw": 0.2312,
+        "away": 0.127
+      },
+      "p_first": {
+        "home": 0.6418,
+        "draw": 0.2312,
+        "away": 0.127
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Huddersfield Town AFC",
+          "p_market": 0.6418,
+          "fair_odds": 1.56
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Huddersfield Town AFC",
+          "p_market": 0.873,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "Stevenage FC +1.5",
+          "p_market": 0.63,
+          "fair_odds": 1.59
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.715,
+          "fair_odds": 1.4
+        },
+        {
+          "key": "ou_2.5_under",
+          "label": "Total goals",
+          "selection": "Under 2.5",
+          "p_market": 0.545,
+          "fair_odds": 1.83
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.76,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "btts_no",
+          "label": "Both teams to score",
+          "selection": "No",
+          "p_market": 0.56,
+          "fair_odds": 1.79
+        }
+      ],
+      "legs_first": {
+        "home": 0.6418,
+        "home_dnb": 0.873,
+        "ah_away_+1.5": 0.63,
+        "ou_1.5_over": 0.715,
+        "ou_2.5_under": 0.545,
+        "ou_3.5_under": 0.76,
+        "btts_no": 0.56
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.64,
+          "to": 0.645,
+          "relative_change": 0.008
+        },
+        "fetched_at": "2026-12-01T06:51:54.465Z"
+      }
+    },
+    {
+      "id": "1454668",
+      "league": "League Two",
+      "sport": "football",
+      "event": "Grimsby Town FC vs. Colchester United FC",
+      "home": "Grimsby Town FC",
+      "away": "Colchester United FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.6266,
+        "draw": 0.2068,
+        "away": 0.1666
+      },
+      "p_first": {
+        "home": 0.6266,
+        "draw": 0.2068,
+        "away": 0.1666
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Grimsby Town FC",
+          "p_market": 0.6266,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Grimsby Town FC or Draw",
+          "p_market": 0.8334,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Grimsby Town FC",
+          "p_market": 0.8334,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.625,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.805,
+          "fair_odds": 1.24
+        }
+      ],
+      "legs_first": {
+        "home": 0.6266,
+        "home_draw": 0.8334,
+        "home_dnb": 0.8334,
+        "ou_3.5_under": 0.625,
+        "ou_4.5_under": 0.805
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.575,
+          "to": 0.625,
+          "relative_change": 0.087
+        },
+        "fetched_at": "2026-12-01T06:51:54.674Z"
+      }
+    },
+    {
+      "id": "1454681",
+      "league": "League Two",
+      "sport": "football",
+      "event": "Chesterfield FC vs. Exeter City FC",
+      "home": "Chesterfield FC",
+      "away": "Exeter City FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.6234,
+        "draw": 0.2232,
+        "away": 0.1534
+      },
+      "p_first": {
+        "home": 0.6234,
+        "draw": 0.2232,
+        "away": 0.1534
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Chesterfield FC",
+          "p_market": 0.6234,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Chesterfield FC or Draw",
+          "p_market": 0.8466,
+          "fair_odds": 1.18
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Chesterfield FC",
+          "p_market": 0.8466,
+          "fair_odds": 1.25
+        }
+      ],
+      "legs_first": {
+        "home": 0.6234,
+        "home_draw": 0.8466,
+        "home_dnb": 0.8466
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.62,
+          "to": 0.625,
+          "relative_change": 0.008
+        },
+        "fetched_at": "2026-12-01T06:51:54.753Z"
+      }
+    },
+    {
+      "id": "1454454",
+      "league": "UEFA Women's World Cup Qualifiers",
+      "sport": "football",
+      "event": "Wales vs. Norway",
+      "home": "Wales",
+      "away": "Norway",
+      "start": "2026-12-01T19:15:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.15,
+        "draw": 0.23,
+        "away": 0.62
+      },
+      "p_first": {
+        "home": 0.15,
+        "draw": 0.23,
+        "away": 0.62
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Norway",
+          "p_market": 0.62,
+          "fair_odds": 1.61
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Norway",
+          "p_market": 0.85,
+          "fair_odds": 1.24
+        }
+      ],
+      "legs_first": {
+        "away": 0.62,
+        "away_dnb": 0.85
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.67,
+          "to": 0.62,
+          "relative_change": -0.075
+        },
+        "fetched_at": "2026-12-01T06:51:54.834Z"
+      }
+    },
+    {
+      "id": "1455003",
+      "league": "League One",
+      "sport": "football",
+      "event": "Blackpool FC vs. Luton Town FC",
+      "home": "Blackpool FC",
+      "away": "Luton Town FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.1833,
+        "draw": 0.2033,
+        "away": 0.6134
+      },
+      "p_first": {
+        "home": 0.1833,
+        "draw": 0.2033,
+        "away": 0.6134
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Luton Town FC",
+          "p_market": 0.6134,
+          "fair_odds": 1.63
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Luton Town FC or Draw",
+          "p_market": 0.8167,
+          "fair_odds": 1.22
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Luton Town FC",
+          "p_market": 0.8167,
+          "fair_odds": 1.3
+        },
+        {
+          "key": "ah_home_+1.5",
+          "label": "Handicap",
+          "selection": "Blackpool FC +1.5",
+          "p_market": 0.62,
+          "fair_odds": 1.61
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.835,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.64,
+          "fair_odds": 1.56
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.585,
+          "fair_odds": 1.71
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.775,
+          "fair_odds": 1.29
+        }
+      ],
+      "legs_first": {
+        "away": 0.6134,
+        "away_draw": 0.8167,
+        "away_dnb": 0.8167,
+        "ah_home_+1.5": 0.62,
+        "ou_1.5_over": 0.835,
+        "ou_2.5_over": 0.64,
+        "ou_3.5_under": 0.585,
+        "ou_4.5_under": 0.775
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.57,
+          "to": 0.615,
+          "relative_change": 0.079
+        },
+        "fetched_at": "2026-12-01T06:51:54.705Z"
+      }
+    },
+    {
+      "id": "1484637",
+      "league": "Azerbaijan Cup",
+      "sport": "football",
+      "event": "FK Karvan Yevlakh vs. Zira FK",
+      "home": "FK Karvan Yevlakh",
+      "away": "Zira FK",
+      "start": "2026-12-01T10:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.1569,
+        "draw": 0.2363,
+        "away": 0.6068
+      },
+      "p_first": {
+        "home": 0.1569,
+        "draw": 0.2363,
+        "away": 0.6068
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Zira FK",
+          "p_market": 0.6068,
+          "fair_odds": 1.65
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Zira FK or Draw",
+          "p_market": 0.8431,
+          "fair_odds": 1.19
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Zira FK",
+          "p_market": 0.8431,
+          "fair_odds": 1.26
+        }
+      ],
+      "legs_first": {
+        "away": 0.6068,
+        "away_draw": 0.8431,
+        "away_dnb": 0.8431
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.375,
+          "to": 0.61,
+          "relative_change": 0.627
+        },
+        "fetched_at": "2026-12-01T06:51:55.121Z"
+      }
+    },
+    {
+      "id": "1454690",
+      "league": "League Two",
+      "sport": "football",
+      "event": "Barnet FC vs. Rotherham United FC",
+      "home": "Barnet FC",
+      "away": "Rotherham United FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.5866,
+        "draw": 0.2267,
+        "away": 0.1866
+      },
+      "p_first": {
+        "home": 0.5866,
+        "draw": 0.2267,
+        "away": 0.1866
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Barnet FC",
+          "p_market": 0.5866,
+          "fair_odds": 1.7
+        },
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Barnet FC or Draw",
+          "p_market": 0.8133,
+          "fair_odds": 1.23
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Barnet FC",
+          "p_market": 0.8133,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.58,
+          "fair_odds": 1.72
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.815,
+          "fair_odds": 1.23
+        }
+      ],
+      "legs_first": {
+        "home": 0.5866,
+        "home_draw": 0.8133,
+        "home_dnb": 0.8133,
+        "ou_2.5_over": 0.58,
+        "ou_4.5_under": 0.815
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.605,
+          "to": 0.585,
+          "relative_change": -0.033
+        },
+        "fetched_at": "2026-12-01T06:51:55.027Z"
+      }
+    },
+    {
+      "id": "1454931",
+      "league": "UEFA Women's World Cup Qualifiers",
+      "sport": "football",
+      "event": "Scotland vs. Sweden",
+      "home": "Scotland",
+      "away": "Sweden",
+      "start": "2026-12-01T19:25:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.165,
+        "draw": 0.25,
+        "away": 0.585
+      },
+      "p_first": {
+        "home": 0.165,
+        "draw": 0.25,
+        "away": 0.585
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Sweden",
+          "p_market": 0.585,
+          "fair_odds": 1.71
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Sweden or Draw",
+          "p_market": 0.835,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Sweden",
+          "p_market": 0.835,
+          "fair_odds": 1.28
+        }
+      ],
+      "legs_first": {
+        "away": 0.585,
+        "away_draw": 0.835,
+        "away_dnb": 0.835
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.63,
+          "to": 0.585,
+          "relative_change": -0.071
+        },
+        "fetched_at": "2026-12-01T06:51:55.138Z"
+      }
+    },
+    {
+      "id": "1454075",
+      "league": "Copa del Rey",
+      "sport": "football",
+      "event": "CE Europa vs. Rayo Vallecano de Madrid",
+      "home": "CE Europa",
+      "away": "Rayo Vallecano de Madrid",
+      "start": "2026-12-01T20:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.1834,
+        "draw": 0.2332,
+        "away": 0.5834
+      },
+      "p_first": {
+        "home": 0.1834,
+        "draw": 0.2332,
+        "away": 0.5834
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Rayo Vallecano de Madrid",
+          "p_market": 0.5834,
+          "fair_odds": 1.71
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Rayo Vallecano de Madrid or Draw",
+          "p_market": 0.8166,
+          "fair_odds": 1.22
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Rayo Vallecano de Madrid",
+          "p_market": 0.8166,
+          "fair_odds": 1.31
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.59,
+          "fair_odds": 1.69
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.64,
+          "fair_odds": 1.56
+        }
+      ],
+      "legs_first": {
+        "away": 0.5834,
+        "away_draw": 0.8166,
+        "away_dnb": 0.8166,
+        "ou_2.5_over": 0.59,
+        "ou_3.5_under": 0.64
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.565,
+          "to": 0.585,
+          "relative_change": 0.035
+        },
+        "fetched_at": "2026-12-01T06:51:55.106Z"
+      }
+    },
+    {
+      "id": "1484715",
+      "league": "NIFL Premiership",
+      "sport": "football",
+      "event": "Ballymena United vs. Larne FC",
+      "home": "Ballymena United",
+      "away": "Larne FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.2033,
+        "draw": 0.2284,
+        "away": 0.5683
+      },
+      "p_first": {
+        "home": 0.2033,
+        "draw": 0.2284,
+        "away": 0.5683
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Larne FC",
+          "p_market": 0.5683,
+          "fair_odds": 1.76
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Larne FC or Draw",
+          "p_market": 0.7967,
+          "fair_odds": 1.26
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Larne FC",
+          "p_market": 0.7967,
+          "fair_odds": 1.36
+        }
+      ],
+      "legs_first": {
+        "away": 0.5683,
+        "away_draw": 0.7967,
+        "away_dnb": 0.7967
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.555,
+          "to": 0.565,
+          "relative_change": 0.018
+        },
+        "fetched_at": "2026-12-01T06:51:55.414Z"
+      }
+    },
+    {
+      "id": "1484045",
+      "league": "National League North",
+      "sport": "football",
+      "event": "Harborough Town FC vs. Radcliffe FC",
+      "home": "Harborough Town FC",
+      "away": "Radcliffe FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.5616,
+        "draw": 0.2217,
+        "away": 0.2167
+      },
+      "p_first": {
+        "home": 0.5616,
+        "draw": 0.2217,
+        "away": 0.2167
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Harborough Town FC",
+          "p_market": 0.5616,
+          "fair_odds": 1.78
+        },
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Harborough Town FC or Draw",
+          "p_market": 0.7833,
+          "fair_odds": 1.28
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Harborough Town FC",
+          "p_market": 0.7833,
+          "fair_odds": 1.39
+        }
+      ],
+      "legs_first": {
+        "home": 0.5616,
+        "home_draw": 0.7833,
+        "home_dnb": 0.7833
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.575,
+          "to": 0.56,
+          "relative_change": -0.026
+        },
+        "fetched_at": "2026-12-01T06:51:55.414Z"
+      }
+    },
+    {
+      "id": "1455002",
+      "league": "League One",
+      "sport": "football",
+      "event": "Notts County FC vs. AFC Wimbledon",
+      "home": "Notts County FC",
+      "away": "AFC Wimbledon",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.5533,
+        "draw": 0.2632,
+        "away": 0.1834
+      },
+      "p_first": {
+        "home": 0.5533,
+        "draw": 0.2632,
+        "away": 0.1834
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Notts County FC",
+          "p_market": 0.5533,
+          "fair_odds": 1.81
+        },
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Notts County FC or Draw",
+          "p_market": 0.8165,
+          "fair_odds": 1.22
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Notts County FC",
+          "p_market": 0.8165,
+          "fair_odds": 1.33
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.725,
+          "fair_odds": 1.38
+        },
+        {
+          "key": "ou_2.5_under",
+          "label": "Total goals",
+          "selection": "Under 2.5",
+          "p_market": 0.535,
+          "fair_odds": 1.87
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.755,
+          "fair_odds": 1.32
+        }
+      ],
+      "legs_first": {
+        "home": 0.5533,
+        "home_draw": 0.8165,
+        "home_dnb": 0.8165,
+        "ou_1.5_over": 0.725,
+        "ou_2.5_under": 0.535,
+        "ou_3.5_under": 0.755
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.58,
+          "to": 0.555,
+          "relative_change": -0.043
+        },
+        "fetched_at": "2026-12-01T06:51:55.358Z"
+      }
+    },
+    {
+      "id": "1454068",
+      "league": "Copa del Rey",
+      "sport": "football",
+      "event": "Antequera CF vs. Levante UD",
+      "home": "Antequera CF",
+      "away": "Levante UD",
+      "start": "2026-12-01T18:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.2124,
+        "draw": 0.2438,
+        "away": 0.5438
+      },
+      "p_first": {
+        "home": 0.2124,
+        "draw": 0.2438,
+        "away": 0.5438
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Levante UD",
+          "p_market": 0.5438,
+          "fair_odds": 1.84
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Levante UD or Draw",
+          "p_market": 0.7876,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Levante UD",
+          "p_market": 0.7876,
+          "fair_odds": 1.39
+        },
+        {
+          "key": "ah_home_+1.5",
+          "label": "Handicap",
+          "selection": "Antequera CF +1.5",
+          "p_market": 0.69,
+          "fair_odds": 1.45
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.55,
+          "fair_odds": 1.82
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.675,
+          "fair_odds": 1.48
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.835,
+          "fair_odds": 1.2
+        }
+      ],
+      "legs_first": {
+        "away": 0.5438,
+        "away_draw": 0.7876,
+        "away_dnb": 0.7876,
+        "ah_home_+1.5": 0.69,
+        "ou_2.5_over": 0.55,
+        "ou_3.5_under": 0.675,
+        "ou_4.5_under": 0.835
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.595,
+          "to": 0.545,
+          "relative_change": -0.084
+        },
+        "fetched_at": "2026-12-01T06:51:55.405Z"
+      }
+    },
+    {
+      "id": "1454998",
+      "league": "League One",
+      "sport": "football",
+      "event": "Mansfield Town FC vs. Stockport County FC",
+      "home": "Mansfield Town FC",
+      "away": "Stockport County FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.2233,
+        "draw": 0.2333,
+        "away": 0.5434
+      },
+      "p_first": {
+        "home": 0.2233,
+        "draw": 0.2333,
+        "away": 0.5434
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Stockport County FC",
+          "p_market": 0.5434,
+          "fair_odds": 1.84
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Stockport County FC or Draw",
+          "p_market": 0.7767,
+          "fair_odds": 1.29
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Stockport County FC",
+          "p_market": 0.7767,
+          "fair_odds": 1.41
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.82,
+          "fair_odds": 1.22
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.605,
+          "fair_odds": 1.65
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.625,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.8,
+          "fair_odds": 1.25
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.6,
+          "fair_odds": 1.67
+        }
+      ],
+      "legs_first": {
+        "away": 0.5434,
+        "away_draw": 0.7767,
+        "away_dnb": 0.7767,
+        "ou_1.5_over": 0.82,
+        "ou_2.5_over": 0.605,
+        "ou_3.5_under": 0.625,
+        "ou_4.5_under": 0.8,
+        "btts_yes": 0.6
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.54,
+          "to": 0.545,
+          "relative_change": 0.009
+        },
+        "fetched_at": "2026-12-01T06:51:55.648Z"
+      }
+    },
+    {
+      "id": "1454696",
+      "league": "League Two",
+      "sport": "football",
+      "event": "York City FC vs. Shrewsbury Town FC",
+      "home": "York City FC",
+      "away": "Shrewsbury Town FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.5383,
+        "draw": 0.2534,
+        "away": 0.2082
+      },
+      "p_first": {
+        "home": 0.5383,
+        "draw": 0.2534,
+        "away": 0.2082
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "York City FC",
+          "p_market": 0.5383,
+          "fair_odds": 1.86
+        },
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "York City FC or Draw",
+          "p_market": 0.7917,
+          "fair_odds": 1.26
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "York City FC",
+          "p_market": 0.7917,
+          "fair_odds": 1.39
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.765,
+          "fair_odds": 1.31
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.7,
+          "fair_odds": 1.43
+        }
+      ],
+      "legs_first": {
+        "home": 0.5383,
+        "home_draw": 0.7917,
+        "home_dnb": 0.7917,
+        "ou_1.5_over": 0.765,
+        "ou_3.5_under": 0.7
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.52,
+          "to": 0.535,
+          "relative_change": 0.029
+        },
+        "fetched_at": "2026-12-01T06:51:55.649Z"
+      }
+    },
+    {
+      "id": "1468999",
+      "league": "DFB-Pokal",
+      "sport": "football",
+      "event": "Holstein Kiel vs. 1. FC Köln",
+      "home": "Holstein Kiel",
+      "away": "1. FC Köln",
+      "start": "2026-12-01T17:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.2367,
+        "draw": 0.2367,
+        "away": 0.5267
+      },
+      "p_first": {
+        "home": 0.2367,
+        "draw": 0.2367,
+        "away": 0.5267
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "1. FC Köln",
+          "p_market": 0.5267,
+          "fair_odds": 1.9
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "1. FC Köln or Draw",
+          "p_market": 0.7634,
+          "fair_odds": 1.31
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "1. FC Köln",
+          "p_market": 0.7634,
+          "fair_odds": 1.45
+        },
+        {
+          "key": "ah_home_+1.5",
+          "label": "Handicap",
+          "selection": "Holstein Kiel +1.5",
+          "p_market": 0.7,
+          "fair_odds": 1.43
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.825,
+          "fair_odds": 1.21
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.605,
+          "fair_odds": 1.65
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.625,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.795,
+          "fair_odds": 1.26
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.615,
+          "fair_odds": 1.63
+        },
+        {
+          "key": "tt_home_1.5_under",
+          "label": "Holstein Kiel goals",
+          "selection": "Under 1.5",
+          "p_market": 0.665,
+          "fair_odds": 1.5
+        },
+        {
+          "key": "tt_away_1.5_over",
+          "label": "1. FC Köln goals",
+          "selection": "Over 1.5",
+          "p_market": 0.575,
+          "fair_odds": 1.74
+        },
+        {
+          "key": "tt_away_2.5_under",
+          "label": "1. FC Köln goals",
+          "selection": "Under 2.5",
+          "p_market": 0.71,
+          "fair_odds": 1.41
+        }
+      ],
+      "legs_first": {
+        "away": 0.5267,
+        "away_draw": 0.7634,
+        "away_dnb": 0.7634,
+        "ah_home_+1.5": 0.7,
+        "ou_1.5_over": 0.825,
+        "ou_2.5_over": 0.605,
+        "ou_3.5_under": 0.625,
+        "ou_4.5_under": 0.795,
+        "btts_yes": 0.615,
+        "tt_home_1.5_under": 0.665,
+        "tt_away_1.5_over": 0.575,
+        "tt_away_2.5_under": 0.71
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.53,
+          "to": 0.525,
+          "relative_change": -0.009
+        },
+        "fetched_at": "2026-12-01T06:51:55.680Z"
+      }
+    },
+    {
+      "id": "1483429",
+      "league": "National League North",
+      "sport": "football",
+      "event": "Marine FC vs. Bedford Town Football Club",
+      "home": "Marine FC",
+      "away": "Bedford Town Football Club",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.505,
+        "draw": 0.25,
+        "away": 0.245
+      },
+      "p_first": {
+        "home": 0.505,
+        "draw": 0.25,
+        "away": 0.245
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Marine FC or Draw",
+          "p_market": 0.755,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Marine FC",
+          "p_market": 0.755,
+          "fair_odds": 1.49
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.755,
+        "home_dnb": 0.755
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.51,
+          "to": 0.505,
+          "relative_change": -0.01
+        },
+        "fetched_at": "2026-12-01T06:51:55.714Z"
+      }
+    },
+    {
+      "id": "1469406",
+      "league": "Bolivian Primera División",
+      "sport": "football",
+      "event": "CDT Real Oruro vs. Club ABB",
+      "home": "CDT Real Oruro",
+      "away": "Club ABB",
+      "start": "2026-12-01T19:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.505,
+        "draw": 0.21,
+        "away": 0.285
+      },
+      "p_first": {
+        "home": 0.505,
+        "draw": 0.21,
+        "away": 0.285
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "CDT Real Oruro or Draw",
+          "p_market": 0.715,
+          "fair_odds": 1.4
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "CDT Real Oruro",
+          "p_market": 0.715,
+          "fair_odds": 1.56
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.715,
+        "home_dnb": 0.715
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.435,
+          "to": 0.505,
+          "relative_change": 0.161
+        },
+        "fetched_at": "2026-12-01T06:51:56.018Z"
+      }
+    },
+    {
+      "id": "1453927",
+      "league": "UEFA Women's World Cup Qualifiers",
+      "sport": "football",
+      "event": "Portugal vs. Iceland",
+      "home": "Portugal",
+      "away": "Iceland",
+      "start": "2026-12-01T17:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.5,
+        "draw": 0.26,
+        "away": 0.24
+      },
+      "p_first": {
+        "home": 0.5,
+        "draw": 0.26,
+        "away": 0.24
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Portugal or Draw",
+          "p_market": 0.76,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Portugal",
+          "p_market": 0.76,
+          "fair_odds": 1.48
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.76,
+        "home_dnb": 0.76
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.42,
+          "to": 0.5,
+          "relative_change": 0.19
+        },
+        "fetched_at": "2026-12-01T06:51:56.002Z"
+      }
+    },
+    {
+      "id": "1453925",
+      "league": "UEFA Women's World Cup Qualifiers",
+      "sport": "football",
+      "event": "Finland vs. Italy",
+      "home": "Finland",
+      "away": "Italy",
+      "start": "2026-12-01T16:30:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.2367,
+        "draw": 0.2716,
+        "away": 0.4917
+      },
+      "p_first": {
+        "home": 0.2367,
+        "draw": 0.2716,
+        "away": 0.4917
+      },
+      "legs_in_range": [
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Italy or Draw",
+          "p_market": 0.7633,
+          "fair_odds": 1.31
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Italy",
+          "p_market": 0.7633,
+          "fair_odds": 1.48
+        }
+      ],
+      "legs_first": {
+        "away_draw": 0.7633,
+        "away_dnb": 0.7633
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.48,
+          "to": 0.495,
+          "relative_change": 0.031
+        },
+        "fetched_at": "2026-12-01T06:51:56.002Z"
+      }
+    },
+    {
+      "id": "1454699",
+      "league": "League Two",
+      "sport": "football",
+      "event": "Gillingham FC vs. Swindon Town FC",
+      "home": "Gillingham FC",
+      "away": "Swindon Town FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.4833,
+        "draw": 0.2633,
+        "away": 0.2533
+      },
+      "p_first": {
+        "home": 0.4833,
+        "draw": 0.2633,
+        "away": 0.2533
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Gillingham FC or Draw",
+          "p_market": 0.7466,
+          "fair_odds": 1.34
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Gillingham FC",
+          "p_market": 0.7466,
+          "fair_odds": 1.52
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.685,
+          "fair_odds": 1.46
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.845,
+          "fair_odds": 1.18
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.7466,
+        "home_dnb": 0.7466,
+        "ou_3.5_under": 0.685,
+        "ou_4.5_under": 0.845
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.495,
+          "to": 0.485,
+          "relative_change": -0.02
+        },
+        "fetched_at": "2026-12-01T06:51:55.901Z"
+      }
+    },
+    {
+      "id": "1454070",
+      "league": "Copa del Rey",
+      "sport": "football",
+      "event": "SD Huesca vs. Girona FC",
+      "home": "SD Huesca",
+      "away": "Girona FC",
+      "start": "2026-12-01T18:30:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.2334,
+        "draw": 0.2833,
+        "away": 0.4833
+      },
+      "p_first": {
+        "home": 0.2334,
+        "draw": 0.2833,
+        "away": 0.4833
+      },
+      "legs_in_range": [
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Girona FC or Draw",
+          "p_market": 0.7666,
+          "fair_odds": 1.3
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Girona FC",
+          "p_market": 0.7666,
+          "fair_odds": 1.48
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.745,
+          "fair_odds": 1.34
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.72,
+          "fair_odds": 1.39
+        }
+      ],
+      "legs_first": {
+        "away_draw": 0.7666,
+        "away_dnb": 0.7666,
+        "ou_1.5_over": 0.745,
+        "ou_3.5_under": 0.72
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.53,
+          "to": 0.485,
+          "relative_change": -0.085
+        },
+        "fetched_at": "2026-12-01T06:51:56.459Z"
+      }
+    },
+    {
+      "id": "1454182",
+      "league": "UEFA Women's World Cup Qualifiers",
+      "sport": "football",
+      "event": "Switzerland vs. Austria",
+      "home": "Switzerland",
+      "away": "Austria",
+      "start": "2026-12-01T18:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.4783,
+        "draw": 0.2633,
+        "away": 0.2583
+      },
+      "p_first": {
+        "home": 0.4783,
+        "draw": 0.2633,
+        "away": 0.2583
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Switzerland or Draw",
+          "p_market": 0.7416,
+          "fair_odds": 1.35
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Switzerland",
+          "p_market": 0.7416,
+          "fair_odds": 1.54
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.7416,
+        "home_dnb": 0.7416
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.4,
+          "to": 0.48,
+          "relative_change": 0.2
+        },
+        "fetched_at": "2026-12-01T06:51:56.326Z"
+      }
+    },
+    {
+      "id": "1455001",
+      "league": "League One",
+      "sport": "football",
+      "event": "Cambridge United FC vs. Leicester City FC",
+      "home": "Cambridge United FC",
+      "away": "Leicester City FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.2667,
+        "draw": 0.2567,
+        "away": 0.4767
+      },
+      "p_first": {
+        "home": 0.2667,
+        "draw": 0.2567,
+        "away": 0.4767
+      },
+      "legs_in_range": [
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Leicester City FC or Draw",
+          "p_market": 0.7334,
+          "fair_odds": 1.36
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Leicester City FC",
+          "p_market": 0.7334,
+          "fair_odds": 1.56
+        },
+        {
+          "key": "ah_home_+1.5",
+          "label": "Handicap",
+          "selection": "Cambridge United FC +1.5",
+          "p_market": 0.75,
+          "fair_odds": 1.33
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.785,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.55,
+          "fair_odds": 1.82
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.675,
+          "fair_odds": 1.48
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.835,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.58,
+          "fair_odds": 1.72
+        }
+      ],
+      "legs_first": {
+        "away_draw": 0.7334,
+        "away_dnb": 0.7334,
+        "ah_home_+1.5": 0.75,
+        "ou_1.5_over": 0.785,
+        "ou_2.5_over": 0.55,
+        "ou_3.5_under": 0.675,
+        "ou_4.5_under": 0.835,
+        "btts_yes": 0.58
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.485,
+          "to": 0.475,
+          "relative_change": -0.021
+        },
+        "fetched_at": "2026-12-01T06:51:56.207Z"
+      }
+    },
+    {
+      "id": "1454074",
+      "league": "Copa del Rey",
+      "sport": "football",
+      "event": "FC Cartagena vs. Elche CF",
+      "home": "FC Cartagena",
+      "away": "Elche CF",
+      "start": "2026-12-01T20:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.27,
+        "draw": 0.255,
+        "away": 0.475
+      },
+      "p_first": {
+        "home": 0.27,
+        "draw": 0.255,
+        "away": 0.475
+      },
+      "legs_in_range": [
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Elche CF or Draw",
+          "p_market": 0.73,
+          "fair_odds": 1.37
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Elche CF",
+          "p_market": 0.73,
+          "fair_odds": 1.57
+        }
+      ],
+      "legs_first": {
+        "away_draw": 0.73,
+        "away_dnb": 0.73
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.48,
+          "to": 0.475,
+          "relative_change": -0.01
+        },
+        "fetched_at": "2026-12-01T06:51:56.219Z"
+      }
+    },
+    {
+      "id": "1454684",
+      "league": "League Two",
+      "sport": "football",
+      "event": "Crawley Town FC vs. Port Vale FC",
+      "home": "Crawley Town FC",
+      "away": "Port Vale FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.2534,
+        "draw": 0.2733,
+        "away": 0.4733
+      },
+      "p_first": {
+        "home": 0.2534,
+        "draw": 0.2733,
+        "away": 0.4733
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Crawley Town FC or Draw",
+          "p_market": 0.5267,
+          "fair_odds": 1.9
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Port Vale FC or Draw",
+          "p_market": 0.7466,
+          "fair_odds": 1.34
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Port Vale FC",
+          "p_market": 0.7466,
+          "fair_odds": 1.54
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.715,
+          "fair_odds": 1.4
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.5267,
+        "away_draw": 0.7466,
+        "away_dnb": 0.7466,
+        "ou_3.5_under": 0.715
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.485,
+          "to": 0.475,
+          "relative_change": -0.021
+        },
+        "fetched_at": "2026-12-01T06:51:56.648Z"
+      }
+    },
+    {
+      "id": "1454678",
+      "league": "League Two",
+      "sport": "football",
+      "event": "Accrington Stanley FC vs. Crewe Alexandra FC",
+      "home": "Accrington Stanley FC",
+      "away": "Crewe Alexandra FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.47,
+        "draw": 0.27,
+        "away": 0.26
+      },
+      "p_first": {
+        "home": 0.47,
+        "draw": 0.27,
+        "away": 0.26
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Accrington Stanley FC or Draw",
+          "p_market": 0.74,
+          "fair_odds": 1.35
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Crewe Alexandra FC or Draw",
+          "p_market": 0.53,
+          "fair_odds": 1.89
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Accrington Stanley FC",
+          "p_market": 0.74,
+          "fair_odds": 1.55
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.74,
+        "away_draw": 0.53,
+        "home_dnb": 0.74
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.47,
+          "to": 0.475,
+          "relative_change": 0.011
+        },
+        "fetched_at": "2026-12-01T06:51:56.648Z"
+      }
+    },
+    {
+      "id": "1416974",
+      "league": "KNVB Beker",
+      "sport": "football",
+      "event": "RKC Waalwijk vs. SC Cambuur-Leeuwarden",
+      "home": "RKC Waalwijk",
+      "away": "SC Cambuur-Leeuwarden",
+      "start": "2026-12-01T17:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.2999,
+        "draw": 0.2302,
+        "away": 0.47
+      },
+      "p_first": {
+        "home": 0.2999,
+        "draw": 0.2302,
+        "away": 0.47
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "RKC Waalwijk or Draw",
+          "p_market": 0.5301,
+          "fair_odds": 1.89
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "SC Cambuur-Leeuwarden or Draw",
+          "p_market": 0.7002,
+          "fair_odds": 1.43
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "SC Cambuur-Leeuwarden",
+          "p_market": 0.7002,
+          "fair_odds": 1.64
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.695,
+          "fair_odds": 1.44
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.715,
+          "fair_odds": 1.4
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.5301,
+        "away_draw": 0.7002,
+        "away_dnb": 0.7002,
+        "ou_2.5_over": 0.695,
+        "ou_4.5_under": 0.715
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.63,
+          "to": 0.475,
+          "relative_change": -0.246
+        },
+        "fetched_at": "2026-12-01T06:51:56.723Z"
+      }
+    },
+    {
+      "id": "1416975",
+      "league": "KNVB Beker",
+      "sport": "football",
+      "event": "Willem II Tilburg vs. SBV Excelsior",
+      "home": "Willem II Tilburg",
+      "away": "SBV Excelsior",
+      "start": "2026-12-01T19:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.2566,
+        "draw": 0.2767,
+        "away": 0.4667
+      },
+      "p_first": {
+        "home": 0.2566,
+        "draw": 0.2767,
+        "away": 0.4667
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Willem II Tilburg or Draw",
+          "p_market": 0.5333,
+          "fair_odds": 1.88
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "SBV Excelsior or Draw",
+          "p_market": 0.7434,
+          "fair_odds": 1.35
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "SBV Excelsior",
+          "p_market": 0.7434,
+          "fair_odds": 1.55
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.72,
+          "fair_odds": 1.39
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.5333,
+        "away_draw": 0.7434,
+        "away_dnb": 0.7434,
+        "ou_3.5_under": 0.72
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.575,
+          "to": 0.465,
+          "relative_change": -0.191
+        },
+        "fetched_at": "2026-12-01T06:51:56.728Z"
+      }
+    },
+    {
+      "id": "1454071",
+      "league": "Copa del Rey",
+      "sport": "football",
+      "event": "Albacete Balompié vs. UD Las Palmas",
+      "home": "Albacete Balompié",
+      "away": "UD Las Palmas",
+      "start": "2026-12-01T19:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.4633,
+        "draw": 0.2534,
+        "away": 0.2833
+      },
+      "p_first": {
+        "home": 0.4633,
+        "draw": 0.2534,
+        "away": 0.2833
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Albacete Balompié or Draw",
+          "p_market": 0.7167,
+          "fair_odds": 1.4
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "UD Las Palmas or Draw",
+          "p_market": 0.5367,
+          "fair_odds": 1.86
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Albacete Balompié",
+          "p_market": 0.7167,
+          "fair_odds": 1.61
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.815,
+          "fair_odds": 1.23
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.595,
+          "fair_odds": 1.68
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.63,
+          "fair_odds": 1.59
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.805,
+          "fair_odds": 1.24
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.7167,
+        "away_draw": 0.5367,
+        "home_dnb": 0.7167,
+        "ou_1.5_over": 0.815,
+        "ou_2.5_over": 0.595,
+        "ou_3.5_under": 0.63,
+        "ou_4.5_under": 0.805
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.42,
+          "to": 0.465,
+          "relative_change": 0.107
+        },
+        "fetched_at": "2026-12-01T06:51:57.015Z"
+      }
+    },
+    {
+      "id": "1454512",
+      "league": "League One",
+      "sport": "football",
+      "event": "Leyton Orient FC vs. Peterborough United FC",
+      "home": "Leyton Orient FC",
+      "away": "Peterborough United FC",
+      "start": "2026-12-01T19:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.4616,
+        "draw": 0.2467,
+        "away": 0.2916
+      },
+      "p_first": {
+        "home": 0.4616,
+        "draw": 0.2467,
+        "away": 0.2916
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Leyton Orient FC or Draw",
+          "p_market": 0.7083,
+          "fair_odds": 1.41
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Peterborough United FC or Draw",
+          "p_market": 0.5383,
+          "fair_odds": 1.86
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Leyton Orient FC",
+          "p_market": 0.7083,
+          "fair_odds": 1.63
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.815,
+          "fair_odds": 1.23
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.595,
+          "fair_odds": 1.68
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.625,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.805,
+          "fair_odds": 1.24
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.625,
+          "fair_odds": 1.6
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.7083,
+        "away_draw": 0.5383,
+        "home_dnb": 0.7083,
+        "ou_1.5_over": 0.815,
+        "ou_2.5_over": 0.595,
+        "ou_3.5_under": 0.625,
+        "ou_4.5_under": 0.805,
+        "btts_yes": 0.625
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.455,
+          "to": 0.465,
+          "relative_change": 0.022
+        },
+        "fetched_at": "2026-12-01T06:51:57.028Z"
+      }
+    },
+    {
+      "id": "1483518",
+      "league": "AFC Champions League Elite",
+      "sport": "football",
+      "event": "FC Pohang Steelers vs. Shanghai Port FC",
+      "home": "FC Pohang Steelers",
+      "away": "Shanghai Port FC",
+      "start": "2026-12-01T10:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.3066,
+        "draw": 0.2318,
+        "away": 0.4616
+      },
+      "p_first": {
+        "home": 0.3066,
+        "draw": 0.2318,
+        "away": 0.4616
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "FC Pohang Steelers or Draw",
+          "p_market": 0.5384,
+          "fair_odds": 1.86
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Shanghai Port FC or Draw",
+          "p_market": 0.6934,
+          "fair_odds": 1.44
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Shanghai Port FC",
+          "p_market": 0.6934,
+          "fair_odds": 1.66
+        },
+        {
+          "key": "ah_home_+1.5",
+          "label": "Handicap",
+          "selection": "FC Pohang Steelers +1.5",
+          "p_market": 0.765,
+          "fair_odds": 1.31
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.83,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.625,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.595,
+          "fair_odds": 1.68
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.785,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.63,
+          "fair_odds": 1.59
+        },
+        {
+          "key": "tt_home_1.5_under",
+          "label": "FC Pohang Steelers goals",
+          "selection": "Under 1.5",
+          "p_market": 0.58,
+          "fair_odds": 1.72
+        },
+        {
+          "key": "tt_away_2.5_under",
+          "label": "Shanghai Port FC goals",
+          "selection": "Under 2.5",
+          "p_market": 0.735,
+          "fair_odds": 1.36
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.5384,
+        "away_draw": 0.6934,
+        "away_dnb": 0.6934,
+        "ah_home_+1.5": 0.765,
+        "ou_1.5_over": 0.83,
+        "ou_2.5_over": 0.625,
+        "ou_3.5_under": 0.595,
+        "ou_4.5_under": 0.785,
+        "btts_yes": 0.63,
+        "tt_home_1.5_under": 0.58,
+        "tt_away_2.5_under": 0.735
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.39,
+          "to": 0.465,
+          "relative_change": 0.192
+        },
+        "fetched_at": "2026-12-01T06:51:56.926Z"
+      }
+    },
+    {
+      "id": "1483518",
+      "league": "AFC Champions League Elite",
+      "sport": "football",
+      "event": "FC Pohang Steelers vs. Shanghai Port FC",
+      "home": "FC Pohang Steelers",
+      "away": "Shanghai Port FC",
+      "start": "2026-12-01T10:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.3066,
+        "draw": 0.2318,
+        "away": 0.4616
+      },
+      "p_first": {
+        "home": 0.3066,
+        "draw": 0.2318,
+        "away": 0.4616
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "FC Pohang Steelers or Draw",
+          "p_market": 0.5384,
+          "fair_odds": 1.86
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Shanghai Port FC or Draw",
+          "p_market": 0.6934,
+          "fair_odds": 1.44
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Shanghai Port FC",
+          "p_market": 0.6934,
+          "fair_odds": 1.66
+        },
+        {
+          "key": "ah_home_+1.5",
+          "label": "Handicap",
+          "selection": "FC Pohang Steelers +1.5",
+          "p_market": 0.765,
+          "fair_odds": 1.31
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.83,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.625,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.595,
+          "fair_odds": 1.68
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.785,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.63,
+          "fair_odds": 1.59
+        },
+        {
+          "key": "tt_home_1.5_under",
+          "label": "FC Pohang Steelers goals",
+          "selection": "Under 1.5",
+          "p_market": 0.58,
+          "fair_odds": 1.72
+        },
+        {
+          "key": "tt_away_2.5_under",
+          "label": "Shanghai Port FC goals",
+          "selection": "Under 2.5",
+          "p_market": 0.735,
+          "fair_odds": 1.36
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.5384,
+        "away_draw": 0.6934,
+        "away_dnb": 0.6934,
+        "ah_home_+1.5": 0.765,
+        "ou_1.5_over": 0.83,
+        "ou_2.5_over": 0.625,
+        "ou_3.5_under": 0.595,
+        "ou_4.5_under": 0.785,
+        "btts_yes": 0.63,
+        "tt_home_1.5_under": 0.58,
+        "tt_away_2.5_under": 0.735
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.39,
+          "to": 0.465,
+          "relative_change": 0.192
+        },
+        "fetched_at": "2026-12-01T06:51:56.909Z"
+      }
+    },
+    {
+      "id": "1454996",
+      "league": "League One",
+      "sport": "football",
+      "event": "Oxford United FC vs. Sheffield Wednesday FC",
+      "home": "Oxford United FC",
+      "away": "Sheffield Wednesday FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.4567,
+        "draw": 0.2566,
+        "away": 0.2867
+      },
+      "p_first": {
+        "home": 0.4567,
+        "draw": 0.2566,
+        "away": 0.2867
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Oxford United FC or Draw",
+          "p_market": 0.7133,
+          "fair_odds": 1.4
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Sheffield Wednesday FC or Draw",
+          "p_market": 0.5433,
+          "fair_odds": 1.84
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Oxford United FC",
+          "p_market": 0.7133,
+          "fair_odds": 1.63
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.805,
+          "fair_odds": 1.24
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.58,
+          "fair_odds": 1.72
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.645,
+          "fair_odds": 1.55
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.815,
+          "fair_odds": 1.23
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.61,
+          "fair_odds": 1.64
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.7133,
+        "away_draw": 0.5433,
+        "home_dnb": 0.7133,
+        "ou_1.5_over": 0.805,
+        "ou_2.5_over": 0.58,
+        "ou_3.5_under": 0.645,
+        "ou_4.5_under": 0.815,
+        "btts_yes": 0.61
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.44,
+          "to": 0.455,
+          "relative_change": 0.034
+        },
+        "fetched_at": "2026-12-01T06:51:57.267Z"
+      }
+    },
+    {
+      "id": "1454158",
+      "league": "Israeli Premier League",
+      "sport": "football",
+      "event": "Maccabi Petah Tikva FC vs. Hapoel Petah Tikva FC",
+      "home": "Maccabi Petah Tikva FC",
+      "away": "Hapoel Petah Tikva FC",
+      "start": "2026-12-01T17:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.455,
+        "draw": 0.27,
+        "away": 0.275
+      },
+      "p_first": {
+        "home": 0.455,
+        "draw": 0.27,
+        "away": 0.275
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Maccabi Petah Tikva FC or Draw",
+          "p_market": 0.725,
+          "fair_odds": 1.38
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Hapoel Petah Tikva FC or Draw",
+          "p_market": 0.545,
+          "fair_odds": 1.83
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Maccabi Petah Tikva FC",
+          "p_market": 0.725,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.785,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.84,
+          "fair_odds": 1.19
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.725,
+        "away_draw": 0.545,
+        "home_dnb": 0.725,
+        "ou_1.5_over": 0.785,
+        "ou_4.5_under": 0.84
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.475,
+          "to": 0.455,
+          "relative_change": -0.042
+        },
+        "fetched_at": "2026-12-01T06:51:57.314Z"
+      }
+    },
+    {
+      "id": "1454675",
+      "league": "League Two",
+      "sport": "football",
+      "event": "Northampton Town FC vs. Fleetwood Town FC",
+      "home": "Northampton Town FC",
+      "away": "Fleetwood Town FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.2634,
+        "draw": 0.2833,
+        "away": 0.4533
+      },
+      "p_first": {
+        "home": 0.2634,
+        "draw": 0.2833,
+        "away": 0.4533
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Northampton Town FC or Draw",
+          "p_market": 0.5467,
+          "fair_odds": 1.83
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Fleetwood Town FC or Draw",
+          "p_market": 0.7366,
+          "fair_odds": 1.36
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Fleetwood Town FC",
+          "p_market": 0.7366,
+          "fair_odds": 1.58
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.715,
+          "fair_odds": 1.4
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.5467,
+        "away_draw": 0.7366,
+        "away_dnb": 0.7366,
+        "ou_1.5_over": 0.715
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.34,
+          "to": 0.455,
+          "relative_change": 0.338
+        },
+        "fetched_at": "2026-12-01T06:51:57.239Z"
+      }
+    },
+    {
+      "id": "1454687",
+      "league": "League Two",
+      "sport": "football",
+      "event": "Cheltenham Town FC vs. Rochdale AFC",
+      "home": "Cheltenham Town FC",
+      "away": "Rochdale AFC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.445,
+        "draw": 0.26,
+        "away": 0.295
+      },
+      "p_first": {
+        "home": 0.445,
+        "draw": 0.26,
+        "away": 0.295
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Cheltenham Town FC or Draw",
+          "p_market": 0.705,
+          "fair_odds": 1.42
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Rochdale AFC or Draw",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Cheltenham Town FC",
+          "p_market": 0.705,
+          "fair_odds": 1.66
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.55,
+          "fair_odds": 1.82
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.705,
+        "away_draw": 0.555,
+        "home_dnb": 0.705,
+        "ou_2.5_over": 0.55
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.445,
+          "to": 0.445,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-01T06:51:57.250Z"
+      }
+    },
+    {
+      "id": "1454995",
+      "league": "League One",
+      "sport": "football",
+      "event": "Bradford City AFC vs. Milton Keynes Dons FC",
+      "home": "Bradford City AFC",
+      "away": "Milton Keynes Dons FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.4433,
+        "draw": 0.2733,
+        "away": 0.2833
+      },
+      "p_first": {
+        "home": 0.4433,
+        "draw": 0.2733,
+        "away": 0.2833
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Bradford City AFC or Draw",
+          "p_market": 0.7166,
+          "fair_odds": 1.4
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Milton Keynes Dons FC or Draw",
+          "p_market": 0.5566,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Bradford City AFC",
+          "p_market": 0.7166,
+          "fair_odds": 1.64
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.755,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.715,
+          "fair_odds": 1.4
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.7166,
+        "away_draw": 0.5566,
+        "home_dnb": 0.7166,
+        "ou_1.5_over": 0.755,
+        "ou_3.5_under": 0.715
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.46,
+          "to": 0.445,
+          "relative_change": -0.033
+        },
+        "fetched_at": "2026-12-01T06:51:57.495Z"
+      }
+    },
+    {
+      "id": "1470110",
+      "league": "Bolivian Primera División",
+      "sport": "football",
+      "event": "CD Real Tomayapo vs. Club Guabirá",
+      "home": "CD Real Tomayapo",
+      "away": "Club Guabirá",
+      "start": "2026-12-01T21:15:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.4233,
+        "draw": 0.2434,
+        "away": 0.3333
+      },
+      "p_first": {
+        "home": 0.4233,
+        "draw": 0.2434,
+        "away": 0.3333
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "CD Real Tomayapo or Draw",
+          "p_market": 0.6667,
+          "fair_odds": 1.5
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Club Guabirá or Draw",
+          "p_market": 0.5767,
+          "fair_odds": 1.73
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "CD Real Tomayapo",
+          "p_market": 0.6667,
+          "fair_odds": 1.79
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.6667,
+        "away_draw": 0.5767,
+        "home_dnb": 0.6667
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.345,
+          "to": 0.425,
+          "relative_change": 0.232
+        },
+        "fetched_at": "2026-12-01T06:51:57.595Z"
+      }
+    },
+    {
+      "id": "1454693",
+      "league": "League Two",
+      "sport": "football",
+      "event": "Newport County AFC vs. Walsall FC",
+      "home": "Newport County AFC",
+      "away": "Walsall FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.4116,
+        "draw": 0.2618,
+        "away": 0.3266
+      },
+      "p_first": {
+        "home": 0.4116,
+        "draw": 0.2618,
+        "away": 0.3266
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Newport County AFC or Draw",
+          "p_market": 0.6734,
+          "fair_odds": 1.49
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Walsall FC or Draw",
+          "p_market": 0.5884,
+          "fair_odds": 1.7
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Newport County AFC",
+          "p_market": 0.6734,
+          "fair_odds": 1.79
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.69,
+          "fair_odds": 1.45
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.6734,
+        "away_draw": 0.5884,
+        "home_dnb": 0.6734,
+        "ou_3.5_under": 0.69
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.41,
+          "to": 0.415,
+          "relative_change": 0.012
+        },
+        "fetched_at": "2026-12-01T06:51:57.516Z"
+      }
+    },
+    {
+      "id": "1454999",
+      "league": "League One",
+      "sport": "football",
+      "event": "Barnsley FC vs. Wycombe Wanderers FC",
+      "home": "Barnsley FC",
+      "away": "Wycombe Wanderers FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.3499,
+        "draw": 0.2402,
+        "away": 0.4099
+      },
+      "p_first": {
+        "home": 0.3499,
+        "draw": 0.2402,
+        "away": 0.4099
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Barnsley FC or Draw",
+          "p_market": 0.5901,
+          "fair_odds": 1.69
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Wycombe Wanderers FC or Draw",
+          "p_market": 0.6501,
+          "fair_odds": 1.54
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Wycombe Wanderers FC",
+          "p_market": 0.6501,
+          "fair_odds": 1.85
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.835,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.635,
+          "fair_odds": 1.57
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.585,
+          "fair_odds": 1.71
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.77,
+          "fair_odds": 1.3
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.65,
+          "fair_odds": 1.54
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.5901,
+        "away_draw": 0.6501,
+        "away_dnb": 0.6501,
+        "ou_1.5_over": 0.835,
+        "ou_2.5_over": 0.635,
+        "ou_3.5_under": 0.585,
+        "ou_4.5_under": 0.77,
+        "btts_yes": 0.65
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.415,
+          "to": 0.415,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-01T06:51:57.502Z"
+      }
+    },
+    {
+      "id": "1453928",
+      "league": "UEFA Women's World Cup Qualifiers",
+      "sport": "football",
+      "event": "Poland vs. Ireland",
+      "home": "Poland",
+      "away": "Ireland",
+      "start": "2026-12-01T17:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.405,
+        "draw": 0.275,
+        "away": 0.32
+      },
+      "p_first": {
+        "home": 0.405,
+        "draw": 0.275,
+        "away": 0.32
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Poland or Draw",
+          "p_market": 0.68,
+          "fair_odds": 1.47
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Ireland or Draw",
+          "p_market": 0.595,
+          "fair_odds": 1.68
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Poland",
+          "p_market": 0.68,
+          "fair_odds": 1.79
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.68,
+        "away_draw": 0.595,
+        "home_dnb": 0.68
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.37,
+          "to": 0.405,
+          "relative_change": 0.095
+        },
+        "fetched_at": "2026-12-01T06:51:57.859Z"
+      }
+    },
+    {
+      "id": "1454072",
+      "league": "Copa del Rey",
+      "sport": "football",
+      "event": "SD Ponferradina vs. FC Andorra",
+      "home": "SD Ponferradina",
+      "away": "FC Andorra",
+      "start": "2026-12-01T19:00:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.4033,
+        "draw": 0.2884,
+        "away": 0.3083
+      },
+      "p_first": {
+        "home": 0.4033,
+        "draw": 0.2884,
+        "away": 0.3083
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "SD Ponferradina or Draw",
+          "p_market": 0.6917,
+          "fair_odds": 1.45
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "FC Andorra or Draw",
+          "p_market": 0.5967,
+          "fair_odds": 1.68
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "SD Ponferradina",
+          "p_market": 0.6917,
+          "fair_odds": 1.76
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.6917,
+        "away_draw": 0.5967,
+        "home_dnb": 0.6917
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.265,
+          "to": 0.405,
+          "relative_change": 0.528
+        },
+        "fetched_at": "2026-12-01T06:51:57.912Z"
+      }
+    },
+    {
+      "id": "1455000",
+      "league": "League One",
+      "sport": "football",
+      "event": "Burton Albion FC vs. Wigan Athletic FC",
+      "home": "Burton Albion FC",
+      "away": "Wigan Athletic FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.3266,
+        "draw": 0.2717,
+        "away": 0.4016
+      },
+      "p_first": {
+        "home": 0.3266,
+        "draw": 0.2717,
+        "away": 0.4016
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Burton Albion FC or Draw",
+          "p_market": 0.5983,
+          "fair_odds": 1.67
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Wigan Athletic FC or Draw",
+          "p_market": 0.6733,
+          "fair_odds": 1.49
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Wigan Athletic FC",
+          "p_market": 0.6733,
+          "fair_odds": 1.81
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.765,
+          "fair_odds": 1.31
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.705,
+          "fair_odds": 1.42
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.575,
+          "fair_odds": 1.74
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.5983,
+        "away_draw": 0.6733,
+        "away_dnb": 0.6733,
+        "ou_1.5_over": 0.765,
+        "ou_3.5_under": 0.705,
+        "btts_yes": 0.575
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.41,
+          "to": 0.405,
+          "relative_change": -0.012
+        },
+        "fetched_at": "2026-12-01T06:51:57.938Z"
+      }
+    },
+    {
+      "id": "1454672",
+      "league": "League Two",
+      "sport": "football",
+      "event": "Oldham Athletic AFC vs. Bristol Rovers FC",
+      "home": "Oldham Athletic AFC",
+      "away": "Bristol Rovers FC",
+      "start": "2026-12-01T19:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.3799,
+        "draw": 0.2701,
+        "away": 0.3499
+      },
+      "p_first": {
+        "home": 0.3799,
+        "draw": 0.2701,
+        "away": 0.3499
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Oldham Athletic AFC or Draw",
+          "p_market": 0.65,
+          "fair_odds": 1.54
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Bristol Rovers FC or Draw",
+          "p_market": 0.62,
+          "fair_odds": 1.61
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.715,
+          "fair_odds": 1.4
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.65,
+        "away_draw": 0.62,
+        "ou_3.5_under": 0.715
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.415,
+          "to": 0.385,
+          "relative_change": -0.072
+        },
+        "fetched_at": "2026-12-01T06:51:57.778Z"
+      }
+    },
+    {
+      "id": "1454159",
+      "league": "Israeli Premier League",
+      "sport": "football",
+      "event": "Hapoel Jerusalem FC vs. Hapoel Haifa FC",
+      "home": "Hapoel Jerusalem FC",
+      "away": "Hapoel Haifa FC",
+      "start": "2026-12-01T17:45:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.3367,
+        "draw": 0.2866,
+        "away": 0.3767
+      },
+      "p_first": {
+        "home": 0.3367,
+        "draw": 0.2866,
+        "away": 0.3767
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Hapoel Jerusalem FC or Draw",
+          "p_market": 0.6233,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Hapoel Haifa FC or Draw",
+          "p_market": 0.6633,
+          "fair_odds": 1.51
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Hapoel Haifa FC",
+          "p_market": 0.6633,
+          "fair_odds": 1.89
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.75,
+          "fair_odds": 1.33
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.725,
+          "fair_odds": 1.38
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.6233,
+        "away_draw": 0.6633,
+        "away_dnb": 0.6633,
+        "ou_1.5_over": 0.75,
+        "ou_3.5_under": 0.725
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.395,
+          "to": 0.375,
+          "relative_change": -0.051
+        },
+        "fetched_at": "2026-12-01T06:51:58.207Z"
+      }
+    },
+    {
+      "id": "1483521",
+      "league": "AFC Champions League Elite",
+      "sport": "football",
+      "event": "Buriram United vs. Kyoto Sanga FC",
+      "home": "Buriram United",
+      "away": "Kyoto Sanga FC",
+      "start": "2026-12-01T12:15:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.3766,
+        "draw": 0.2717,
+        "away": 0.3516
+      },
+      "p_first": {
+        "home": 0.3766,
+        "draw": 0.2717,
+        "away": 0.3516
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Buriram United or Draw",
+          "p_market": 0.6483,
+          "fair_odds": 1.54
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Kyoto Sanga FC or Draw",
+          "p_market": 0.6233,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "Kyoto Sanga FC +1.5",
+          "p_market": 0.83,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.75,
+          "fair_odds": 1.33
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.715,
+          "fair_odds": 1.4
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.56,
+          "fair_odds": 1.79
+        },
+        {
+          "key": "tt_home_1.5_under",
+          "label": "Buriram United goals",
+          "selection": "Under 1.5",
+          "p_market": 0.605,
+          "fair_odds": 1.65
+        },
+        {
+          "key": "tt_away_1.5_under",
+          "label": "Kyoto Sanga FC goals",
+          "selection": "Under 1.5",
+          "p_market": 0.625,
+          "fair_odds": 1.6
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.6483,
+        "away_draw": 0.6233,
+        "ah_away_+1.5": 0.83,
+        "ou_1.5_over": 0.75,
+        "ou_3.5_under": 0.715,
+        "btts_yes": 0.56,
+        "tt_home_1.5_under": 0.605,
+        "tt_away_1.5_under": 0.625
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.38,
+          "to": 0.38,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-01T06:51:58.216Z"
+      }
+    },
+    {
+      "id": "1483521",
+      "league": "AFC Champions League Elite",
+      "sport": "football",
+      "event": "Buriram United vs. Kyoto Sanga FC",
+      "home": "Buriram United",
+      "away": "Kyoto Sanga FC",
+      "start": "2026-12-01T12:15:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.3766,
+        "draw": 0.2717,
+        "away": 0.3516
+      },
+      "p_first": {
+        "home": 0.3766,
+        "draw": 0.2717,
+        "away": 0.3516
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Buriram United or Draw",
+          "p_market": 0.6483,
+          "fair_odds": 1.54
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Kyoto Sanga FC or Draw",
+          "p_market": 0.6233,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "Kyoto Sanga FC +1.5",
+          "p_market": 0.83,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.75,
+          "fair_odds": 1.33
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.715,
+          "fair_odds": 1.4
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.56,
+          "fair_odds": 1.79
+        },
+        {
+          "key": "tt_home_1.5_under",
+          "label": "Buriram United goals",
+          "selection": "Under 1.5",
+          "p_market": 0.605,
+          "fair_odds": 1.65
+        },
+        {
+          "key": "tt_away_1.5_under",
+          "label": "Kyoto Sanga FC goals",
+          "selection": "Under 1.5",
+          "p_market": 0.625,
+          "fair_odds": 1.6
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.6483,
+        "away_draw": 0.6233,
+        "ah_away_+1.5": 0.83,
+        "ou_1.5_over": 0.75,
+        "ou_3.5_under": 0.715,
+        "btts_yes": 0.56,
+        "tt_home_1.5_under": 0.605,
+        "tt_away_1.5_under": 0.625
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.38,
+          "to": 0.38,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-01T06:51:58.218Z"
+      }
+    },
+    {
+      "id": "1454157",
+      "league": "Israeli Premier League",
+      "sport": "football",
+      "event": "Ironi Tiberias vs. Hapoel Ramat Gan Givatayim FC",
+      "home": "Ironi Tiberias",
+      "away": "Hapoel Ramat Gan Givatayim FC",
+      "start": "2026-12-01T17:30:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.3616,
+        "draw": 0.2717,
+        "away": 0.3666
+      },
+      "p_first": {
+        "home": 0.3616,
+        "draw": 0.2717,
+        "away": 0.3666
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Ironi Tiberias or Draw",
+          "p_market": 0.6333,
+          "fair_odds": 1.58
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "Hapoel Ramat Gan Givatayim FC or Draw",
+          "p_market": 0.6383,
+          "fair_odds": 1.57
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.785,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.83,
+          "fair_odds": 1.2
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.6333,
+        "away_draw": 0.6383,
+        "ou_1.5_over": 0.785,
+        "ou_4.5_under": 0.83
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.375,
+          "to": 0.37,
+          "relative_change": -0.013
+        },
+        "fetched_at": "2026-12-01T06:51:58.209Z"
+      }
+    },
+    {
+      "id": "1457381",
+      "league": "efbet Liga",
+      "sport": "football",
+      "event": "FC Dunav Ruse vs. PFC CSKA Sofia",
+      "home": "FC Dunav Ruse",
+      "away": "PFC CSKA Sofia",
+      "start": "2026-12-01T16:30:00.000Z",
+      "coverage": 3,
+      "p_market": {
+        "home": 0.006,
+        "draw": 0.9821,
+        "away": 0.0119
+      },
+      "p_first": {
+        "home": 0.006,
+        "draw": 0.9821,
+        "away": 0.0119
+      },
+      "legs_in_range": [
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "PFC CSKA Sofia",
+          "p_market": 0.994,
+          "fair_odds": 1.5
+        }
+      ],
+      "legs_first": {
+        "away_dnb": 0.994
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.4,
+          "to": 0.017,
+          "relative_change": -0.957
+        },
+        "fetched_at": "2026-12-01T06:51:58.393Z"
+      }
+    }
+  ]
+}
