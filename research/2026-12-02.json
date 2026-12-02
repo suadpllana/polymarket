@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "researched_at": "2026-12-02T07:06:36Z",
-  "summary": "Only two legs reached medium today. NAVI v Yellow Submarine (Dota 2, DreamLeague, Bo3): Thunderpick de-vigs to about 74%, matching Polymarket; Yellow Submarine's roster has a late replacement. Liverpool v Sunderland: DraftKings, William Hill, Betfred and Matchbook all agree with Polymarket within about 3 points; Sunderland miss Xhaka, Le Fee, Brobbey and the suspended Meunier, while Liverpool lack Gakpo and Gravenberch. Combined about 1.70, under the usual 1.8 target. Everything else stayed low: Real Madrid (Bellingham suspended), Barcelona (Opta 64%), Chelsea (three straight league defeats), the KHL and Liiga games (goalies unconfirmed), and FURIA and OG (no independent price).",
+  "researched_at": "2026-12-02T16:21:34Z",
+  "summary": "Two medium legs. NAVI v Yellow Submarine (Dota 2, Bo3): Thunderpick de-vigs to about 74%. Liverpool v Sunderland: DraftKings, William Hill, Betfred and Matchbook agree with Polymarket within 3 points; Sunderland miss Xhaka, Le Fee, Brobbey and the suspended Meunier, Liverpool lack Gakpo and Gravenberch. Combined about 1.70, under the usual 1.8 target. Everything else stayed low (Real Madrid, Barcelona, Chelsea, the KHL and Liiga games, FURIA, OG). Pre-kickoff: both Dota fives confirmed and NAVI firmed to 77.5%; no new Liverpool absence, price unchanged. Slip kept.",
   "games": [
     {
       "id": "1489058",
@@ -52,13 +52,13 @@
         "away": 0.09
       },
       "checks": {
-        "team_news": "Liverpool (Iraola press conference 1 Dec, Sports Mole, Racing Post, SI): Gakpo (calf) and Gravenberch (heel) out; Bradley and Leoni in knee rehab; Ekitike out until about January; no suspensions. Sunderland: Meunier suspended (red card v Spurs); Xhaka, Brobbey, Ballard, Mundle out; Le Fee out (knee); Diarra a late check; Danso available again. Other sites differ on small details, so the club-sourced list is relied on.",
+        "team_news": "Liverpool (Iraola press conference 1 Dec, Sports Mole, Racing Post, SI): Gakpo (calf) and Gravenberch (heel) out; Bradley and Leoni in knee rehab; Ekitike out until about January; no suspensions. Sunderland: Meunier suspended (red card v Spurs); Xhaka, Brobbey, Ballard, Mundle out; Le Fee out (knee); Diarra a late check; Danso available again. Other sites differ on small details, so the club-sourced list is relied on. Pre-kickoff: reports on 2 Dec (This Is Anfield, Last Word on Sports, Yahoo) repeat Gakpo and Gravenberch out for Liverpool and list Sunderland without Le Fee, Meunier, Brobbey, Xhaka, Alderete, Ballard and Mundle. No new Liverpool absence. XIs due at 18:30 UTC.",
         "lineups": "No confirmed XIs. Sports Mole and Sportsgambler predicted XIs agree on the Liverpool core (Alisson, Araujo, Jacquet, Van Dijk, Nyoni, Szoboszlai, Wirtz, Ngumoha) and differ on full-back, one midfielder, Isak and Sunderland's front line. Sunderland's XI very uncertain.",
         "rotation": "Liverpool drew 1-1 at Everton on Sun 29 Nov and play Chelsea away on Sat 5 Dec (time unconfirmed) in an eight-game December; Iraola said players will be rested at chosen moments, but predicted XIs keep the main attackers. Sunderland lost 0-2 to Spurs; next fixture not found.",
         "motivation": "Liverpool 4th on about 22 points, 1 behind Man City and 7 behind Arsenal. Sunderland 18th on 9 points, in the relegation zone. Not a derby. Iraola appointed 4 June 2026; Le Bris remains Sunderland manager.",
         "form": "Liverpool last 6 league W W L W W D (Sports Mole); all competitions include 0-3 v Club Brugge, 4-0 v Man Utd, 1-3 v Crystal Palace, 1-1 at Everton; last 10 league 6W 2D 2L, 1.5 scored and 0.7 conceded per game. Sunderland last 6 league L D L W D L; 8 goals in 12 games (league lowest), blanked in 5 of the last 7; last 10 league 1W 3D 6L.",
         "h2h": "Liverpool unbeaten in about 12-13 meetings (sources differ): 1-1 at Anfield (3 Dec 2025), 1-0 at Sunderland (11 Feb 2026). Sunderland have not won a league game at Anfield since 1983.",
-        "odds": "DraftKings (ESPN) 1.29/5.75/10 (opened 1.47/4.6/6), de-vigged about 0.738/0.166/0.096. William Hill 1.29/5.00/10 (about 0.72/0.19/0.09), Betfred 1.30/5.50/10 (about 0.73/0.17/0.10), Matchbook 1.32/6.20/11.5 (about 0.75/0.16/0.09), Paddy Power 1.25/5.5/9 (Racing Post), BetMGM -345/+480/+900. Coral/Ladbrokes 1.70/2.70/6.50 looks stale and is ignored. Independent books agree with Polymarket (about 75%) within about 3 points. The move toward Liverpool lines up with Sunderland's absences. Polymarket 24h move +1.3% for Liverpool.",
+        "odds": "DraftKings (ESPN) 1.29/5.75/10 (opened 1.47/4.6/6), de-vigged about 0.738/0.166/0.096. William Hill 1.29/5.00/10 (about 0.72/0.19/0.09), Betfred 1.30/5.50/10 (about 0.73/0.17/0.10), Matchbook 1.32/6.20/11.5 (about 0.75/0.16/0.09), Paddy Power 1.25/5.5/9 (Racing Post), BetMGM -345/+480/+900. Coral/Ladbrokes 1.70/2.70/6.50 looks stale and is ignored. Independent books agree with Polymarket (about 75%) within about 3 points. The move toward Liverpool lines up with Sunderland's absences. Polymarket 24h move +1.3% for Liverpool. Pre-kickoff: Polymarket unchanged at 75.35%.",
         "models": "Opta supercomputer as quoted by SI: Liverpool 67.6%, draw 17.9%, Sunderland 14.5% (secondhand, below the market). Score predictions: Sports Mole 3-1, SI 2-0, Squawka 3-0.",
         "venue_weather": "Anfield, Wed 2 Dec, 19:30 GMT. No weather or pitch information found."
       },
@@ -72,7 +72,9 @@
         "https://thefootballfaithful.com/liverpool-vs-sunderland-prediction-betting-tips-02-12-2026/",
         "https://www.sportsgambler.com/betting-tips/football/liverpool-vs-sunderland-prediction-lineups-odds-2026-12-02/",
         "https://africa.espn.com/football/story/_/id/48945214/liverpool-appoint-andoni-iraola-arne-slot-successor",
-        "https://www.365scores.com/en-us/football/match/premier-league-7/chelsea-liverpool-106-108-7"
+        "https://www.365scores.com/en-us/football/match/premier-league-7/chelsea-liverpool-106-108-7",
+        "https://www.thisisanfield.com/2026/12/liverpool-predicted-xi-vs-sunderland-team-news-suspension/",
+        "https://lastwordonsports.com/football/2026/12/02/liverpool-vs-sunderland-latest-team-news-and-predicted-lineups/"
       ],
       "views": {
         "tt_away_1.5_under": 0.86,
@@ -303,22 +305,22 @@
       "exclude": false,
       "confidence": "medium",
       "p": {
-        "home": 0.72,
+        "home": 0.74,
         "draw": 0.0,
-        "away": 0.28
+        "away": 0.26
       },
       "checks": {
         "team_news": "NAVI: gotthejuice, Niku, pma, daze, Riddys, coach Cy-, no stand-ins (navi.gg, esport.vision). Yellow Submarine: rincyq, Rain, prblms, aik plus a registered replacement; esport.vision says Vazya was registered instead of Mangekyou with no reason given. Yellow Submarine's final five not confirmed by a second source; older team pages list a different roster.",
-        "lineups": "navi.gg and players.com.ua agree on NAVI's five. Only esport.vision gives Yellow Submarine's five, with the unresolved Mangekyou/Vazya question.",
+        "lineups": "Pre-kickoff: Yellow Submarine's five confirmed as rincyq, Rain, Vazya, mrls, aik (navi.gg Ukrainian preview and esport.vision agree; Vazya registered instead of Mangekyou). NAVI: gotthejuice, Niku, pma, daze, Riddys, coach Cy- (navi.gg). Start confirmed 20:00 EET (18:00 UTC), Bo3.",
         "rotation": "Round 1 of the Swiss stage; neither team has played earlier in this event. NAVI's last games were BLAST Slam IX group games around 20-23 Nov. No heavy schedule load found.",
         "motivation": "DreamLeague Season 30 group stage ($750k, 21,100 ESL Pro Tour points): a 24-team Swiss over six rounds, all best-of-three; top 8 advance. NAVI invited directly; Yellow Submarine came through the EEU closed qualifier. No rivalry.",
         "form": "NAVI went 6-1 in the DreamLeague S29 group stage (May 2026) and lost 0-3 to Team Yandex in the PGL Wallachia S9 final; recent BLAST Slam IX results unclear. Yellow Submarine beat Kalmychata 3-0 in the EEU qualifier; roster and ranking volatile in 2026.",
         "h2h": "Hawk Live: NAVI 2-0 at EPL Masters III playoffs (4 Nov 2026), NAVI 2-1 (Aug 2024), Yellow Submarine 2-0 (Dec 2023); NAVI also won 2-0 in a Sept 2025 qualifier.",
-        "odds": "Thunderpick (via esport.vision): NAVI 1.26 / Yellow Submarine 3.59, de-vigged about 74.0 / 26.0, within 1 point of Polymarket's 73.5% (flat in 24h). No second independent price found.",
+        "odds": "Thunderpick (via esport.vision): NAVI 1.26 / Yellow Submarine 3.59, de-vigged about 74.0 / 26.0, within 1 point of Polymarket's 73.5% (flat in 24h). No second independent price found. Pre-kickoff: Polymarket firmed to 77.5% (from 73.5%), a move toward NAVI.",
         "models": "No bookmaker-free model; a tracker snippet shows NAVI 51% and Yellow Submarine 38.5% win rates since Feb 2025 (weak signal).",
         "venue_weather": "Online, European servers, patch 7.42a, 18:00 UTC, best-of-three."
       },
-      "reason": "Event, date, time and Bo3 format confirmed by navi.gg, esport.vision, players.com.ua and Hawk Live. NAVI are the stronger side and won the recent meetings including 2-0 on 4 Nov; Thunderpick de-vigs to about 74%, matching Polymarket. Shaved to 72% for Yellow Submarine's unconfirmed roster with a late replacement and Bo3 variance. Medium: an independent price agrees within 1 point and the doubts are small and reflected.",
+      "reason": "Event, date, time and Bo3 format confirmed by navi.gg, esport.vision, players.com.ua and Hawk Live. NAVI are the stronger side and won the recent meetings including 2-0 on 4 Nov; Thunderpick de-vigs to about 74%, matching Polymarket. Shaved to 72% for Yellow Submarine's unconfirmed roster with a late replacement and Bo3 variance. Medium: an independent price agrees within 1 point and the doubts are small and reflected. Pre-kickoff: both fives now confirmed by two sources, so the roster discount is reduced (72% to 74%); the market firmed toward NAVI.",
       "main_risk": "A Bo3 upset on a fresh patch, with Yellow Submarine's revamped roster playing a loose, high-variance draft and taking a 2-1.",
       "sources": [
         "https://navi.gg/en/publications/d2-dl-s30-navi-1st-match",
@@ -326,7 +328,8 @@
         "https://players.com.ua/en/news/navi-team-lynx-and-ic-x-insanity-to-compete-at-dreamleague-season-30-tournament-preview/",
         "https://hawk.live/dota-2/matches/dreamleague-season-30-group-stage/natus-vincere-vs-yellow-submarine",
         "https://hawk.live/dota-2/matches/blast-slam-ix-group-stage/natus-vincere-vs-og",
-        "https://gosugamers.net/dota2/news/78447-navi-and-parivision-lead-dreamleague-season-29-group-b-playoffs-bracket-confirmed"
+        "https://gosugamers.net/dota2/news/78447-navi-and-parivision-lead-dreamleague-season-29-group-b-playoffs-bracket-confirmed",
+        "https://navi.gg/ua/publications/d2-dreamleague-season-30-vs-ys"
       ],
       "views": {},
       "prices": []
@@ -647,5 +650,6 @@
       "skipped": true,
       "reason": "Not researched: no side reaches 60% on Polymarket."
     }
-  ]
+  ],
+  "stage": "pre_kickoff"
 }

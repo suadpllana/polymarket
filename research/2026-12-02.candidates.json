@@ -119,8 +119,8 @@
           "key": "ah_away_+2.5",
           "label": "Handicap",
           "selection": "Sunderland AFC +2.5",
-          "p_market": 0.705,
-          "fair_odds": 1.42
+          "p_market": 0.715,
+          "fair_odds": 1.4
         },
         {
           "key": "ou_1.5_over",
@@ -151,32 +151,18 @@
           "fair_odds": 1.24
         },
         {
-          "key": "btts_no",
-          "label": "Both teams to score",
-          "selection": "No",
-          "p_market": 0.53,
-          "fair_odds": 1.89
-        },
-        {
           "key": "tt_home_1.5_over",
           "label": "Liverpool FC goals",
           "selection": "Over 1.5",
-          "p_market": 0.7,
-          "fair_odds": 1.43
+          "p_market": 0.705,
+          "fair_odds": 1.42
         },
         {
           "key": "tt_home_2.5_under",
           "label": "Liverpool FC goals",
           "selection": "Under 2.5",
-          "p_market": 0.57,
-          "fair_odds": 1.75
-        },
-        {
-          "key": "tt_home_3.5_under",
-          "label": "Liverpool FC goals",
-          "selection": "Under 3.5",
-          "p_market": 0.79,
-          "fair_odds": 1.27
+          "p_market": 0.575,
+          "fair_odds": 1.74
         },
         {
           "key": "tt_away_1.5_under",
@@ -193,11 +179,11 @@
         "ou_2.5_over": 0.605,
         "ou_3.5_under": 0.625,
         "ou_4.5_under": 0.805,
-        "btts_no": 0.53,
         "tt_home_1.5_over": 0.7,
         "tt_home_2.5_under": 0.57,
-        "tt_home_3.5_under": 0.79,
-        "tt_away_1.5_under": 0.84
+        "tt_away_1.5_under": 0.84,
+        "btts_no": 0.53,
+        "tt_home_3.5_under": 0.79
       },
       "data": {
         "odds": {
@@ -205,9 +191,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
           "espn_match": "Sunderland at Liverpool",
           "decimal": {
-            "home": 1.29,
+            "home": 1.28,
             "draw": 5.75,
-            "away": 10
+            "away": 11
           },
           "opening": {
             "home": 1.47,
@@ -215,9 +201,9 @@
             "away": 6
           },
           "p_devig": {
-            "home": 0.738,
+            "home": 0.747,
             "draw": 0.166,
-            "away": 0.096
+            "away": 0.087
           },
           "total": 2.5
         },
@@ -227,8 +213,9 @@
           "to": 0.755,
           "relative_change": 0.013
         },
-        "fetched_at": "2026-12-02T06:52:17.136Z"
-      }
+        "fetched_at": "2026-12-02T16:20:47.755Z"
+      },
+      "p_live_at": "2026-12-02T16:20:47.271Z"
     },
     {
       "id": "1490297",
@@ -396,9 +383,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202",
           "espn_match": "Real Madrid at Real Sociedad",
           "decimal": {
-            "home": 6.5,
+            "home": 6,
             "draw": 5.5,
-            "away": 1.4
+            "away": 1.43
           },
           "opening": {
             "home": 6,
@@ -406,19 +393,19 @@
             "away": 1.43
           },
           "p_devig": {
-            "home": 0.147,
+            "home": 0.159,
             "draw": 0.173,
-            "away": 0.68
+            "away": 0.668
           },
           "total": 3.5
         },
         "move_24h": {
           "side": "away",
-          "from": 0.685,
-          "to": 0.695,
-          "relative_change": 0.015
+          "from": 0.695,
+          "to": 0.685,
+          "relative_change": -0.014
         },
-        "fetched_at": "2026-12-02T06:52:17.502Z"
+        "fetched_at": "2026-12-02T16:20:47.681Z"
       }
     },
     {
@@ -576,7 +563,7 @@
           "to": 0.695,
           "relative_change": 0
         },
-        "fetched_at": "2026-12-02T06:52:17.325Z"
+        "fetched_at": "2026-12-02T16:20:48.099Z"
       }
     },
     {
@@ -761,8 +748,8 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
           "espn_match": "Crystal Palace at Chelsea",
           "decimal": {
-            "home": 1.61,
-            "draw": 4.4,
+            "home": 1.63,
+            "draw": 4.3,
             "away": 5
           },
           "opening": {
@@ -771,9 +758,9 @@
             "away": 4.5
           },
           "p_devig": {
-            "home": 0.593,
-            "draw": 0.216,
-            "away": 0.19
+            "home": 0.587,
+            "draw": 0.222,
+            "away": 0.191
           },
           "total": 3.5
         },
@@ -783,7 +770,7 @@
           "to": 0.605,
           "relative_change": -0.016
         },
-        "fetched_at": "2026-12-02T06:52:17.319Z"
+        "fetched_at": "2026-12-02T16:20:47.897Z"
       }
     },
     {
@@ -929,7 +916,7 @@
           "decimal": {
             "home": 1.65,
             "draw": 4.2,
-            "away": 4.9
+            "away": 5
           },
           "opening": {
             "home": 1.53,
@@ -937,19 +924,19 @@
             "away": 5.25
           },
           "p_devig": {
-            "home": 0.579,
-            "draw": 0.227,
-            "away": 0.194
+            "home": 0.581,
+            "draw": 0.228,
+            "away": 0.191
           },
           "total": 2.5
         },
         "move_24h": {
           "side": "home",
-          "from": 0.595,
+          "from": 0.585,
           "to": 0.585,
-          "relative_change": -0.017
+          "relative_change": 0
         },
-        "fetched_at": "2026-12-02T06:52:17.692Z"
+        "fetched_at": "2026-12-02T16:20:48.295Z"
       }
     },
     {
@@ -1095,11 +1082,11 @@
         },
         "move_24h": {
           "side": "home",
-          "from": 0.485,
+          "from": 0.495,
           "to": 0.495,
-          "relative_change": 0.021
+          "relative_change": 0
         },
-        "fetched_at": "2026-12-02T06:52:17.697Z"
+        "fetched_at": "2026-12-02T16:20:48.202Z"
       }
     },
     {
@@ -1219,9 +1206,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
           "espn_match": "Nottingham Forest at Hull City",
           "decimal": {
-            "home": 3.9,
-            "draw": 3.6,
-            "away": 1.95
+            "home": 4.1,
+            "draw": 3.5,
+            "away": 1.91
           },
           "opening": {
             "home": 3.7,
@@ -1229,19 +1216,19 @@
             "away": 1.95
           },
           "p_devig": {
-            "home": 0.245,
-            "draw": 0.265,
-            "away": 0.489
+            "home": 0.232,
+            "draw": 0.271,
+            "away": 0.497
           },
           "total": 2.5
         },
         "move_24h": {
           "side": "away",
-          "from": 0.495,
-          "to": 0.485,
-          "relative_change": -0.02
+          "from": 0.475,
+          "to": 0.495,
+          "relative_change": 0.042
         },
-        "fetched_at": "2026-12-02T06:52:17.599Z"
+        "fetched_at": "2026-12-02T16:20:48.214Z"
       }
     },
     {
@@ -1375,7 +1362,7 @@
           "to": 0.485,
           "relative_change": -0.04
         },
-        "fetched_at": "2026-12-02T06:52:17.710Z"
+        "fetched_at": "2026-12-02T16:20:48.229Z"
       }
     },
     {
@@ -1512,7 +1499,7 @@
           "espn_match": "Brighton & Hove Albion at AFC Bournemouth",
           "decimal": {
             "home": 2.15,
-            "draw": 3.6,
+            "draw": 3.5,
             "away": 3.3
           },
           "opening": {
@@ -1521,9 +1508,9 @@
             "away": 2.7
           },
           "p_devig": {
-            "home": 0.445,
-            "draw": 0.266,
-            "away": 0.29
+            "home": 0.441,
+            "draw": 0.271,
+            "away": 0.288
           },
           "total": 2.5
         },
@@ -1533,7 +1520,7 @@
           "to": 0.445,
           "relative_change": 0
         },
-        "fetched_at": "2026-12-02T06:52:17.922Z"
+        "fetched_at": "2026-12-02T16:20:48.493Z"
       }
     },
     {
@@ -1670,8 +1657,8 @@
           "espn_match": "Manchester United at Newcastle United",
           "decimal": {
             "home": 2.4,
-            "draw": 3.85,
-            "away": 2.65
+            "draw": 3.75,
+            "away": 2.75
           },
           "opening": {
             "home": 2.5,
@@ -1679,19 +1666,19 @@
             "away": 2.45
           },
           "p_devig": {
-            "home": 0.395,
-            "draw": 0.246,
-            "away": 0.358
+            "home": 0.398,
+            "draw": 0.255,
+            "away": 0.347
           },
           "total": 3.5
         },
         "move_24h": {
           "side": "home",
-          "from": 0.415,
+          "from": 0.425,
           "to": 0.395,
-          "relative_change": -0.048
+          "relative_change": -0.071
         },
-        "fetched_at": "2026-12-02T06:52:17.907Z"
+        "fetched_at": "2026-12-02T16:20:48.387Z"
       }
     },
     {
@@ -1827,9 +1814,9 @@
       "start": "2026-12-02T18:00:00.000Z",
       "coverage": 2,
       "p_market": {
-        "home": 0.735,
+        "home": 0.775,
         "draw": 0,
-        "away": 0.265
+        "away": 0.225
       },
       "p_first": {
         "home": 0.735,
@@ -1841,8 +1828,8 @@
           "key": "home",
           "label": "Match winner",
           "selection": "Natus Vincere",
-          "p_market": 0.735,
-          "fair_odds": 1.36
+          "p_market": 0.775,
+          "fair_odds": 1.29
         }
       ],
       "legs_first": {
@@ -1851,12 +1838,13 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.73,
-          "to": 0.735,
-          "relative_change": 0.007
+          "from": 0.745,
+          "to": 0.775,
+          "relative_change": 0.04
         },
-        "fetched_at": "2026-12-02T06:52:18.115Z"
-      }
+        "fetched_at": "2026-12-02T16:20:48.479Z"
+      },
+      "p_live_at": "2026-12-02T16:20:47.271Z"
     },
     {
       "id": "1481350",
