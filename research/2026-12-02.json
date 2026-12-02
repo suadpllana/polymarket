@@ -1,0 +1,651 @@
+{
+  "date": "2026-12-02",
+  "researched_at": "2026-12-02T07:06:36Z",
+  "summary": "Only two legs reached medium today. NAVI v Yellow Submarine (Dota 2, DreamLeague, Bo3): Thunderpick de-vigs to about 74%, matching Polymarket; Yellow Submarine's roster has a late replacement. Liverpool v Sunderland: DraftKings, William Hill, Betfred and Matchbook all agree with Polymarket within about 3 points; Sunderland miss Xhaka, Le Fee, Brobbey and the suspended Meunier, while Liverpool lack Gakpo and Gravenberch. Combined about 1.70, under the usual 1.8 target. Everything else stayed low: Real Madrid (Bellingham suspended), Barcelona (Opta 64%), Chelsea (three straight league defeats), the KHL and Liiga games (goalies unconfirmed), and FURIA and OG (no independent price).",
+  "games": [
+    {
+      "id": "1489058",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: starts 09:00 UTC, too soon after the morning run to research and place."
+    },
+    {
+      "id": "1490298",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.75,
+        "draw": 0,
+        "away": 0.25
+      },
+      "checks": {
+        "team_news": "HLTV lists FURIA: FalleN, yuurih, YEKINDAR, KSCERATO, molodoy (sidde also listed, role unlabelled); NIP: stavn, sjuush, Krimbo, adamb, xKacpersky (Xizt listed separately). No injury or stand-in reports found.",
+        "lineups": "Regular five-player rosters listed for both; sidde's and Xizt's roles not confirmed.",
+        "rotation": "PGL Major Singapore Stage 3, Swiss format, all best-of-three, round 1 for both. FURIA were invited directly; NIP have played about seven series in nine days (Stage 1 3-0, Stage 2 3-1).",
+        "motivation": "Stage 3: three wins reach the playoffs, three losses end the Major. Real stakes for both.",
+        "form": "FURIA won PGL Masters Bucharest and BLAST Rivals, lost to BETBOOM at IEM Beijing. NIP went 3-0 and 3-1 in Stages 1 and 2 (wins over Nemiga, MIBR, NAVI) after a 1W-4L run before the Major.",
+        "h2h": "No verified recent head-to-head found.",
+        "odds": "Polymarket FURIA 76.5% (+2.7% in 24h). Prediction markets (Polymarket page about 75%, Limitless about 76%) are not bookmakers. A search summary quoted FURIA 1.30 / NIP 3.50 (about 76%), unverified. Esports Insider, Thunderpick, GG.bet, Oddspedia and tips.gg returned 403 or had no listing.",
+        "models": "HLTV ranking (30 Nov): FURIA #1, NIP #18; Valve VRS: NIP #15.",
+        "venue_weather": "LAN at the Singapore Indoor Stadium; neutral event venue."
+      },
+      "reason": "FURIA are ranked #1 against #18 and the format and stakes are confirmed, but no independent bookmaker price was actually read and a bo3 can turn on one map, so trimmed to 75% and rated low.",
+      "main_risk": "An in-form NIP take a 2-1 series on a map upset.",
+      "sources": [
+        "https://www.hltv.org/news/46128/pgl-major-singapore-stage-3-opening-round-matchups-set",
+        "https://blast.tv/cs/tournaments/pgl-singapore-major-2026/match/a307b935/nip-m80/matchups",
+        "https://community.skin.club/en/news/pgl-major-singapore-2026-stage-3-preview-predictions",
+        "https://www.strafe.com/news/read/furia-overpowers-nemiga-in-five-map-final-to-claim-pgl-masters-bucharest-2026/",
+        "https://polymarket.com/esports/cs2/pgl-major",
+        "https://probsee.com/predictions/event/limitless/furia-vs-nip-1796140801357"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1454546",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.74,
+        "draw": 0.17,
+        "away": 0.09
+      },
+      "checks": {
+        "team_news": "Liverpool (Iraola press conference 1 Dec, Sports Mole, Racing Post, SI): Gakpo (calf) and Gravenberch (heel) out; Bradley and Leoni in knee rehab; Ekitike out until about January; no suspensions. Sunderland: Meunier suspended (red card v Spurs); Xhaka, Brobbey, Ballard, Mundle out; Le Fee out (knee); Diarra a late check; Danso available again. Other sites differ on small details, so the club-sourced list is relied on.",
+        "lineups": "No confirmed XIs. Sports Mole and Sportsgambler predicted XIs agree on the Liverpool core (Alisson, Araujo, Jacquet, Van Dijk, Nyoni, Szoboszlai, Wirtz, Ngumoha) and differ on full-back, one midfielder, Isak and Sunderland's front line. Sunderland's XI very uncertain.",
+        "rotation": "Liverpool drew 1-1 at Everton on Sun 29 Nov and play Chelsea away on Sat 5 Dec (time unconfirmed) in an eight-game December; Iraola said players will be rested at chosen moments, but predicted XIs keep the main attackers. Sunderland lost 0-2 to Spurs; next fixture not found.",
+        "motivation": "Liverpool 4th on about 22 points, 1 behind Man City and 7 behind Arsenal. Sunderland 18th on 9 points, in the relegation zone. Not a derby. Iraola appointed 4 June 2026; Le Bris remains Sunderland manager.",
+        "form": "Liverpool last 6 league W W L W W D (Sports Mole); all competitions include 0-3 v Club Brugge, 4-0 v Man Utd, 1-3 v Crystal Palace, 1-1 at Everton; last 10 league 6W 2D 2L, 1.5 scored and 0.7 conceded per game. Sunderland last 6 league L D L W D L; 8 goals in 12 games (league lowest), blanked in 5 of the last 7; last 10 league 1W 3D 6L.",
+        "h2h": "Liverpool unbeaten in about 12-13 meetings (sources differ): 1-1 at Anfield (3 Dec 2025), 1-0 at Sunderland (11 Feb 2026). Sunderland have not won a league game at Anfield since 1983.",
+        "odds": "DraftKings (ESPN) 1.29/5.75/10 (opened 1.47/4.6/6), de-vigged about 0.738/0.166/0.096. William Hill 1.29/5.00/10 (about 0.72/0.19/0.09), Betfred 1.30/5.50/10 (about 0.73/0.17/0.10), Matchbook 1.32/6.20/11.5 (about 0.75/0.16/0.09), Paddy Power 1.25/5.5/9 (Racing Post), BetMGM -345/+480/+900. Coral/Ladbrokes 1.70/2.70/6.50 looks stale and is ignored. Independent books agree with Polymarket (about 75%) within about 3 points. The move toward Liverpool lines up with Sunderland's absences. Polymarket 24h move +1.3% for Liverpool.",
+        "models": "Opta supercomputer as quoted by SI: Liverpool 67.6%, draw 17.9%, Sunderland 14.5% (secondhand, below the market). Score predictions: Sports Mole 3-1, SI 2-0, Squawka 3-0.",
+        "venue_weather": "Anfield, Wed 2 Dec, 19:30 GMT. No weather or pitch information found."
+      },
+      "reason": "Fixture verified. Market 75/16/8 matches independent books (Matchbook about 75%, William Hill about 72%, DraftKings about 74%), and the shortening is explained by Sunderland's injury and suspension list. Trimmed home 1.5 points for Opta's lower 67.6%, Gakpo and Gravenberch out, a busy December with Chelsea on Saturday, and last season's 1-1 at Anfield. Draw 17%, well under 25%. Medium: independent prices agree within about 3 points. Views: Sunderland have scored 8 in 12 league games and been blanked in 5 of the last 7, so Sunderland under 1.5 and under 4.5 total goals are backed.",
+      "main_risk": "Liverpool, missing Gakpo and Gravenberch and with Chelsea on Saturday, fail to break down a deep Sunderland block and drop points to a draw or a set-piece equaliser.",
+      "sources": [
+        "https://www.liverpoolfc.com/news/press-conference-andoni-iraola-liverpool-sunderland-busy-december-transfers",
+        "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-sunderland-prediction-team-news-lineups_610236.html",
+        "https://www.si.com/soccer/liverpool-vs-sunderland-predictions-12-2-26",
+        "https://www.racingpost.com/sport/football-tips/premier-league/liverpool-vs-sunderland-betting-tips-predictions-team-news-odds-bet-builder-ackcG6m8F0bK/",
+        "https://thefootballfaithful.com/liverpool-vs-sunderland-prediction-betting-tips-02-12-2026/",
+        "https://www.sportsgambler.com/betting-tips/football/liverpool-vs-sunderland-prediction-lineups-odds-2026-12-02/",
+        "https://africa.espn.com/football/story/_/id/48945214/liverpool-appoint-andoni-iraola-arne-slot-successor",
+        "https://www.365scores.com/en-us/football/match/premier-league-7/chelsea-liverpool-106-108-7"
+      ],
+      "views": {
+        "tt_away_1.5_under": 0.86,
+        "ou_4.5_under": 0.82
+      },
+      "prices": []
+    },
+    {
+      "id": "1490297",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: starts 09:00 UTC, too soon after the morning run to research and place."
+    },
+    {
+      "id": "1454125",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.15,
+        "draw": 0.18,
+        "away": 0.67
+      },
+      "checks": {
+        "team_news": "Real Madrid without Konaté (soleus overload per FútbolFantasy and Defensa Central; some snippets still list him), Asencio (tibia surgery), Endrick (adductor), Rodrygo (ACL); Bellingham suspended after a red card against Alavés (FútbolFantasy, Soccerway; the club is appealing). Trent back in training after flu; Mendy available. Real Sociedad without Aramburu (suspended), Barrenetxea, Yangel Herrera, Odriozola, Rupérez; Óskarsson a doubt (FútbolFantasy, 1 Dec; other sources list fewer). Mourinho's press conference not retrieved.",
+        "lineups": "FútbolFantasy and Defensa Central broadly agree on Madrid: Courtois; Valverde, Rüdiger, Huijsen, Cucurella; Tchouaméni, Bernardo Silva, Güler; Diomande, Vinícius, Mbappé. Soccerway differs (includes Konaté and Brahim). Real Sociedad (FútbolFantasy): Remiro; Fort, Jon Martín, Sarr, Sergio Gómez; Gorrotxategi, Turrientes, Soler; Sučić; Oyarzabal, Guedes. No official XI.",
+        "rotation": "The match was brought forward (matchday 23) because of the Supercopa. Madrid lost 1-2 at home to Alavés on Saturday, ending a ten-game winning run. Forced changes only (Bellingham, Konaté); no heavy rotation in the predicted XIs.",
+        "motivation": "Soccerway: Madrid 3rd on 33 points (11W 0D 3L), Sociedad 6th on 22 (7W 1D 6L). Not a derby. Mourinho at Madrid; Matarazzo at Sociedad since Dec 2025. No change in the last 7 days.",
+        "form": "Sociedad have lost three straight (2-3 Racing, 1-2 Crystal Palace, 2-4 Sevilla), conceding 9. Madrid had won ten straight before the Alavés defeat; league record 11W 0D 3L. No xG found.",
+        "h2h": "Madrid beat Sociedad 4-1 at the Bernabéu on matchday 1 (26 Aug 2026).",
+        "odds": "DraftKings: 6.50 / 5.50 / 1.40, de-vigged 14.7 / 17.3 / 68.0; opened 6.0 / 5.0 / 1.43 (Madrid shortened slightly). OddsPortal (books unnamed): 6.50 / 5.70 / 1.44, about 67.8% Madrid. Polymarket 69.7% (24h +1.5%). Prices agree within about 2 points.",
+        "models": "No bookmaker-free model found.",
+        "venue_weather": "Reale Arena, San Sebastián, Sociedad's home; 18:00 UTC. No weather information."
+      },
+      "reason": "Market and independent prices agree at about 68-70% and Madrid are the better side, so stay close to the market, trimming Madrid to 67%: Bellingham suspended, Konaté out or doubtful, Endrick, Asencio and Rodrygo out, and a defeat to Alavés just now, away at a 6th-placed home side. Low because Mourinho's press conference was not found, absentee lists conflict, no model was found, and this is a 60-70% favourite.",
+      "main_risk": "A draw or narrow Sociedad win against a weakened Madrid defence, as at Alavés.",
+      "sources": [
+        "https://www.futbolfantasy.com/laliga/noticias/156010-posibles-alineaciones-y-previa-fantasy-del-real-sociedad",
+        "https://defensacentral.com/real-madrid-noticias/posible-alineacion-madrid-contra-real-sociedad-mourinho-apuesta-por-rudiger-vinicius-diomande_347311_102.html",
+        "https://es.soccerway.com/noticias/real-sociedad-real-madrid-previa-alineaciones-probables-cuotas/OpzTBoSj",
+        "https://www.oddsportal.com/football/spain/laliga/",
+        "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-mourinho-post-real-madrid-real-sociedad-26-08-2026",
+        "https://www.football-espana.net/2025/12/20/real-sociedad-announce-new-manager"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1455143",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.66,
+        "draw": 0.19,
+        "away": 0.15
+      },
+      "checks": {
+        "team_news": "Barcelona: Fermín López suspended (sent off after being substituted against Villarreal); Xavi Espart (ankle), Roony Bardghji (knee), Marc Bernal (hip) out; Frenkie de Jong injured or doubtful (calf; Flick quoted second-hand 'I think he is injured'); Abdelkarim a doubt; Rodri back from a hamstring injury, off the bench at the weekend. Atlético: Pubill suspended; Lookman (knee), Sørloth (calf) and Cristian Romero out. Flick's 1 Dec press conference text not found.",
+        "lineups": "No official XIs. Afrik-Foot: Joan García; Eric García, Cubarsí, Gerard Martín, Cancelo; Rodri, Pedri; Yamal, Olmo, Gordon; Raphinha. The Analyst and Everything Barça broadly agree on the core but differ at full-back and on Olmo. Atlético sources agree on Oblak, Llorente, Le Normand, Hancko, Grimaldo, Barrios, Baena, Giuliano Simeone and Álvarez.",
+        "rotation": "Barcelona won 5-1 at Deportivo on Sunday and host Man City on 8 Dec. Afrik-Foot says Flick has rotated heavily and will manage Rodri, but all predicted XIs keep most regulars; no confirmed 5+ changes. Atlético won 3-2 at Elche on Saturday with two changes.",
+        "motivation": "Barcelona top on 39 from 14, Atlético 2nd on 34, Madrid 3rd on 33; a title-race match. Sources describe a sub-plot (Atlético knocked Barcelona out of two cups last season) but not a derby. Simeone in charge; no manager change found.",
+        "form": "Barcelona 13 wins in 14 league games, 40 goals; all seven away league games won; one loss in 26 league games at Camp Nou. Atlético 9 wins in their last 10 league games, six straight away wins. No xG found.",
+        "h2h": "Seventh meeting of 2026: Barcelona 4, Atlético 2; Barcelona won 2-1 at the Metropolitano on 8 Nov. Barcelona have won 9 of the last 10 La Liga meetings with one draw (The Analyst).",
+        "odds": "DraftKings: 1.41 / 5.50 / 6.50, de-vigged 67.9 / 17.4 / 14.7 (opened 1.38, a slight drift). Polymarket 69.4 / 16.3 / 14.3, no 24h move. bet365 via KickOff 1.38 / 5.50 / 6.50 (mirrors DraftKings' opening, not confirmed live).",
+        "models": "Opta (The Analyst, LiveScore): Barcelona 63.6-64.6%, draw about 18%, Atlético about 18%. KickOff model: 58 / 19 / 23. Both below the market on Barcelona.",
+        "venue_weather": "Spotify Camp Nou, Barcelona, 20:30 UTC; referee Munuera Montero. No weather information."
+      },
+      "reason": "Moved Barcelona down 3.4 points and the draw up: Opta (about 64%) and KickOff (58%) are below Polymarket's 69.4%; Fermín is suspended, De Jong injured or doubtful, Rodri just back, Man City come next; Atlético have won 9 of 10. Barcelona's form and league h2h keep them clear favourites. Low because the second price mirrors DraftKings' opening, no official XI, and the 60-70% band has underperformed. The agent's Atlético +3.5 handicap view was dropped (low confidence; handicap legs underperform).",
+      "main_risk": "A 1-1 or 2-2 (or Atlético win) if Flick rotates before Man City and Atlético's strong away form tells.",
+      "sources": [
+        "https://theanalyst.com/articles/barcelona-vs-atletico-madrid-prediction-la-liga-preview-12-2026",
+        "https://www.afrik-foot.com/en-ng/barcelona-vs-atletico-madrid-2-12-26",
+        "https://www.livescore.com/en/news/football/laliga/barcelona-vs-atletico-madrid-predictions-champions-eyeing-win-and-big-la-liga-lead-si/",
+        "https://everythingbarca.com/barcelona-vs-atletico-madrid-la-liga-preview-predictions-team-news-and-tv-info",
+        "https://www.kickoff.co.uk/spanish-la-liga-predictions-stats-odds/barcelona-vs-atletico-madrid/",
+        "https://sportscafe.in/football/live/international/uefa-champions-league/bar-vs-mci-6728191/match-details"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1490299",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.62,
+        "draw": 0.0,
+        "away": 0.38
+      },
+      "checks": {
+        "team_news": "No stand-ins or injuries reported. HLTV's Stage 3 matchup article lists Aurora as XANTARES, woxic, Jimpphat, kyxsan, Wicadia and 1win as Ax1Le, nafany, BELCHONOKK, fame, ArtFr0st. HLTV match pages returned 403.",
+        "lineups": "Rosters as above (HLTV, esport.vision); no stand-in flagged; map vetoes not known.",
+        "rotation": "Aurora lost 0-2 to BETBOOM at IEM Beijing and enter Stage 3 as an invited team; 1win came through Stage 2 (beat Eternal Fire and The MongolZ, lost to G2, beat Nemiga 2-1). Exact rest days not confirmed.",
+        "motivation": "PGL Major Singapore 2026 Stage 3, Round 1 (Swiss, 2-6 Dec): 3 wins advance, 3 losses eliminate. HLTV ranking 30 Nov: Aurora #6, 1win #15. 1win's first Major.",
+        "form": "Aurora: early exit at IEM Beijing, earlier results stronger. 1win: three wins and a loss in Stage 2. No detailed map stats found.",
+        "h2h": "Only an old 2023 record (Aurora 4-2) and an Oct 2026 BLAST Slam meeting whose result was not found.",
+        "odds": "Best-of-three (HLTV and esport.vision), so no draw. Thunderpick via esport.vision: Aurora 1.48 / 1win 2.50, de-vigged about 62.8/37.2, 1.7 points below Polymarket's 64.5% (flat in 24h). No second book.",
+        "models": "HLTV ranking Aurora #6 v 1win #15; no bookmaker-free model found.",
+        "venue_weather": "LAN, Singapore Indoor Stadium (neutral), 11:30 UTC."
+      },
+      "reason": "Fixture, Bo3 format and time verified; Aurora ranked higher and Thunderpick de-vigs to about 62.8%. Trimmed to 62% for Aurora's weak recent form, a single independent book and no head-to-head or map data. Low.",
+      "main_risk": "A best-of-three upset by an in-form 1win while Aurora look flat after the Beijing loss.",
+      "sources": [
+        "https://www.hltv.org/news/46128/pgl-major-singapore-stage-3-opening-round-matchups-set",
+        "https://esport.vision/cs2/news/pgl-major-singapore-2026-stage-3-teams-round-1-matchups",
+        "https://community.skin.club/en/news/pgl-major-singapore-2026-stage-3-preview-predictions",
+        "https://www.strafe.com/news/read/pgl-singapore-major-2026-stage-2-day-4-final-three-teams-advance-to-stage-3",
+        "https://estnn.com/aurora-vs-1win"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1454545",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.58,
+        "draw": 0.22,
+        "away": 0.2
+      },
+      "checks": {
+        "team_news": "Chelsea out: Reece James (knee), Joao Pedro (thigh), Maxence Lacroix (hamstring), Jorrel Hato (back); Gittens (ankle) unclear (Sports Mole out, 7M returning). Neto one booking from a ban. Palace out: Sarr (groin), Tomiyasu (calf), Riad (knee), Disasi ineligible against his parent club; Mateta (back from a 3-match ban) and Pino return. No 30 Nov/1 Dec press-conference transcript found.",
+        "lineups": "Predicted XIs from Sports Mole and Livescore broadly agree (Chelsea: Martinez; Acheampong, Fofana, Colwill, Chavarria; Caicedo plus Henderson or Lavia; Neto, Palmer, Rogers; Emegha. Palace: Henderson; Mingueza, Canvot, Richards, Mitchell; Wharton plus Timber or Lerma/Kamada; McNeil, Pino, Mateta). Not confirmed; midfield pairings differ.",
+        "rotation": "Chelsea's next league games are Liverpool, Man City and Aston Villa, so some rotation is possible, but no source suggests 5+ changes. Saturday results and any midweek European fixture not confirmed from a source read today.",
+        "motivation": "Per Livescore's table Chelsea are 11th on 16 points; Palace 20th on 7 points, four from safety, so Palace need points more. Palace appointed Thomas Frank on 16 Nov 2026 (cpfc.co.uk). Chelsea's manager is Xabi Alonso. Not a fierce derby.",
+        "form": "Chelsea have lost 3 straight league games (Tottenham, Leeds, Nottingham Forest 3-2) and 4 of their last 5. Palace have lost 6 straight league games, conceding 18, the league's worst defence. Form strings across sources somewhat inconsistent; no xG or home/away split found.",
+        "h2h": "Chelsea unbeaten in about 17-18 league meetings with 14-15 wins (sources differ) and unbeaten in the last 9 home league meetings; Palace have not won at Stamford Bridge since 2017. Last meeting 1-1 in September 2026. About 3 draws in 17.",
+        "odds": "DraftKings (ESPN) 1.63/4.30/4.50 to 1.61/4.40/5.00, de-vigged 59.3/21.6/19.0; Tonybet 1.61/4.40/5.00 about 59.2/21.7/19.1; Bwin 1.58/4.33/5.25 about 60.0/21.9/18.1 (Casasdeapuestas). Polymarket 60.3/21.3/18.3 agrees within 1-2 points; 24h move -1.6% relative. DraftKings ESPN line at 07:00 UTC: Chelsea -165, Palace +340.",
+        "models": "No current Opta or other bookmaker-free forecast found; only an unexplained 7M xG figure of 2.07 for Chelsea.",
+        "venue_weather": "Stamford Bridge, London, 2 Dec 2026, 19:30 GMT. No weather or pitch report found."
+      },
+      "reason": "Independent prices (DraftKings, Tonybet, Bwin) de-vig to 59-60% for Chelsea, matching Polymarket. Shaded Chelsea down 2 points for three straight league defeats and absences (James, Joao Pedro, Lacroix, Hato), with Palace's Mateta and Pino back and Palace bottom and desperate. Against that Palace have lost 6 straight with the worst defence and Chelsea are unbeaten in about 17 league meetings. Below 60%, no lineups and no model, so low.",
+      "main_risk": "A draw or narrow Palace win: Chelsea in poor form with key absences against a desperate Palace with Mateta and Pino back.",
+      "sources": [
+        "https://www.sportsmole.co.uk/football/chelsea/relegation-battle/preview/chelsea-vs-crystal-palace-prediction-team-news-lineups_610183.html",
+        "https://news.7msport.com/news/newsdata/20261201/277006.shtml",
+        "https://www.livescore.com/en/news/football/premier-league/chelsea-vs-crystal-palace-premier-league-preview-predictions-team-news-and-tv-info-the-pride-of-london/",
+        "https://www.casasdeapuestas.com/pronosticos/chelsea-crystal-palace-20261202/",
+        "https://cpfc.co.uk/news/announcement/thomas-frank-appointed-crystal-palace-manager/",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1454543",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: Man City under 60% and DraftKings drifted from 1.53 to 1.65 against them."
+    },
+    {
+      "id": "1455054",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1454544",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1455055",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1455053",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1455052",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1489700",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: price moved 5.4% against the favourite overnight with no explanation (rule: 3%+ unexplained move against the favourite is low)."
+    },
+    {
+      "id": "1489697",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: price moved 4.4% against the favourite overnight with no explanation (rule: 3%+ unexplained move against the favourite is low)."
+    },
+    {
+      "id": "1479303",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.725,
+        "draw": 0.0,
+        "away": 0.275
+      },
+      "checks": {
+        "team_news": "No injury or suspension news found for either side (sportmail.ru, bookmaker-ratings.ru; khl.ru 403).",
+        "lineups": "No expected or confirmed starting goalies found for either team; the biggest unknown.",
+        "rotation": "Torpedo (sportmail.ru): W 1-0 at Spartak 28 Nov, W 5-3 v Sibir 25 Nov, L 2-4 v Avtomobilist 22 Nov; a 30 Nov item reports a 1-2 loss to Dynamo Moscow (date unconfirmed). Whether either team played on 30 Nov or 1 Dec not confirmed. Torpedo host Admiral on 4 Dec. Home game for Torpedo.",
+        "motivation": "Torpedo far above Sochi (sportmail.ru: 54 v 26 points; bookmaker-ratings.ru: 4th v 10th in the West); Sochi's goal difference about -50. No derby; no Sochi coach change in the last 7 days found; Torpedo's not checked directly.",
+        "form": "Torpedo last five: W 1-0, W 5-3, L 2-4, L 1-3, W 1-0 (low-scoring, mixed). Last 15: Torpedo 8-7, Sochi 5-10. Season goals: Torpedo 78-67, Sochi 56-106.",
+        "h2h": "Torpedo won 9 of the last 10 meetings (Sochi's only win 5-1 on 1 Mar 2026); latest 6-0 on 3 Oct 2026.",
+        "odds": "Only a 3-way regulation price: Winline, Paribet, Fonbet (sportmail.ru) and bookmaker-ratings.ru all show 1.50 / 4.90 / 5.50, de-vigged about 63.3 / 19.4 / 17.3, roughly 78.5% two-way after a proportional draw split (approximate). Polymarket 74.5% (+1% in 24h). No DraftKings price.",
+        "models": "No bookmaker-free model; points per game, goal difference and head-to-head favour Torpedo.",
+        "venue_weather": "Volga Arena, Nizhny Novgorod, Torpedo's home; 19:30 MSK (16:30 UTC). Long trip for Sochi. Indoor."
+      },
+      "reason": "Torpedo are home, much stronger and won 9 of 10 meetings; the converted 3-way price (about 78%) does not contradict Polymarket's 74.5%. Trimmed to 72.5% because goalies are unconfirmed, Torpedo's recent games are low-scoring and mixed, standings sources disagree, and the only price is a converted 3-way line, so low.",
+      "main_risk": "A hot or backup goalie decides a low-scoring game that goes to overtime or a shootout.",
+      "sources": [
+        "https://sportmail.ru/hockey-khl/407/match/8129237/",
+        "https://sportmail.ru/hockey-khl/407/match/8129435/",
+        "https://bookmaker-ratings.ru/tips/event-hockey-nizhny-novgorod-sochi/",
+        "https://en.khl.ru/news/2025/12/23/555169.html",
+        "https://sport24.ru/hockey/news-607794-vratar-melnichuk-pokinul-torpedo",
+        "https://www.championat.com/hockey/article-5951312-kto-iz-klubov-khl-ne-vyshel-v-plej-off-khl-chto-zhdyot-ih-trenerov-zubov-uvolen-iz-sochi-leontev-blizok-k-otstavke.html"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1489703",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.72,
+        "draw": 0.0,
+        "away": 0.28
+      },
+      "checks": {
+        "team_news": "NAVI: gotthejuice, Niku, pma, daze, Riddys, coach Cy-, no stand-ins (navi.gg, esport.vision). Yellow Submarine: rincyq, Rain, prblms, aik plus a registered replacement; esport.vision says Vazya was registered instead of Mangekyou with no reason given. Yellow Submarine's final five not confirmed by a second source; older team pages list a different roster.",
+        "lineups": "navi.gg and players.com.ua agree on NAVI's five. Only esport.vision gives Yellow Submarine's five, with the unresolved Mangekyou/Vazya question.",
+        "rotation": "Round 1 of the Swiss stage; neither team has played earlier in this event. NAVI's last games were BLAST Slam IX group games around 20-23 Nov. No heavy schedule load found.",
+        "motivation": "DreamLeague Season 30 group stage ($750k, 21,100 ESL Pro Tour points): a 24-team Swiss over six rounds, all best-of-three; top 8 advance. NAVI invited directly; Yellow Submarine came through the EEU closed qualifier. No rivalry.",
+        "form": "NAVI went 6-1 in the DreamLeague S29 group stage (May 2026) and lost 0-3 to Team Yandex in the PGL Wallachia S9 final; recent BLAST Slam IX results unclear. Yellow Submarine beat Kalmychata 3-0 in the EEU qualifier; roster and ranking volatile in 2026.",
+        "h2h": "Hawk Live: NAVI 2-0 at EPL Masters III playoffs (4 Nov 2026), NAVI 2-1 (Aug 2024), Yellow Submarine 2-0 (Dec 2023); NAVI also won 2-0 in a Sept 2025 qualifier.",
+        "odds": "Thunderpick (via esport.vision): NAVI 1.26 / Yellow Submarine 3.59, de-vigged about 74.0 / 26.0, within 1 point of Polymarket's 73.5% (flat in 24h). No second independent price found.",
+        "models": "No bookmaker-free model; a tracker snippet shows NAVI 51% and Yellow Submarine 38.5% win rates since Feb 2025 (weak signal).",
+        "venue_weather": "Online, European servers, patch 7.42a, 18:00 UTC, best-of-three."
+      },
+      "reason": "Event, date, time and Bo3 format confirmed by navi.gg, esport.vision, players.com.ua and Hawk Live. NAVI are the stronger side and won the recent meetings including 2-0 on 4 Nov; Thunderpick de-vigs to about 74%, matching Polymarket. Shaved to 72% for Yellow Submarine's unconfirmed roster with a late replacement and Bo3 variance. Medium: an independent price agrees within 1 point and the doubts are small and reflected.",
+      "main_risk": "A Bo3 upset on a fresh patch, with Yellow Submarine's revamped roster playing a loose, high-variance draft and taking a 2-1.",
+      "sources": [
+        "https://navi.gg/en/publications/d2-dl-s30-navi-1st-match",
+        "https://esport.vision/news/dreamleague-season-30-teams-format-schedule-results",
+        "https://players.com.ua/en/news/navi-team-lynx-and-ic-x-insanity-to-compete-at-dreamleague-season-30-tournament-preview/",
+        "https://hawk.live/dota-2/matches/dreamleague-season-30-group-stage/natus-vincere-vs-yellow-submarine",
+        "https://hawk.live/dota-2/matches/blast-slam-ix-group-stage/natus-vincere-vs-og",
+        "https://gosugamers.net/dota2/news/78447-navi-and-parivision-lead-dreamleague-season-29-group-b-playoffs-bracket-confirmed"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1481350",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.69,
+        "draw": 0,
+        "away": 0.31
+      },
+      "checks": {
+        "team_news": "Not found: Finnish searches (Kaleva, MTV) returned only old or undated items; club team-news pages not reached. No coach change found (Kaleva hints Kärpät's Ville Mäntymaa has been under pressure, undated).",
+        "lineups": "Starting goalies not found for either team; the goalie matchup is unverified.",
+        "rotation": "Results for 29 Nov to 1 Dec not found, so back-to-backs are unchecked (liiga.fi returned empty).",
+        "motivation": "Liiga table not obtained. Not a known derby.",
+        "form": "Current form not verified; only older meetings found (Dec 2025 Ilves 3-2; Oct 2025 Ilves 2-7 at home).",
+        "h2h": "A betting-site page says Kärpät won 7 of the last 15 meetings (not date-checked).",
+        "odds": "OddsPortal 3-way regulation: Ilves 1.74, draw 5.00, Kärpät 4.75 (no bookmaker or year shown); about 57 / 20 / 21, roughly 67-68% Ilves including overtime after splitting the draw, a bit below Polymarket's 71.5%. Not direct agreement. Polymarket flat in 24h.",
+        "models": "No bookmaker-free model found.",
+        "venue_weather": "sportschedule.tv places the game at Tampere's Nokia Arena, 18:30 Finnish time; not confirmed on liiga.fi or a club site. Indoor."
+      },
+      "reason": "The only independent price is a 3-way regulation line converting to about 67-68%, below the market, so Ilves shaded to 69%. Goalies, injuries, back-to-backs, table and coach situation could not be verified, so low.",
+      "main_risk": "A goalie mismatch or a hot Kärpät goalie with the overtime coin flip.",
+      "sources": [
+        "https://sportschedule.tv/sport_event/ilves-vs-karpat",
+        "https://www.oddsportal.com/hockey/finland/liiga/",
+        "https://www.kaleva.fi/otteluennakko-liigakausi-polkaistaan-kayntiin-raks/13648230",
+        "https://www.mtvuutiset.fi/artikkeli/ilvekselle-paha-menetys-erikoisen-karpat-ottelun-alla-tahtihyokkaaja-tipahti-ulos-kokoonpanosta/8396124"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1489699",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.69,
+        "draw": 0.0,
+        "away": 0.31
+      },
+      "checks": {
+        "team_news": "OG: Topson, SSS (on loan from PARIVISION), OneJey, Natsumi-, Skem, coach kaffs (GosuGamers, undated). Tidebound: shiro, NothingToSay, Yang, planet, y`, coach xiao8 (Hawk Live, 11 Oct 2026). No injury, visa or stand-in news found; no 30 Nov/1 Dec statements, so a late stand-in is unconfirmed rather than ruled out.",
+        "lineups": "No confirmed or predicted lineups for this series and no second source; the ESL page lists both teams in the field.",
+        "rotation": "DreamLeague S30 runs 2-13 Dec 2026, Swiss stage 2-7 Dec, so this is an early series. OG played BLAST Slam VIII (beat BetBoom 2-1, lost 1-2 to 1w Team) and won the WEU closed qualifier. Tidebound's route and recent results not found.",
+        "motivation": "Swiss-stage series; playoffs 8-13 Dec; both need Swiss wins. Tidebound is a new veteran roster after about 10 months out.",
+        "form": "OG: early exit at Slam VIII, then won the WEU qualifier. Tidebound: no 2026 results found for the new roster. Thin samples for both.",
+        "h2h": "Only Nov-Dec 2025 meetings with different rosters (Tidebound 1-0 Bo1, OG 2-0); not informative.",
+        "odds": "ESL says all Swiss-stage series are best-of-three (Ensigame also lists bo3), so no draw. Polymarket OG 71.5%, down from 73.0% in 24h (-2.1% relative). No independent bookmaker price found for this series, so the market is unconfirmed.",
+        "models": "No rating model or forecast found.",
+        "venue_weather": "DreamLeague Season 30 (ESL), group stage, bo3, 14:30 UTC on 2 Dec (Ensigame). Online/LAN and patch not confirmed."
+      },
+      "reason": "Best-of-three per ESL, so no draw. Trimmed OG to 69% from the 71.5% market: no independent price, both rosters new with thin 2026 samples, OG's offlaner on loan, no lineup confirmation. OG's win over BetBoom and qualifier win support the favourite. Low.",
+      "main_risk": "A new, thinly-sampled OG lineup loses a best-of-three to a veteran Tidebound roster with unknown 2026 form.",
+      "sources": [
+        "https://pro.eslgaming.com/dreamleague",
+        "https://ensigame.com/tournaments/dota-2/2026-dreamleague-season-30-dl-s30",
+        "https://www.gosugamers.net/dota2/tournaments/63202-dreamleague-season-30",
+        "https://www.gosugamers.net/dota2/news/79247-og-reveal-new-roster-headlined-by-topson-s-return",
+        "https://hawk.live/posts/team-tidebound-returns-professional-dota-2",
+        "https://esports.gg/news/dota-2/og-upsets-betboom-team-dota-2-blast-slam-8/",
+        "https://teamsmurf.com/dreamleague-season-30-preview/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1479306",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.69,
+        "draw": 0,
+        "away": 0.31
+      },
+      "checks": {
+        "team_news": "No injury or suspension information found (CSKA Telegram channel, sportmail.ru); no coach change found. A gap, not a clean bill of health.",
+        "lineups": "Starting goalies unconfirmed for both sides (no CSKA lineup graphic yet; sportmail.ru lists none). The biggest unknown.",
+        "rotation": "CSKA lost 4:5 in OT to Shanghai on 30 Nov (two days' rest, no back-to-back, possible goalie rotation). Severstal beat Lokomotiv at home on 29 Nov after losses at Sibir (27 Nov) and to Barys (25 Nov); a 1 Dec game not confirmed.",
+        "motivation": "sportmail.ru: CSKA 65 points from 30 (goals 99-54), Severstal 55 from 32 (79-73). Regular season; not a derby; no coach change found.",
+        "form": "CSKA: L 4:5 OT Shanghai, W 5:1 Spartak, L 1:3 Dynamo Moscow, W 5:0 Shanghai, W 4:2 Lokomotiv. Severstal: W v Lokomotiv, L at Sibir, L v Barys.",
+        "h2h": "Last six (sportmail.ru): CSKA 4, Severstal 2, including a Severstal 4:3 OT win and several one-goal games.",
+        "odds": "3-way regulation (sportmail.ru): Fonbet/Paribet 1.70 / 4.50 / 4.50, Winline 1.68 / 4.40 / 4.40, de-vigged about 57 / 21.5 / 21.5; a pro-rata conversion gives about 71-73% CSKA including OT (a conversion, not a quoted two-way price), close to Polymarket's flat 71.5%.",
+        "models": "No bookmaker-free model; points per game (2.17 v 1.72) and goal difference (+45 v +6) favour CSKA.",
+        "venue_weather": "CSKA Arena, Moscow, 19:30 MSK (16:30 UTC), confirmed by CSKA's channel and sportmail.ru. Indoor."
+      },
+      "reason": "Converted 3-way prices support about 71-73% and CSKA are clearly stronger, but goalies are unconfirmed (possible rotation after the 30 Nov OT loss), Severstal have been competitive in recent meetings, and 60-70% favourites have underperformed. CSKA at 69%, low.",
+      "main_risk": "A CSKA backup goalie or a hot Severstal goalie in a one-goal or overtime game.",
+      "sources": [
+        "https://t.me/s/cska_hockey",
+        "https://sportmail.ru/hockey-khl/407/match/8129426/",
+        "https://www.sports.ru/hockey/match/1874227",
+        "https://sport24.ru/hockey/article-622969-igral-s-tretyakom-pererodilsya-v-belorussii-zasushil-ska-vospitannik-tsska-samoylov-neozhidannyy-geroy-sezona-kkhl"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1479307",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.68,
+        "draw": 0.0,
+        "away": 0.32
+      },
+      "checks": {
+        "team_news": "Sportmail's match page says Dinamo Minsk coach Sergei Brylin left goalie Zach Fukale out of the 26 Nov Salavat game because he was sick. Stefan Da Costa was also absent, no reason given. Admiral's Egor Chezganov got a 4-game ban in mid-November; not confirmed whether it has ended. No official injury list or 30 Nov/1 Dec press conference found for either club. Nothing explains the move against Minsk; Fukale's illness is the only goalie-related item.",
+        "lineups": "Not confirmed: no starting goalie, lines or expected lineup found for either team (sportmail, sport-express, championat, bookmaker-ratings). Whether Fukale is fit to start is unknown.",
+        "rotation": "Minsk won 4-3 OT at Salavat Yulaev on 26 Nov; Admiral lost 4-5 SO to Avangard on 26 Nov. No schedule found for 28 Nov-1 Dec, so rest days, back-to-backs and Admiral's travel route are not confirmed.",
+        "motivation": "Sportmail: Minsk 31 GP, 10 W, 11 L, 43 pts; Admiral 29 GP, 8 W, 14 L, 34 pts. A sport-express widget disagrees (Minsk 8th in the West, Admiral 11th in the East), so the table is treated as unreliable. Both mid-table; no coach change; no rivalry.",
+        "form": "Minsk last 5 (sportmail): L 0-1 at Torpedo, W 2-1 SO v Neftekhimik, W 2-1 v Barys, L 4-5 at Metallurg Mg, W 4-3 OT at Salavat; goals 76-86 in 31 games. Admiral: L 5-6 v Salavat, L 0-3 v Ak Bars, L 4-5 SO v Avangard; goals 76-91 in 29 games. No xG or home/away split.",
+        "h2h": "Sportmail: Minsk 8 wins, Admiral 2 in the last 10 meetings; latest Minsk 2-1 (12 Jan 2026) and Minsk 4-1 away (30 Nov 2025). OT/SO share not confirmed.",
+        "odds": "Only a 3-way regulation line found (Fonbet, Winline, Paribet via sportmail): Minsk 1.65, draw 4.40, Admiral 4.60, de-vigged about 57.7/21.6/20.7. Splitting the draw proportionally gives roughly 68-70% for Minsk including OT (own calculation, not a quoted price). No DraftKings or OddsPortal price, no movement data. Polymarket fell from 72.5% to 70.5% (-2.8% relative), unexplained.",
+        "models": "No bookmaker-free model found. On points and goal difference (-10 v -15) Minsk are modestly better; own reading of the table only.",
+        "venue_weather": "Minsk-Arena, Minsk, 16:10 UTC; Minsk are the real home side and Polymarket's first-named team. Indoors."
+      },
+      "reason": "Close to the 70.5% market, trimmed to 68%. Minsk are at home and won 8 of the last 10 meetings, and the regulation 1.65 line broadly fits. But Minsk are only mid-table with mostly one-goal results decided in OT or a shootout, Fukale's illness leaves the goalie situation uncertain, the 2.8% drop is unexplained, and no starting goalie, injury list or OT-inclusive independent price was found. Low.",
+      "main_risk": "Minsk's uncertain goalie situation combined with a close game decided in OT or a shootout, close to a coin flip between mid-table sides.",
+      "sources": [
+        "https://sportmail.ru/hockey-khl/407/match/8129427/",
+        "https://www.sport-express.net/hockey/khl/reviews/834597/",
+        "https://sportmail.ru/news/hockey-khl/72938571/",
+        "https://bookmaker-ratings.ru/match/hockey/khl/dinamo-minsk-vladivostok-12-01-2026/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1481353",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.35,
+        "draw": 0.0,
+        "away": 0.65
+      },
+      "checks": {
+        "team_news": "Not confirmed: no injury report, press conference or club news for either team dated 30 Nov-2 Dec 2026 found (Finnish and English searches, Flashscore); liiga.fi returned empty content. No coach change found but not ruled out.",
+        "lineups": "Not confirmed: no expected starting goalie or lines for either team.",
+        "rotation": "Not verified: whether either team played 30 Nov or 1 Dec, and the next fixtures, not confirmed.",
+        "motivation": "No current 2026-27 standings found (only 2025-26 tables, not current). No sign of a fierce rivalry, unverified.",
+        "form": "No dated Nov/Dec 2026 results found; Flashscore shows undated headlines only.",
+        "h2h": "Only undated or 2025-26 snippets (Lukko 8 of 14 on one page, KooKoo 6 of 14 on another). Unverified.",
+        "odds": "No full-game OT-inclusive bookmaker price found. Sportschedule.tv shows a 3-way implied split KooKoo 24.5 / draw 21.3 / Lukko 54.2 (not a de-vigged bookmaker quote), about 68.9% for Lukko on two ways. Polymarket moved 65.5% to 69% for Lukko in 24h (+5.3% relative, toward the favourite), unexplained.",
+        "models": "Sportschedule.tv model estimate KooKoo 27.2 / draw 23.7 / Lukko 49.1, about 64.4% for Lukko on two ways; method and date not stated, indicative only.",
+        "venue_weather": "Lumon Areena, Kouvola, KooKoo's home arena; KooKoo are the real home side and Polymarket's first-named team. Indoor. Listed time not confirmed on liiga.fi."
+      },
+      "reason": "Started from the 69% market and cut Lukko to 65%: almost nothing could be confirmed (goalies, injuries, schedule, current standings, an independent price). Low.",
+      "main_risk": "Lukko, the road favourite, lose to an unconfirmed goalie or lineup problem, or the game becomes an OT or shootout coin flip.",
+      "sources": [
+        "https://sportschedule.tv/sport_event/kookoo-vs-lukko",
+        "https://www.flashscore.com/news/lukko-rauman/hdqQJQgcnZdPEiqF/",
+        "https://www.flashscore.com/news/kookoo/ljjApDE3nZdPEiqF/",
+        "https://www.visitkouvola.fi/?p=14748",
+        "https://statshub.sportradar.com/10bet/en/match/61088395"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1479304",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.65,
+        "draw": 0.0,
+        "away": 0.35
+      },
+      "checks": {
+        "team_news": "Lokomotiv: Alexander Radulov out since the second half of October, Kvartalnov expects him back no earlier than the December break (metaratings). No other injuries found; club and KHL injury pages blocked (403), so Dynamo injuries are unconfirmed. Dynamo: Tambiev suspended 9 Nov and contract terminated 18 Nov; Oleg Orekhovsky in charge (over 14 days ago).",
+        "lineups": "No confirmed or predicted lineups or starting goalies for either side. Metaratings calls Lokomotiv's Daniil Isaev one of the league's most reliable goalies but does not confirm he starts; Dynamo's goalie not named.",
+        "rotation": "Lokomotiv last played 29 Nov (L 3-4 v Severstal), 3 days' rest. Dynamo beat Torpedo NN 2-1 on 30 Nov, about 2 days' rest. No back-to-back; short trip for Dynamo.",
+        "motivation": "Regular season. Lokomotiv 2nd in the West, 2 points behind CSKA; Dynamo 5th in the West on 37 points. Dynamo on a six-game win streak under Orekhovsky. Not a fierce derby.",
+        "form": "Lokomotiv last 6: L 3-4 Severstal, W 1-0 Lada, W 3-2 SKA, W 3-1 Torpedo NN, L 2-4 CSKA, W 3-0 Sochi. Dynamo last 6 all wins (Torpedo NN 2-1, Avtomobilist 4-2, CSKA 3-1, at Ak Bars 4-2, at Sibir 3-1, at SKA 2-1), conceding 8. No xG or home/away split.",
+        "h2h": "This season Lokomotiv 2-1 OT (23 Oct 2026). Before that Lokomotiv 3-1 (Feb 2026), Dynamo 2-0 and 1-0 (Dec and Nov 2025), Lokomotiv 3-2 (Oct 2025). All-time KHL: Lokomotiv 36, Dynamo 31. Recent meetings tight and low-scoring.",
+        "odds": "Winline via metaratings: Lokomotiv incl. OT/SO 1.45, Dynamo 2.75, de-vigged about 65.4/34.6 (page partly inconsistent). Regulation: Lokomotiv 1.75, draw 4.40; vseprosport lists Lokomotiv 1.77 (Fonbet, Winline, BetCity) up to 1.84. Polymarket 69% to 68% in 24h (-1.4%). Winline about 3 points below Polymarket.",
+        "models": "vseprosport statistical model: Lokomotiv 66.9%, Dynamo 33.1%, expected goals 2.06 v 1.57.",
+        "venue_weather": "Arena 2000, Yaroslavl, Lokomotiv's real home rink; 16:00 UTC; indoor."
+      },
+      "reason": "Market 68%, Winline OT-inclusive price de-vigs to about 65%, a stats model 66.9%; shaded to 65%. Lokomotiv are home and 2nd in the West, but Radulov is out, Dynamo have won six straight under a new coach, and both goalies are unconfirmed. Low.",
+      "main_risk": "A tight, low-scoring game decided by a hot Dynamo goalie or overtime, with Lokomotiv's attack missing Radulov.",
+      "sources": [
+        "https://www.vseprosport.ru/news/2026/12/01/lokomotiv-dinamo-moskva-prognoz-kf-1-77-i-stavki-na-match-khl-2-dekabrja-2026-goda",
+        "https://metaratings.ru/prognozy/hokkey/lokomotiv-dinamo-prognoz-na-match-khl-2-dekabrya-2026-goda/",
+        "https://matchtv.ru/hockey/matchtvnews_NI2391467_Orehovskij__o_shestoj_podrad_pobede_Dinamo_Ne_stoit_rasslablatsa_Delaj_chto_dolzhno_i_bud_chto_budet",
+        "https://www.livesport.ru/hockey/2026/11/18/orekhovskiy/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1489695",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.66,
+        "draw": 0.0,
+        "away": 0.34
+      },
+      "checks": {
+        "team_news": "No injury, visa or travel problem found. Esport.vision (2 Dec) lists Xtreme Gaming as Ame, Xm, zeal, XinQ, BoBoKa and Team Nemesis as JACKBOYS, Ken, Jabz, Jhocam, NARMAN, no stand-ins. Nemesis roster not confirmed on a second site (Liquipedia and DLTV blocked).",
+        "lineups": "Xtreme's five match the lineup announced around 11 Sep 2026 (GosuGamers, QQ): a rebuild after TI 2026 with only Ame kept, Xm and XinQ returning, zeal and BoBoKa from Team Refuser. Nemesis lineup single-sourced.",
+        "rotation": "Opening round of DreamLeague S30; this series first at 11:00 UTC; group stage 2-7 Dec. Normal Swiss load.",
+        "motivation": "24-team, six-round Swiss, all best-of-three; top eight to playoffs from 8 Dec. Round 1, low pressure for both. Both direct invites.",
+        "form": "No results found for Xtreme's new lineup since September; last confirmed was a 14-15 finish at TI 2026. Little found for Nemesis's main team. Form is a gap.",
+        "h2h": "Xtreme won 2-1 at PGL Wallachia S7 (Mar 2026); a 24 Sep 2026 PGL Wallachia S9 playoff series listed 2-0 to Xtreme (not confirmed whether the new lineup played).",
+        "odds": "Thunderpick (via esport.vision, 2 Dec): Xtreme 1.36 / Nemesis 3.00, de-vigged about 68.8/31.2; Polymarket 67.5% (down from 68.5% in 24h). Agree within 2 points. No second live price.",
+        "models": "No usable current rating model (Winio.ai pages contradictory and for the September series).",
+        "venue_weather": "Online, European servers, patch 7.42 (GosuGamers, esport.vision). Best-of-three, no draw."
+      },
+      "reason": "Bo3 Swiss Round 1, no draw. Thunderpick de-vigs to about 68.8%, close to Polymarket's 67.5%. Shaded to 66% for the untested rebuilt Xtreme lineup and unverified form on both sides. Below the bar for medium given the 60-70% band's record and missing form. Low.",
+      "main_risk": "Xtreme's untested rebuilt lineup drops an online opening-round best-of-three against a motivated Nemesis.",
+      "sources": [
+        "https://esport.vision/news/dreamleague-season-30-teams-format-schedule-results",
+        "https://www.gosugamers.net/dota2/news/79552-dreamleague-season-30-preview-who-will-win-the-final-tier-1-dota-2-tournament-of-2026",
+        "https://www.gosugamers.net/dota2/news/79109-xtreme-gaming-release-entire-dota-2-roster-except-for-ame",
+        "https://www.gosugamers.net/dota2/news/79149-xtreme-gaming-reveal-new-roster-with-xm-and-xinq-returning",
+        "https://news.qq.com/rain/a/20260912A01SEH00",
+        "https://esports.ru/dota-2/forecasts/nem-vs-xtreme-24-09-2026-dota2/",
+        "https://predscope.com/event/dota2-xtreme-nem-2026-09-24",
+        "https://hawk.live/dota-2/matches/dreamleague-season-30-southeast-asia-open-qualifier-2/ivory-vs-team-nemesis-academy"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1481351",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.6,
+        "draw": 0.0,
+        "away": 0.4
+      },
+      "checks": {
+        "team_news": "Not confirmed: no 2 Dec preview found. Only dated item: Jokerit forward Teemu Turunen out 6-8 weeks from 14 Sep (MTV), likely back but unconfirmed. No Vaasan Sport injury or suspension list found.",
+        "lineups": "No expected or confirmed goalies or lines for either team (club sites, Yle, MTV, Flashscore tried; Sofascore 403).",
+        "rotation": "Midweek Liiga round. Jokerit play Pelicans away on 5 Dec (BetExplorer). Previous games for both not confirmed.",
+        "motivation": "Suomikiekko table (last updated 24 Nov, may be stale): Jokerit 16th, 24 pts from 26 games, goals 64-86; Sport 14th, 33 pts from 26, goals 54-72. Jokerit changed coach on 27 Sep (Hahl); Sport's Jussi Tapio in place since late 2025. Not a derby.",
+        "form": "Last 6-10 games not verified. Sport beat Jokerit 5-4 SO on 1 Sep. Season GD Jokerit -22, Sport -18.",
+        "h2h": "2026-27: Sport 5-4 SO in Vaasa (1 Sep). Sport also won the last four 2024-25 meetings (Pariurix).",
+        "odds": "OddsPortal 3-way 1.86/4.50/3.80 (books not named), de-vigged about 52.5/21.7/25.7 in regulation; an even OT split implies about 64% for Jokerit, but that is not independent agreement. Polymarket 66.0% to 64.5% in 24h (-2.3%).",
+        "models": "No model found. Points and goal difference favour Sport.",
+        "venue_weather": "Jokerit are the real home team in Helsinki and Polymarket's first-named team; 16:30 UTC; indoor."
+      },
+      "reason": "Fixture and home side confirmed. The market has 16th-placed Jokerit at 64.5% against 14th-placed Sport, who have more points, a better goal difference and the recent head-to-head edge; no goalies or injuries confirmed. Moved Jokerit down to 60%. Low.",
+      "main_risk": "Jokerit are near the bottom of the league; a hot Sport goalie or an OT/shootout coin flip beats them.",
+      "sources": [
+        "https://www.suomikiekko.com/liiga/",
+        "https://www.betexplorer.com/hockey/team/jokerit/fuhTCfLp/fixtures/",
+        "https://www.oddsportal.com/hockey/finland/liiga/",
+        "https://www.kaleva.fi/liigassa-ensimmaiset-valmentajapotkut-jokerit-nayt/13685207",
+        "https://www.mtvuutiset.fi/artikkeli/tomek-valtonen-sai-potkut-tassa-jokerien-uusi-paavalmentaja/9398960",
+        "https://www.flashscore.com/news/hockey-liiga-ilves-come-from-behind-to-beat-jukurit-and-go-top-as-jokerit-win-under-new-coach/SxqXfSw3/",
+        "https://icehockeyman.com/2026/09/02/sport-beat-jokerit-in-shootout-sami-paivarinta-nets-hat-trick/",
+        "https://pariurix.com/ponturi/hochei/altecompetitiihochei/jokerit-vaasan-sport-306958.html"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1478672",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.62,
+        "draw": 0.0,
+        "away": 0.38
+      },
+      "checks": {
+        "team_news": "Not confirmed for either side; only an undated headline that Avangard lost Prokhorkin for about 1.5 months (not tied to this game). No Spartak injury list or 30 Nov/1 Dec press quotes; khl.ru returned 403.",
+        "lineups": "No expected or confirmed starting goalies or lines for either team.",
+        "rotation": "Spartak last played 27 Nov (L 1-5 at CSKA); Avangard 28 Nov. 30 Nov/1 Dec schedules not confirmed. Spartak face a long trip to Omsk.",
+        "motivation": "Sportmail: Avangard 50 points from 30 games, Spartak 49 from 32. Conference standings not retrieved. Not a derby. No coach change surfaced (not specifically checked).",
+        "form": "Avangard: five listed straight wins (18-28 Nov) including 3-2 at Amur; streak length inconsistent on the page. Spartak: L 1-5 at CSKA, L 1-3 v Neftekhimik, W 3-2 SO v Ak Bars, L 1-2 SO v Avtomobilist. GD Avangard 72-68, Spartak 81-76.",
+        "h2h": "Avangard won four of the last five: 2-1 away (Sep 2026), 4-1 away (Mar 2026), 7-5 home (Dec 2025), 5-1 away (Mar 2025); Spartak 6-5 in Omsk (Oct 2024).",
+        "odds": "Sportmail (2 Dec): Winline 1.80/4.30/3.80, Fonbet and Paribet 1.80/4.30/3.85 (3-way regulation). Winline de-vigged about 52.8/22.1/25.0; allocating OT gives Avangard about 64-68% two-way. Polymarket 62.5% to 63.5% in 24h. No clean two-way independent price or opening line.",
+        "models": "No current bookmaker-free model found.",
+        "venue_weather": "G-Drive Arena, Omsk; Avangard are the real home side and Polymarket's first-named team; 13:30 UTC; indoor."
+      },
+      "reason": "Market 63.5%; Russian 3-way prices imply about 64-68% once OT is allocated. Trimmed to 62% for unconfirmed goalies and injuries. Avangard at home, won four of the last five meetings and on a winning run; Spartak lost three of four. Data thin, low.",
+      "main_risk": "An unconfirmed goalie situation in a game that goes to OT or a shootout.",
+      "sources": [
+        "https://sportmail.ru/hockey-khl/407/match/8129425/",
+        "https://www.sports.ru/hockey/match/1874143/",
+        "https://matchstat.com/predictions-tips/khl-preview-and-prediction-spartak-moscow-vs-avangard-omsk-betting-tips-picks-march-2-2026/",
+        "https://www.racingpost.com/sport/ice-hockey-tips/avangard-attack-likely-to-overwhelm-spartak-a4rfz3P24bzj/",
+        "https://sportschedule.tv/sport_event/spartak-moscow-vs-avangard-omsk"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1489696",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: favourite only about 60%, at the floor."
+    },
+    {
+      "id": "1481349",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1481354",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1479305",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    }
+  ]
+}
