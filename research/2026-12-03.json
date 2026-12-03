@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
-  "researched_at": "2026-12-03T12:11:12Z",
-  "summary": "Midday: Team Liquid v LGD (Dota 2, Bo3, 14:30 UTC) is now medium: Thunderpick de-vigs to about 77%, the overnight price drop has reversed and Liquid's roster is confirmed. It is the only qualifying leg, so the slip is a single at about 1.24, well below the usual target. Everything else stayed low or out: Juventus (heavy rotation expected, price down 5%), Sevilla and Osasuna (second-string sides in the Copa), Metallurg (price slipping, goalies unknown), Al Hilal (rotation before an ACL game, no de-vigged price), the Swedish games (goalies not yet named).",
+  "researched_at": "2026-12-03T13:30:57Z",
+  "summary": "Midday: Team Liquid v LGD (Dota 2, Bo3, 14:30 UTC) is now medium: Thunderpick de-vigs to about 77%, the overnight price drop has reversed and Liquid's roster is confirmed. It is the only qualifying leg, so the slip is a single at about 1.24, well below the usual target. Everything else stayed low or out: Juventus (heavy rotation expected, price down 5%), Sevilla and Osasuna (second-string sides in the Copa), Metallurg (price slipping, goalies unknown), Al Hilal (rotation before an ACL game, no de-vigged price), the Swedish games (goalies not yet named). Pre-kickoff: no Liquid or LGD stand-in reported; Polymarket 79.5% and Thunderpick about 78%. Slip kept.",
   "games": [
     {
       "id": "1495719",
@@ -165,17 +165,17 @@
         "away": 0.24
       },
       "checks": {
-        "team_news": "Midday pass: no roster change or stand-in reported for Liquid or LGD on esport.vision's Round 2 page (stand-ins named only for Tidebound and Yellow Submarine). Liquid's five miCKe, Malr1ne, Wisper, Boxi, tOfu (esport.vision; DLTV agrees); a May 2026 report placing Wisper at LGD looks superseded. LGD's S30 roster not confirmed. Online event, no visa or travel issue.",
+        "team_news": "Midday pass: no roster change or stand-in reported for Liquid or LGD on esport.vision's Round 2 page (stand-ins named only for Tidebound and Yellow Submarine). Liquid's five miCKe, Malr1ne, Wisper, Boxi, tOfu (esport.vision; DLTV agrees); a May 2026 report placing Wisper at LGD looks superseded. LGD's S30 roster not confirmed. Online event, no visa or travel issue. Pre-kickoff: esport.vision still names stand-ins only for Tidebound and Yellow Submarine; nothing for Liquid or LGD.",
         "lineups": "Liquid's five from esport.vision and DLTV with no stand-in; LGD's lineup unconfirmed, no stand-in reported.",
         "rotation": "Both won Swiss round 1 on 2 Dec: Liquid 2-0 v CyberHero, LGD 2-1 v Team Resilience. Round 2, best-of-three, 14:30 UTC; small load difference.",
         "motivation": "DreamLeague S30 Swiss Round 2 (24 teams, six rounds, 2-7 Dec, online, top 8 advance); both 1-0, winner goes 2-0. Best-of-three, no draw.",
         "form": "Liquid won BLAST SLAM IX (GosuGamers and Hotspawn disagree on the final opponent); Hotspawn power rankings Liquid 2nd, LGD 7th.",
         "h2h": "Not reliably established (unconfirmed snippets of an LGD 2-1 on 13 Nov 2026 and a Liquid win in May 2026).",
-        "odds": "Thunderpick (esport.vision Round 2 page, midday): Liquid 1.21 / LGD 4.06, de-vigged about 0.770/0.230 (morning 1.22/3.98, about 0.766), stable to slightly firmer. Polymarket fell from 0.795 to 0.765 overnight and has recovered to 0.785 by midday; no news found for either move. No second book.",
+        "odds": "Thunderpick (esport.vision Round 2 page, midday): Liquid 1.21 / LGD 4.06, de-vigged about 0.770/0.230 (morning 1.22/3.98, about 0.766), stable to slightly firmer. Polymarket fell from 0.795 to 0.765 overnight and has recovered to 0.785 by midday; no news found for either move. No second book. Pre-kickoff (13:31 UTC): Thunderpick 1.19 / 4.32 on the same page, de-vigged about 0.784; Polymarket match winner 0.795. Agree within about 1 point.",
         "models": "Hotspawn power ranking only (Liquid 2nd, LGD 7th).",
         "venue_weather": "Online, patch 7.42 (GosuGamers says Liquid adapted best)."
       },
-      "reason": "Midday second pass. Fixture confirmed (DreamLeague S30 Swiss Round 2, Bo3, 14:30 UTC). Thunderpick de-vigs to about 77%, within 2 points of the live Polymarket price (78.5%), and the overnight drop has reversed. Roster check shows Wisper and Malr1ne on Liquid with no stand-in. 76% for the unconfirmed LGD lineup and short-series variance. Medium: an independent price agrees and the doubts are small and reflected.",
+      "reason": "Midday second pass. Fixture confirmed (DreamLeague S30 Swiss Round 2, Bo3, 14:30 UTC). Thunderpick de-vigs to about 77%, within 2 points of the live Polymarket price (78.5%), and the overnight drop has reversed. Roster check shows Wisper and Malr1ne on Liquid with no stand-in. 76% for the unconfirmed LGD lineup and short-series variance. Medium: an independent price agrees and the doubts are small and reflected. Pre-kickoff: no stand-in or delay news, and the market (79.5%) and Thunderpick (about 78%) both firmed slightly.",
       "main_risk": "A best-of-three upset by a top-eight LGD; one lost map decides a short series.",
       "sources": [
         "https://esport.vision/news/dreamleague-season-30-round-2-schedule-matchups",
@@ -819,5 +819,6 @@
       "skipped": true,
       "reason": "Listed on Polymarket after the morning run (Straubing Tigers v Augsburger Panther, DEL, 18:30 UTC); not yet researched."
     }
-  ]
+  ],
+  "stage": "pre_kickoff"
 }
