@@ -1,0 +1,836 @@
+{
+  "date": "2026-12-03",
+  "researched_at": "2026-12-03T07:07:43Z",
+  "summary": "No game reached medium this morning, so there is no slip yet. 22 games researched: the KHL, SHL and Liiga games lack confirmed goalies; Juventus and Ferencváros are expected to rotate; Sevilla and Osasuna were excluded for fielding second-string sides in the Copa del Rey; Navbahor's game is a local derby; Liquid and Froglings' prices fell overnight without explanation; several Dota and CS2 series had no independent price. Second passes later today: Linköping v Färjestad once goalies are named, and Juventus once match-day line-ups settle the rotation question.",
+  "games": [
+    {
+      "id": "1495719",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.73,
+        "draw": 0.0,
+        "away": 0.27
+      },
+      "checks": {
+        "team_news": "Falcons (esport.vision): karrigan, NiKo, m0NESY, kyousuke, TeSeS, no stand-in. 1WIN roster and stand-ins not confirmed today.",
+        "lineups": "Single source for Falcons' five; 1WIN unconfirmed (HLTV 403).",
+        "rotation": "Falcons beat 100 Thieves 2-1 on 2 Dec; 1WIN swept Aurora 2-0 (Cache 19-17 in double overtime). Both 1-0; Stage 3 runs 2-6 Dec.",
+        "motivation": "PGL Major Singapore 2026 Stage 3 Round 2 (1-0 pool), 16-team Swiss; winner goes 2-0. Best-of-three, no draw.",
+        "form": "Falcons (HLTV #5) lost 0-2 to FURIA in the BLAST Rivals semifinal, then dropped a map to 100 Thieves. 1WIN came through Stage 2 and beat Aurora 2-0.",
+        "h2h": "No previous Falcons v 1WIN meeting found in the sources read.",
+        "odds": "Thunderpick (esport.vision): Falcons 1.28 / 1WIN 3.30, de-vigged about 0.72/0.28, within 3 points of Polymarket 74.5% (up from 73.5%). No second book.",
+        "models": "HLTV ranking Falcons #5; 1WIN's not found.",
+        "venue_weather": "LAN, Singapore, neutral; 09:00 UTC."
+      },
+      "reason": "Bo3, no draw. Thunderpick de-vigs to about 72%, slightly below the market. 1WIN arrive on a sweep and Falcons dropped a map yesterday; 1WIN's roster unconfirmed and only one book. Starts 09:00 UTC, very soon after the morning research. 73%, low.",
+      "main_risk": "A hot 1WIN side producing a Bo3 upset.",
+      "sources": [
+        "https://esport.vision/cs2/news/pgl-major-singapore-2026-schedule-matchups-december-3",
+        "https://esport.vision/cs2/news/falcons-first-stage-3-opponent-pgl-major-singapore-2026",
+        "https://community.skin.club/en/news/pgl-major-singapore-2026-stage-3-preview-predictions",
+        "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Stage_3",
+        "https://www.hltv.org/events/8302/pgl-major-singapore-2026",
+        "https://skinsmonkey.com/blog/singapore-major-stage-3/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1495715",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1495716",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1460372",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1497877",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.8,
+        "draw": 0.0,
+        "away": 0.2
+      },
+      "checks": {
+        "team_news": "No injury, visa or stand-in news found for either side; Aurora's S30 five not confirmed (last known: Skiter, Mikoto, Ws, Mira, Kaori per GosuGamers, about 3 months old). HULIGANI's lineup not confirmed.",
+        "lineups": "No confirmed fives for either team.",
+        "rotation": "Both 0-1: Aurora lost 1-2 to PlayTime on 2 Dec after leading two games (Hotspawn, esport.vision); HULIGANI lost 0-2 to Team Yandex. Online.",
+        "motivation": "DreamLeague S30 Swiss Round 2, both 0-1, so the loser drops to 0-2. Best-of-three, no draw. 14:30 UTC (Ensigame, dota2.ru).",
+        "form": "Aurora were DreamLeague S29 runners-up; lost their S30 opener 1-2. HULIGANI are a qualifier side: beat Nemiga 2-0 but lost 0-2 to Yellow Submarine in the EEU qualifier, then 0-2 to Yandex.",
+        "h2h": "No previous meeting found.",
+        "odds": "No independent bookmaker price found (bo3.gg, DLTV, EGamersWorld, dota2.ru, esport.vision round 2 page). Polymarket Aurora 83%, flat in 24h.",
+        "models": "No rating model found.",
+        "venue_weather": "Online event, so no LAN or travel factor; patch 7.42 per the Hotspawn Day 1 recap."
+      },
+      "reason": "Aurora are a top-tier side against a qualifier, but there is no independent price, no confirmed rosters, and Aurora just lost to PlayTime. Shaded to 80%. Low.",
+      "main_risk": "A roster or stand-in issue at Aurora or a loose draft leading to a Bo3 upset.",
+      "sources": [
+        "https://ensigame.com/tournaments/dota-2/2026-dreamleague-season-30-dl-s30",
+        "https://dota2.ru/esport/tournament/1211-dreamleague-season-30",
+        "https://www.dota2.ru/esport/match/35004-huligani-vs-nemiga-gaming/",
+        "https://www.hotspawn.com/dota2/news/el-parker-strikes-again-rise-are-legit-dreamleague-season-30-day-1-recap",
+        "https://www.gosugamers.net/dota2/news/79183-aurora-gaming-bench-nightfall-to-make-way-for-skiter-as-new-carry",
+        "https://esport.vision/news/dreamleague-season-30-round-2-schedule-matchups"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1479762",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.78,
+        "draw": 0.15,
+        "away": 0.07
+      },
+      "checks": {
+        "team_news": "Not confirmed: no injury, suspension or call-up list found for either side in previews (Goal.com, Starting11); older 2026 Al Hilal absence stories could not be tied to this game. No Al Diriyah update (coach Bruno Lage).",
+        "lineups": "No named predicted XIs; confirmed XIs not out.",
+        "rotation": "Unconfirmed. Starting11 tags Al Hilal as a rotating side (38% of the XI kept over six matches). Hilal's last and next fixtures, including any AFC Champions League Elite tie, not verified.",
+        "motivation": "Al Hilal lead with 33 points from 12 games (11W 0D 1L, 35-10); Al Qadsiah and Al Nassr on 31. Al Diriyah 9th, 16 points from 13. Looks like a rescheduled fixture (listed for 20 Nov by 22bet and DailySports). Not a derby; no manager change found.",
+        "form": "Hilal won their last 5 league games; Diriyah 4W 4D 5L, GD -3.",
+        "h2h": "No head-to-head found.",
+        "odds": "No de-vigged independent price: Wincomparator snippet (page 403) lists best odds 1.21 / 7.55 / 12 across books (Shangrila, 1xbet) and a model 72/18.7/9.3. Polymarket about 81.6%, up from 79.5% in 24h.",
+        "models": "Starting11 xGenius 74% Hilal (its probability panel conflicts); Wincomparator 72%. Both below the market.",
+        "venue_weather": "Riyadh (Kingdom Arena per Starting11, Prince Faisal bin Fahd Stadium per Goal.com), 17:30 UTC. No weather found."
+      },
+      "reason": "Fixture confirmed (Starting11, Goal.com, FotMob). Hilal are clear leaders, but models sit at 72-74% below the 81.6% market, Hilal rotate heavily, and team news, lineups and a de-vigged price are all missing. Shaded to 78%. Low.",
+      "main_risk": "A rotated Hilal side dropping points to a defensive Diriyah.",
+      "sources": [
+        "https://starting11.com/fixtures/al-hilal-saudi-fc-vs-al-diriyah",
+        "https://www.goal.com/en-gb/news/live-stream-online-tv-where-to-watch-al-hilal-v-al-diriyah/blt1ffca9e36de9ee13",
+        "https://www.fotmob.com/teams/2529/overview/al-hilal",
+        "https://www.wincomparator.com/predictions/al-hilal-al-draih-8975902/",
+        "https://news.22bet.com/predictions/al-hilal-saudi-fc-vs-al-diriyah-prediction-booking-code-20-11-2026/",
+        "https://dailysports.net/stat/football/al-diraiyah-vs-al-hilal/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1497872",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.76,
+        "draw": 0.0,
+        "away": 0.24
+      },
+      "checks": {
+        "team_news": "Not confirmed: no injury, visa or travel news found for Xtreme Gaming or Inner Circle (GosuGamers, Hawk Live, rdy.gg); Liquipedia, rdy.gg match pages and DLTV returned 403/503.",
+        "lineups": "Inner Circle's five unconfirmed (Escharts, a Dec 2025 CyberScore article and an April 2026 players.com.ua item conflict). Xtreme's roster not re-confirmed today.",
+        "rotation": "Single online series, 11:00 UTC on 3 Dec. On 2 Dec Xtreme lost 1-2 to Team Nemesis in Swiss round 1; Inner Circle x Insanity lost 0-2 to Team Spirit (esport.vision results). Both 0-1.",
+        "motivation": "DreamLeague Season 30 (ESL, online, 2-13 Dec) group stage; sources conflict on the stage format. Inner Circle qualified via Division 2 Series 5 on 19 Nov, a clear underdog entrant.",
+        "form": "Xtreme lost their S30 opener 1-2 to Team Nemesis with a rebuilt lineup; Inner Circle lost 0-2 to Team Spirit. Little other form found.",
+        "h2h": "No head-to-head found.",
+        "odds": "No independent bookmaker price found; Polymarket Xtreme 78.5%, flat over 24h.",
+        "models": "No rating model found.",
+        "venue_weather": "Online event; best-of-three (GosuGamers, Hawk Live), so no draw."
+      },
+      "reason": "Fixture, time and Bo3 format confirmed. Xtreme are an established tier-1 side against a Division 2 qualifier, but rosters, form and an independent price could not be verified, so shaded 2.5 points below the market. Low.",
+      "main_risk": "A Bo3 upset, or an unverified roster or stand-in issue.",
+      "sources": [
+        "https://www.gosugamers.net/dota2/tournaments/63202-dreamleague-season-30",
+        "https://hawk.live/posts/dreamleague-season-30-qualifiers-schedule-standings-results",
+        "https://rdy.gg/en/dota2/news/dreamleague-season-30-all-24-confirmed-teams-astra-invicta-removed",
+        "https://www.betclan.com/esports/predictionsdetails/197679020/LGD-Gaming-v-Inner-Circle-prediction-h2h-tip-and-match-preview/",
+        "https://escharts.com/teams/dota2/inner-circle",
+        "https://esport.vision/news/dreamleague-season-30-teams-format-schedule-results"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1497876",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.755,
+        "draw": 0.0,
+        "away": 0.245
+      },
+      "checks": {
+        "team_news": "No injury, visa, travel or stand-in reported for either side (esport.vision, GosuGamers, Hotspawn); rosters not confirmed (Liquipedia 403). Liquid have integrated Malr1ne and Wisper per GosuGamers and Hotspawn, though one result put Wisper at LGD in May 2026.",
+        "lineups": "Starting fives for both sides unverified.",
+        "rotation": "Both won Swiss round 1 on 2 Dec: Liquid 2-0 v CyberHero, LGD 2-1 v Team Resilience (esport.vision). Round 2 at 14:30 UTC; small load difference.",
+        "motivation": "DreamLeague S30 Swiss Round 2 (24 teams, six rounds, 2-7 Dec, online, top 8 advance); both 1-0.",
+        "form": "Liquid won BLAST SLAM IX (GosuGamers and Hotspawn disagree on the final opponent); Hotspawn power rankings Liquid 2nd, LGD 7th.",
+        "h2h": "Not reliably established; unconfirmed snippets suggest mixed recent results including a possible LGD 2-1 win on 13 Nov 2026.",
+        "odds": "Thunderpick (esport.vision, read today): Liquid 1.22 / LGD 3.98, de-vigged about 0.766/0.234, matching Polymarket 0.765. No second book. Polymarket moved from 0.795 to 0.765 (-3.8% relative) in 24h, unexplained.",
+        "models": "Hotspawn power ranking only (Liquid 2nd, LGD 7th).",
+        "venue_weather": "Online, patch 7.42, best-of-three, no draw."
+      },
+      "reason": "Fixture confirmed (DreamLeague S30 Swiss Round 2, Bo3, 14:30 UTC). Thunderpick agrees with Polymarket at about 76.6%. Shaded to 75.5% and kept low: an unexplained 3.8% move against Liquid in 24h (rule: 3%+ unexplained move against the favourite is low), unconfirmed rosters and only one independent book.",
+      "main_risk": "A Bo3 upset by a top-eight LGD; the price drift could reflect an unreported roster issue.",
+      "sources": [
+        "https://esport.vision/news/dreamleague-season-30-round-2-schedule-matchups",
+        "https://www.gosugamers.net/dota2/news/79552-dreamleague-season-30-preview-who-will-win-the-final-tier-1-dota-2-tournament-of-2026",
+        "https://www.hotspawn.com/dota2/news/is-the-big-three-reign-over-dreamleague-season-30-power-rankings",
+        "https://www.gosugamers.net/dota2/tournaments/63202-dreamleague-season-30",
+        "https://hawk.live/posts/dreamleague-season-30-qualifiers-schedule-standings-results"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1485398",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.3,
+        "draw": 0.0,
+        "away": 0.7
+      },
+      "checks": {
+        "team_news": "Not confirmed for 3 Dec. Linköping head coach Anders Karlsson unchanged (assistant change 1-2 Nov); Cooper Marody reported out on 9 Nov (hurbra). Färjestad's latest injury article 10 Nov (Marcus Johansson due back around December; Berglund, Steen, Thelin doubts then). Current status unknown.",
+        "lineups": "No confirmed or predicted goalies; hurbra's 3 Dec preview says goalies and injuries unknown. Linköping goalies Marcus Högberg and Waltteri Ignatjew; Färjestad's starter not identified.",
+        "rotation": "Both last played Sat 28 Nov (Linköping lost 0-6 at Timrå; Färjestad won 6-3 at Skellefteå, after 5-4 OT/SO at Timrå on 26 Nov); both play Sat 5 Dec. No back-to-back.",
+        "motivation": "After 20 games Färjestad 1st, 52 pts (78-31); Linköping 14th, 19 pts (43-73) (hurbra, tabellen.se). Not a derby; no head-coach change.",
+        "form": "Linköping: 1 win in 5, 2 goals in the last 3, 12 of 20 games regulation losses. Färjestad: 3.90 GF and 1.55 GA per game; lost 0-3 at home to Malmö on 21 Nov.",
+        "h2h": "2026-27: Färjestad won 4-2 at Linköping (17 Oct). 2025-26: Färjestad won 3 of 4 (one in a shootout).",
+        "odds": "hurbra.se (3 Dec, book unnamed): regulation 4.70/4.90/1.62, de-vigged about 20.6/19.7/59.7; Färjestad incl. OT 1.38. An OT split gives about 70% for Färjestad, in line with Polymarket 71.5% (unchanged in 24h). One source only.",
+        "models": "No model found; goal difference +47 v -30.",
+        "venue_weather": "Saab Arena, Linköping; Linköping are the real home side and Polymarket's first-named team; 18:00 UTC; indoor."
+      },
+      "reason": "Färjestad lead the league by a wide margin and Linköping are near the bottom with a weak attack; the single available price converts to about 70%, close to the market. Kept low because goalies and injury lists are unconfirmed and only one unnamed book was found. Worth a second pass when goalies are announced.",
+      "main_risk": "A hot Linköping goalie and a low-scoring game going to OT or a shootout.",
+      "sources": [
+        "https://hurbra.se/linkoping-farjestad-speltips-3-december-2026/",
+        "https://shlhockey.nu/matcher",
+        "https://tabellen.se/hockey/shl",
+        "https://hurbra.se/niklas-fogstrom-linkoping-2026/",
+        "https://hurbra.se/linkoping-farjestad-17-oktober-2026/",
+        "https://hurbra.se/linkoping-hc-2026-2027/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1497881",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.67,
+        "draw": 0.0,
+        "away": 0.33
+      },
+      "checks": {
+        "team_news": "Tidebound play with stand-in Pyw replacing planet (esport.vision). No visa or travel problem found; LEGION's roster and stand-ins unconfirmed.",
+        "lineups": "No confirmed fives; Tidebound's stand-in single-sourced.",
+        "rotation": "Both 0-1 after 2 Dec: Tidebound lost 0-2 to OG; LEGION lost 0-2 to DO KONCA (esport.vision results). One series each today.",
+        "motivation": "DreamLeague S30 Swiss Round 2, 0-1 pool, best-of-three (no draw), 18:00 UTC.",
+        "form": "Tidebound lost 0-2 to OG with a stand-in. LEGION lost 0-2 to DO KONCA, and 0-2 to OG and Team Lynx in the October WEU qualifier; route into the event unconfirmed.",
+        "h2h": "No recent meetings found.",
+        "odds": "No independent bookmaker price found; Polymarket LEGION about 70% (71% to 70% in 24h).",
+        "models": "No rating model found.",
+        "venue_weather": "Online event run by ESL, so no venue, travel or weather factor; patch not confirmed."
+      },
+      "reason": "Bo3, no draw. Tidebound's stand-in supports the market, but LEGION's roster and form are weak or unverified and there is no independent price. Trimmed to 67%. Low.",
+      "main_risk": "An unproven LEGION side losing a short series to the more established Tidebound, even with a stand-in.",
+      "sources": [
+        "https://esport.vision/news/dreamleague-season-30-round-2-schedule-matchups",
+        "https://esports.ru/dota-2/news/stali-izvestny-vse-uchastniki-dreamleague-s30/",
+        "https://www.gosugamers.net/dota2/tournaments/63202-dreamleague-season-30",
+        "https://www.cybersport.ru/tags/dota-2/og-vyigrala-u-team-tidebound-na-gruppovom-yetape-dreamleague-s30",
+        "https://hawk.live/dota-2/matches/dreamleague-season-30-western-europe-closed-qualifier/legion-vs-team-lynx",
+        "https://esport.vision/news/dreamleague-season-30-teams-format-schedule-results"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1484187",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.66,
+        "draw": 0.0,
+        "away": 0.34
+      },
+      "checks": {
+        "team_news": "No official injury report. Sportmail says Metallurg's Andrei Kozlov went to hospital with a suspected fracture after an 18 Nov game (current status not given); SKA's Zakhar Bardakov injured earlier with no return date. No 30 Nov/1 Dec press quotes.",
+        "lineups": "Not confirmed: neither starting goalie nor lines found.",
+        "rotation": "Metallurg lost 3-4 to Traktor (28 Nov) and 2-5 to Sibir (30 Nov), 3 days' rest. SKA's last confirmed games 25 and 27 Nov; 28 Nov-2 Dec not found. Long trip for SKA.",
+        "motivation": "Sportmail: Metallurg 62 pts from 32 games, at or near the top overall; SKA 44 pts from 31. Coaches: Razin left Metallurg in October and took over SKA (18 Oct); Shafranov became Metallurg coach on 23 Oct; both over 7 days ago. Razin's return to his old club; not a derby.",
+        "form": "Metallurg last 5: W 7-2 Lada, W 6-5 OT Traktor, W 5-4 Dinamo Minsk, L 3-4 Traktor, L 2-5 Sibir. SKA: L 1-5 Traktor, W 3-2 at Neftekhimik, L 2-3 Lokomotiv, L 4-7 Barys.",
+        "h2h": "Last found: SKA 4-3 Metallurg in St Petersburg (16 Nov 2025); Metallurg won at home 3 Dec 2023. No 2026-27 meeting found.",
+        "odds": "Sportmail 3 Dec page: Winline 1.65/4.50/4.50 (regulation), de-vigged about 57.7/21.1/21.1; allocating OT gives about 69-73% for Metallurg, in line with Polymarket's 70%. One book only, converted by estimate. Polymarket moved 67.5% to 70% in 24h (toward the favourite).",
+        "models": "No model found; points per game 1.94 v 1.42 favour Metallurg.",
+        "venue_weather": "Arena-Metallurg, Magnitogorsk, 14:00 UTC; Metallurg are the real home side and Polymarket's first-named team. Indoor."
+      },
+      "reason": "Metallurg are much stronger on the table and the regulation Winline price converts to about the Polymarket 70%. Trimmed to 66%: a single converted price, two straight Metallurg defeats in loose, high-scoring games, and unconfirmed goalies. Low.",
+      "main_risk": "A goalie surprise in a loose, high-scoring game decided by OT or a shootout.",
+      "sources": [
+        "https://sportmail.ru/hockey-khl/407/match/8129430/",
+        "https://sportmail.ru/news/hockey-khl/72988107/",
+        "https://m.business-gazeta.ru/news/714135",
+        "https://www.dp.ru/a/2026/10/18/andrej-razin-smenil-igorja",
+        "https://www.sports.ru/hockey/match/1874224/",
+        "https://sport24.ru/hockey/article-890708-velikogo-larionova-uvolili-iz-ska-novyy-glavnyy-trener-razin-kak-peterburzhtsy-poydut-za-kubom-gagarina"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1485402",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.64,
+        "draw": 0.0,
+        "away": 0.36
+      },
+      "checks": {
+        "team_news": "Not confirmed: no injury list or press news for either side found. Frölunda goalie Normann back from a September issue (Hurbra). No coach change found.",
+        "lineups": "Not confirmed: no starting goalies found (Frölunda used Lars Johansson and Tobias Normann earlier; Timrå unknown).",
+        "rotation": "Frölunda last played 26 Nov (5-2 v Björklöven); Timrå 28 Nov (6-0 v Linköping) after Färjestad on 26 Nov. Frölunda 23 GP, Timrå 20 GP (games in hand). Next fixtures not found.",
+        "motivation": "Table 28 Nov (tabellen.se, hockeytabeller.se): Frölunda 2nd, 45 pts from 23, GD +23; Timrå 8th, 29 pts from 20, GD +2. Not a derby.",
+        "form": "Only one recent result each found (Frölunda 5-2 Björklöven; Timrå 6-0 Linköping).",
+        "h2h": "2025-26: Frölunda won 2-1 (15 Jan 2026) and 3-1 (7 Mar 2026, unopened source); a 2-4 on 15 Nov 2025 per Elite Prospects. 8 Oct 2026 meeting at Timrå, result not found.",
+        "odds": "OddsPortal regulation 1.83/4.75/4.00 (book not stated), de-vigged about 54.3/20.9/24.8; an OT split gives about 65-66% for Frölunda, matching Polymarket 66%. No second book. Polymarket 67.5% to 66% in 24h (-2.2%).",
+        "models": "No model; points per game 1.96 v 1.45.",
+        "venue_weather": "Frölunda are the real home side (reverse of the 8 Oct game at Timrå), Gothenburg, 18:00 UTC; indoor; long trip for Timrå."
+      },
+      "reason": "Regulation price converts to about the 66% market. Shaded to 64% for unconfirmed goalies and injuries, a small unexplained drift, and the 60-70% band's record. Low.",
+      "main_risk": "A goalie surprise and an OT or shootout coin flip against an in-form Timrå attack.",
+      "sources": [
+        "https://tabellen.se/hockey/shl",
+        "https://www.hockeytabeller.se/shl",
+        "https://www.oddsportal.com/hockey/sweden/shl/",
+        "https://www.hockeysnack.com/frolunda-hc/statistik/standings",
+        "https://hurbra.se/timra-frolunda-tv-8-oktober-2026/",
+        "https://stats.swehockey.se/Game/Reports/OfficialGameReport/1004741",
+        "https://www.eliteprospects.com/games/h2h/frolunda-hc-vs-timra-ik-12-11"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1485396",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.37,
+        "draw": 0.0,
+        "away": 0.63
+      },
+      "checks": {
+        "team_news": "No injury list or press news found for either side; hurbra (3 Dec) flags Skellefteå's goaltending as a problem this season. Unconfirmed.",
+        "lineups": "No confirmed or predicted goalies or lines; hurbra says starters unconfirmed on the morning of 3 Dec.",
+        "rotation": "Skellefteå won 3-0 at Fribourg in the Champions Hockey League on Tue 1 Dec (hurbra), a Swiss trip and short turnaround. HV71 last played Sat 28 Nov.",
+        "motivation": "Hurbra: Skellefteå 3rd, 37 pts; HV71 12th, 20 pts after 20 games, one point above the relegation-playoff line. Not a derby.",
+        "form": "HV71 last 5: W 3-1 Björklöven, L 1-2 Örebro, W 3-1 Växjö, L 1-3 Linköping, W 4-3 Timrå (three straight home wins). Skellefteå: L 3-6 Färjestad, L 1-4 Rögle, L 2-3 Örebro, W 4-1 Djurgården, W 5-2 Linköping (three straight league defeats). Season xG share 53.3% v 63.4%.",
+        "h2h": "HV71 beat Skellefteå at home earlier this season (hurbra, no score); 4 Dec 2025 at Husqvarna Garden ended 4-3 in regulation. Matchstat (Feb 2026): Skellefteå 6-4 in the last 10.",
+        "odds": "Hurbra bookmaker average (3 Dec morning): incl. OT HV71 2.66 / Skellefteå 1.46, de-vigged 0.354/0.646, matching Polymarket 0.65. 60-minute prices drifted against Skellefteå (1.64 to 1.75; HV71 4.10 to 3.67), unexplained.",
+        "models": "Sportschedule.tv 3-way model 24.9/20.5/54.6, about 64% for Skellefteå incl. OT.",
+        "venue_weather": "Husqvarna Garden, Jönköping; HV71 are the real home side and Polymarket's first-named team; 18:00 UTC; indoor."
+      },
+      "reason": "Bookmaker average agrees with the market (64.6%). Shaded to 63% for an unexplained drift against Skellefteå, three straight league defeats, a CHL trip on Tuesday, goaltending doubts and a desperate HV71 that already beat them at home. Low.",
+      "main_risk": "A tired, out-of-form Skellefteå with a weak goalie start losing at a desperate home side, or an OT coin flip.",
+      "sources": [
+        "https://hurbra.se/speltips-hv71-skelleftea-3-december-2026/",
+        "https://sportschedule.tv/sport_event/hv71-vs-skelleftea",
+        "https://matchstat.com/predictions-tips/shl-preview-and-prediction-hv71-vs-skelleftea-aik-betting-tips-picks-february-5-2026/",
+        "https://stats.swehockey.se/Game/Reports/OfficialGameReport/1004659"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1497878",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.6,
+        "draw": 0.0,
+        "away": 0.4
+      },
+      "checks": {
+        "team_news": "No roster or stand-in information found for either team.",
+        "lineups": "Not confirmed: no roster or stand-in source found for either team.",
+        "rotation": "Both 0-1: Froglings lost 1-2 to 1w Team, Yellow Submarine lost 0-2 to NAVI on 2 Dec (esportnow.gg, esport.vision). Froglings last played before that in Division 2 (lost 1-2 to CyberHero, 19 Nov).",
+        "motivation": "DreamLeague S30 Swiss Round 2, 0-1 pool, best-of-three (no draw), 18:00 UTC, online WEU.",
+        "form": "Froglings: competitive in Division 2 but lost twice to CyberHero in November, then 1-2 to 1w Team. Yellow Submarine won the EEU closed qualifier, then lost 0-2 to NAVI.",
+        "h2h": "No recent head-to-head found between Froglings and Yellow Submarine.",
+        "odds": "No independent bookmaker price found. Polymarket Froglings 61.5%, down from 65.5% in 24h (-6.1% relative), unexplained.",
+        "models": "No model; an older Elo had Froglings 32nd.",
+        "venue_weather": "Online event on Western Europe servers (esportnow.gg), so no LAN, travel or weather factor; patch and map pool not confirmed."
+      },
+      "reason": "An unexplained 6% move against Froglings (rule: 3%+ unexplained move against the favourite is low), no independent price and no confirmed rosters. Trimmed to 60%. Low.",
+      "main_risk": "A close series decided in the third map, or Yellow Submarine stronger than the market assumes.",
+      "sources": [
+        "https://esportnow.gg/dota2/tournaments/dreamleague-30-2026-group-stage",
+        "https://www.gosugamers.net/dota2/tournaments/63202-dreamleague-season-30",
+        "https://theloadout.com/cyberhero-come-from-a-map-down-to-knock-froglings-out",
+        "https://hawk.live/posts/dreamleague-season-30-qualifiers-schedule-standings-results",
+        "https://esport.vision/news/dreamleague-season-30-teams-format-schedule-results"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1485401",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.57,
+        "draw": 0.0,
+        "away": 0.43
+      },
+      "checks": {
+        "team_news": "Not found for either side (SVT, TV4, shl.se, club sites).",
+        "lineups": "No expected starting goalies or lines found.",
+        "rotation": "Rögle won 5-3 at Luleå on 28 Nov; Växjö won 2-1 SO at home to Frölunda on 28 Nov (tabellen.se). Midweek games and CHL schedule not confirmed.",
+        "motivation": "Tabellen.se (28 Nov): Rögle 7th, 30 pts from 21, GD -3; Växjö 9th, 29 pts from 20, GD -4. Near level. Not a derby.",
+        "form": "Only the 28 Nov results confirmed.",
+        "h2h": "Växjö won 3-2 SO (30 Dec 2025); Rögle won 5-3 (27 Feb 2025); Matchstat (Feb 2026) cited Rögle 6-4 in the last 10.",
+        "odds": "No independent bookmaker price found; Polymarket 61%, flat over 24h.",
+        "models": "No model; points per game nearly identical (1.43 v 1.45).",
+        "venue_weather": "Tabellen.se lists Rögle at home, 19:00 local (18:00 UTC); Catena Arena, Ängelholm, presumably. Indoor."
+      },
+      "reason": "Near-equal teams on the table, so shaded Rögle to 57% for home ice. No goalies, injuries or independent price found. Low.",
+      "main_risk": "An OT or shootout coin flip between evenly matched teams with unknown goalies.",
+      "sources": [
+        "https://www.tabellen.se/shl",
+        "https://www.hurbra.se/speltips/",
+        "https://www.shl.se",
+        "https://www.roglebk.se/article/2thiakzms-3k501/infor-nedslapp-rogle-vaxjo",
+        "https://www.vaxjolakers.se/article/6bdasqn-4af7d/view"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1497863",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: the favourite is at the 60% floor, so after any shading for doubts it could not be bet."
+    },
+    {
+      "id": "1484186",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1485400",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1485397",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1497875",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1479068",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1497879",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1479067",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1480659",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.76,
+        "draw": 0.165,
+        "away": 0.075
+      },
+      "checks": {
+        "team_news": "Honvéd (m4sport 2 Dec): thin, injury-hit squad (no names); Csontos back from suspension; Somogyi close to returning. Ferencváros: no absence list found; Madarász available again; Borbély has three keepers (Dibusz, Varga, Radnóti) and 'would not differentiate' (Origo 2 Dec). No pre-match press conference found.",
+        "lineups": "No predicted or official XI found; Ferencváros goalkeeper open.",
+        "rotation": "ZTE 1-0 (29 Nov), this game (Thu), Honvéd away (Sun), Lech Poznan away in the Europa League (10 Dec). M4sport (18 Oct): Borbély rotates more than any NB I coach (32 players in 10 rounds; 9 changes in round 1). No coach comment on this game; 5+ changes not confirmed but the main doubt.",
+        "motivation": "M4sport (2 Dec): a draw would put Ferencváros top on goal difference, a win certainly; 7W 5D 2L in 14 league games; unbeaten in the Europa League league phase. Honvéd 8th, 9 points behind, one away win in seven. Postponed round-5 league game, single match. Coaches Borbély Balázs (since June 2026) and Maurizio Jacobacci (since June 2026).",
+        "form": "Ferencváros league W-L-W-W-W, last 1-0 v ZTE. Honvéd lost 2-1 at Vasas after taking points in 5 of the previous 6.",
+        "h2h": "Honvéd club article: 219 top-flight meetings, Ferencváros 124, Honvéd 61, draws 34; last meeting April 2023, Ferencváros 3-0; Honvéd winless against them since 2019.",
+        "odds": "voetbalwedden.net: Unibet 1.23/6.00/11.00 (about 0.759/0.156/0.085), bet365 1.22/5.25/10.00 (about 0.738/0.172/0.090). Polymarket home 0.796, about 4-6 points above the books; flat in 24h.",
+        "models": "No bookmaker-free model found (Opta, ClubElo and Forebet not retrieved); only the books' de-vigged 0.74-0.76 for Ferencváros.",
+        "venue_weather": "Groupama Aréna, Budapest, 16:45 UTC. No weather information found."
+      },
+      "reason": "League game at home with the best defence against an injury-hit 8th-placed Honvéd; a draw is enough to go top. Moved toward Unibet/bet365 (0.74-0.76) and raised the draw for Borbély's heavy rotation with the return game on Sunday and Lech Poznan next week, and the draw-prone league record. No lineups. Low.",
+      "main_risk": "A rotated Ferencváros side drawing a low-scoring game.",
+      "sources": [
+        "https://m4sport.hu/magyar-foci/cikk/2026/12/02/kiegyenesedik-a-tabella-mar-egy-honved-elleni-dontetlennel-is-atveheti-a-vezetest-a-fradi-az-nb-i-ben",
+        "https://m4sport.hu/magyar-foci/cikk/2026/10/18/borbely-balazs-rotal-a-legtobbet-az-nb-i-ben-de-a-fradira-ezuttal-is-jellemzo-a-ketarcusag/",
+        "https://www.origo.hu/sport/sport-futball/2026/12/fradi-kapusok-dibusz-denes-varga-adam-radnoti-daniel",
+        "https://infostart.hu/sport/2026/06/01/mindenben-megallapodtak-igy-ter-vissza-borbely-balazs-a-ferencvaroshoz/amp",
+        "https://honvedfc.hu/hu/hirek/tortenelmi-dupla-negy-nap-leforgasa-alatt-jon-a-220-fradi-honved-az-nb-i-ben/2026-12-02",
+        "https://www.fradi.hu/labdarugas/elso-csapat/esemenyek",
+        "https://www.voetbalwedden.net/wedstrijden/ferencvaros-kispest-honved/opstellingen",
+        "https://www.penzcentrum.hu/sporteredmenyek/hungary-fizz-liga/2026-2027/20260822/ferencvaros-budapesthonvedfc",
+        "https://www.fradi.hu/en/football/men-s/news",
+        "https://www.origo.hu/sport/sport-futball/2026/10/kispest-honved-nb-i-nehez-helyzet-nagy-antal-reakcio"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1454109",
+      "exclude": true,
+      "reason": "Rotation gate: Vamos Mi Sevilla's probable XI ('once revolucionario') has Fran González in goal, four academy players (Adri Pérez, Iker Muñoz, Julio Díaz, Nico Guillén) plus Kochorashvili, Agoumé, Ejuke, Ure and Peque, almost certainly 5+ changes. García Plaza has said everyone expects the second unit in the Copa and fielded it in round 1. Single match at Atlético Paso's artificial pitch on La Palma; Sevilla won 4-2 at Real Sociedad four days earlier. Official XI not found, so the change count is inferred from the probable XI and the coach's stated approach. The 76.5% market looks like a full-strength price; no book prices a rotated side (DraftKings has no price).",
+      "main_risk": "Sevilla's second unit fails to break down a motivated lower-division side on artificial turf and the tie is level after 90 minutes.",
+      "sources": [
+        "https://www.vamosmisevillafc.com/a-por-la-copa-horario-tv-y-once-revolucionario-del-sevilla-fc-ante-el-atletico-paso/",
+        "https://www.infobae.com/america/agencias/2026/12/02/previa-el-sevilla-busca-trasladar-su-estado-de-euforia-a-la-copa-y-el-valencia-seguir-al-alza/",
+        "https://gidstats.com/football/copa-del-rey/2026-12-03-1651661-atletico-paso-vs-sevilla/",
+        "https://sevillafc.es/actualidad/noticias/donde-ver-atletico-paso-sevilla-fc-copa-del-rey-2026-2027"
+      ]
+    },
+    {
+      "id": "1496532",
+      "exclude": true,
+      "reason": "Regional derby: local press calls Navbahor (Namangan) v Kokand-1912 the 'Fergana Valley derby' (yuz.uz, zamin.uz). Kokand won the last two league meetings (2-0 on 25 Oct 2025, 2-1 on 18 Mar 2026) and are around 15th with relegation stakes. Super League GW30, 11:15 UTC, Markaziy Stadium (starting11). Lineups, current table, injuries and a bookmaker price not confirmed; the market moved from 41.5% to 75.5% in 24h with no news found.",
+      "main_risk": "A heated derby against a motivated lower-table side that beat Navbahor in the last two meetings.",
+      "sources": [
+        "https://starting11.com/fixtures/navbahor-vs-kokand-1912",
+        "https://yuz.uz/ru/news/kokand-1912-v-bolshinstve-obgral-navbaxor-v-derbi-ferganskoy-dolin",
+        "https://zamin.uz/sport/89501-superliga-vodij-derbisida-navbaorning-li-baland-keldi.html",
+        "https://zamin.uz/en/sport/194709-historic-first-victory-at-kokand-1912-navbahor-club-defeated.html"
+      ]
+    },
+    {
+      "id": "1480414",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.71,
+        "draw": 0.18,
+        "away": 0.11
+      },
+      "checks": {
+        "team_news": "Juventus without Yildiz, Thuram, Locatelli and Grabara (Sports Mole, Yahoo, SoccerNews); Nico Gonzalez doubtful or back (sources disagree); Kelly ankle to be assessed (Yahoo); Kolo Muani's league ban does not apply in the cup. Sassuolo without Adzic, Leysen, Boloca; Kone doubtful; Volpato back.",
+        "lineups": "No official XI; Italian sources disagree. Sky Sport Italia (2 Dec): Vicario; Gatti, Bremer, Lucumi; Cambiaso, Douglas Luiz, Koopmeiners, Cabal; Conceicao, Alajbegovic; Kolo Muani. Tuttosport: Neto; Gatti, Lucumi, Kelly; McKennie, Douglas Luiz, Sarr, Cambiaso; Conceicao or Zhegrova, Boga; Ekhator. Sportmediaset says Boga, Sarr and Ekhator start. Sky says Sassuolo's D'Aversa could make seven changes.",
+        "rotation": "Juventus played Omonia (Europa League, 26 Nov), lost 0-3 at Como (29 Nov) after an early red card, and play Udinese on Sunday. Against Fantamaster's probable Como XI, Sky's cup XI is about 4-5 changes while Tuttosport/Sportmediaset imply 6 or more, so the 5-change gate is unresolved. Spalletti keeps options open; Yahoo and Goal expect rotation. Sassuolo also rotating before Venezia on Monday.",
+        "motivation": "Round of 16, single match at Allianz Stadium; a draw goes to extra time and penalties but the market settles on 90 minutes. Juventus 7th in Serie A; Sassuolo 18th. D'Aversa replaced Aquilani at Sassuolo on 9 Nov.",
+        "form": "Juventus last five: W 2-1 AZ, D 2-2 Fiorentina, W 4-0 Venezia, W 4-1 Omonia, L 0-3 Como. Sassuolo winless in 9 (7 defeats), no away win in 12, conceded 17 in 6; drew 0-0 with Napoli on Sunday.",
+        "h2h": "Sassuolo won 3-2 at home on 13 Sep 2026 (90+4 winner). All-time 26 meetings: Juventus 17, Sassuolo 5, draws 4 (Archyde).",
+        "odds": "DraftKings (ESPN) 1.32/5.5/8.5, de-vigged about 71.7/17.2/11.1 (opened 1.30/5.25/8.0, mild drift against Juventus). Netbet 1.28 and Unibet 5.5/8.5 (Archyde), about 72.3/16.8/10.9. Polymarket 74.4/16.3/9.4, about 2 points above the books; flat in 24h.",
+        "models": "Sportytrader 75.4/15.6/9.0 (via Archyde). Sports Mole predicts 2-0.",
+        "venue_weather": "Allianz Stadium, Turin, 20:00 UTC. No weather information found."
+      },
+      "reason": "Books de-vig to about 72% and the market is 74%; Sassuolo are 18th, winless in 9 and rotating. Sky's probable XI is near full strength but Tuttosport and Sportmediaset imply 6+ changes, so the rotation gate is unresolved. Shaded to 71%; low until match-day line-ups settle it.",
+      "main_risk": "Heavy Juventus rotation lets Sassuolo take a draw at 90 minutes.",
+      "sources": [
+        "https://sport.sky.it/calcio/coppa-italia/2026/12/02/juventus-sassuolo-probabili-formazioni-ottavi",
+        "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/02-152985366/juventus-sassuolo_probabili_formazioni_coppa_italia_orario_e_dove_vederla_in_tv_e_streaming",
+        "https://www.sportmediaset.mediaset.it/calcio/coppa-italia/juve-sassuolo-negli-ottavi-di-coppa-italia-le-probabili-formazioni-diretta-su-italia-1-_119673271-202602k.shtml",
+        "https://www.fantamaster.it/probabili-formazioni-como-juventus-13-giornata-serie-a-2026-2027/",
+        "https://www.sportsmole.co.uk/football/juventus/coppa-italia/preview/juventus-vs-sassuolo-prediction-team-news-lineups_610293.html",
+        "https://www.goal.com/en-gb/news/juventus-v-sassuolo-preview-team-news-injury-latest/blt7d7404bdc0ce1cf0",
+        "https://sports.yahoo.com/soccer/articles/coppa-italia-preview-juventus-vs-021626101.html",
+        "https://www.soccernews.com/prediction-juventus-vs-sassuolo/409263/",
+        "https://www.archyde.com/juventus-vs-sassuolo-coppa-italia-round-of-16-match-preview/",
+        "https://www.livescore.com/en/news/football/serie-a/serie-a-sassuolo-3-2-juventus-adzic-seals-thrilling-battle-after-zhegrova-double-football-italia/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1464653",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.625,
+        "draw": 0.235,
+        "away": 0.14
+      },
+      "checks": {
+        "team_news": "Be'er Sheva (Walla, Sport1 Maariv, Sport5): Miguel Vitor out after his red card at Netanya; Lucas Ventura injured; Ofir Marciano needs more time. Seven players suspended by the club over the Batumi night-out affair (Nachmias, Baltaxa, Peretz, Ahmed, Davidzade, Rotman, Mizrahi); the club says the matter is closed and several are starting candidates. No Sakhnin injury or suspension report found.",
+        "lineups": "No confirmed XI. Walla projects a 4-3-3 with Wolf in goal and Mizrahi, Rotman, Peretz and Ahmad returning; a Sport5 XI including Vitor is stale. No Sakhnin XI found.",
+        "rotation": "Be'er Sheva lost 0-4 at Maccabi Netanya without the suspended players; next Beitar Jerusalem away on Sunday. No European or cup game this week found. Returning players restore the usual side. Sakhnin host Hapoel Tel Aviv on Monday.",
+        "motivation": "Round 12. Per Walla: Maccabi Tel Aviv 30 pts, Hapoel Tel Aviv 25, Be'er Sheva 3rd on 22 from 11 (7W 1D 3L), Sakhnin 7th on 16 (4W 4D 3L). Not a derby; Ran Kozuch remains coach.",
+        "form": "Be'er Sheva: two straight league defeats, the latest 0-4 at Netanya. Sakhnin: unbeaten in 7, a strong defence and among the league's lowest scorers.",
+        "h2h": "Kozuch unbeaten against Sakhnin: 3 wins, 4 draws (Walla). Sakhnin's only away win at Turner came in Dec 2023 (2-1). Other results: Be'er Sheva 2-1 (Apr 2024), Sakhnin 4-1 (May 2024).",
+        "odds": "No independent 1X2 price found (BetExplorer listed the fixture without odds; Forebet 403). Polymarket 67.0/19.9/13.0, home up from 65.5% to 67.5% in 24h.",
+        "models": "No current-season model found.",
+        "venue_weather": "Turner Stadium, Be'er Sheva, Thu 3 Dec 19:45 local (17:45 UTC), round 12 (Walla, Maariv). No weather information found."
+      },
+      "reason": "Fixture confirmed. Raised the draw to 23.5% and cut home to 62.5%: Kozuch has drawn 4 of 7 against Sakhnin, Sakhnin are unbeaten in 7 with a tight defence, and Be'er Sheva have lost two straight with Vitor, Ventura and Marciano out after the Batumi affair. No independent price confirms the market. Low.",
+      "main_risk": "A low-scoring draw against an in-form Sakhnin defence.",
+      "sources": [
+        "https://sports.walla.co.il/item/3878231",
+        "https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2012276/",
+        "https://sport5.co.il/articles.aspx?FolderID=64&docID=569531",
+        "https://www.betexplorer.com/football/israel/ligat-ha-al/",
+        "https://www.sportsmole.co.uk/football/israeli-premier-league/hapoel-beer-sheva-vs-bnei-sakhnin_game_203198.html",
+        "https://www.fotmob.com/en-GB/matches/bnei-sakhnin-vs-hapoel-beer-sheva/2tl45q"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1431718",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.64,
+        "draw": 0.21,
+        "away": 0.15
+      },
+      "checks": {
+        "team_news": "Not confirmed: no injury or suspension list for either side (pouletips.nl, voetbalprimeur.nl, voetbalzone.nl, 1limburg.nl); no press-conference quotes found.",
+        "lineups": "Single source (pouletips.nl): likely Roda 3-4-2-1 (Treichel; Beerten, Van den Buijs, Tol; Jansen, Nisbet, Deom, Peixoto; Sleegers, Paulissen, Van den Hurk). No second source or official XI.",
+        "rotation": "Unresolved: Roda lost 1-2 at home to De Graafschap on 29 Nov (voetbalprimeur.nl) and play FC Eindhoven away on 6 Dec, then Den Bosch on 11 Dec. Changes plausible against an amateur side; no coach comments found, so 5+ changes not confirmed.",
+        "motivation": "Single-match KNVB Beker 2nd round at Roda; level after 90 minutes goes to extra time but the market settles on 90 minutes. Roda are a second-tier professional side; RKAV Volendam are amateurs (not FC Volendam), exact division unverified. RKAV beat Spakenburg on penalties and ROHDA Raalte 3-0 (pouletips).",
+        "form": "Roda: L 1-2 De Graafschap (29 Nov), W 3-1 FC Volendam (14 Nov); 3 wins in the last 5 per a divisional summary.",
+        "h2h": "No previous meeting found.",
+        "odds": "DraftKings (ESPN) 1.40/4.70/5.75, de-vigged about 64.9/19.3/15.8 (opened 1.41/4.70/5.50). Polymarket 66.3/19.3/14.3, within about 1.5 points. No second bookmaker found. The candidate file shows a 24h Polymarket move from 0.465 to 0.665 (toward Roda), likely a thin or newly opened market.",
+        "models": "Pouletips 65/19/16 after 90 minutes (likely market-derived).",
+        "venue_weather": "Parkstad Limburg Stadion, Kerkrade, 19:00 UTC. Weather not found."
+      },
+      "reason": "Market-anchored at 64/21/15. Trimmed home and raised the draw for unverified rotation between league games after a home defeat, no team news, a single lineup source and an unexplained large market jump. Low.",
+      "main_risk": "Heavy Roda rotation and an amateur side holding a draw at 90 minutes.",
+      "sources": [
+        "https://pouletips.nl/knvb-beker/wedstrijd/roda-jc-kerkrade-rkav-volendam/",
+        "https://www.voetbalprimeur.nl/clubs/roda-jc-kerkrade",
+        "https://www.voetbalzone.nl/nieuws/waar-je-Roda%20JC-vs-De%20Graafschap-kunt-kijken-tv-zender-online-livestream-aanvangstijdstip-en-recente-vorm-van-beide-teams/blta5d4bd61fa89a98a",
+        "https://www.voetbalzone.nl/nieuws/waar-je-Roda%20JC-vs-FC%20Volendam-kunt-kijken-tv-zender-online-livestream-aanvangstijdstip-en-recente-vorm-van-beide-teams/blt592f833560facb92"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1454113",
+      "exclude": true,
+      "reason": "Rotation gate: heavy Osasuna rotation expected (probably 6-8 changes). Arrasate left Diego Rico, Rosier and Boyomo out of the 20-man squad; EFE/Infobae's probable XI has youth goalkeeper Rafa Fernández and youth defender Unai Santos, without Budimir, Moro and Dubasin, ahead of Sunday's league game with Elche. Second-round single match at Amorebieta's Urritxe (Segunda RFEF), heavy pitch expected. DraftKings Osasuna 1.48 (opened 1.44).",
+      "main_risk": "A rotated Osasuna with a youth goalkeeper and centre-back against a motivated fourth-tier home side on a heavy pitch draws or loses over 90 minutes.",
+      "sources": [
+        "https://www.infobae.com/espana/agencias/2026/12/02/el-amorebieta-apela-a-la-magia-de-la-copa-en-el-regreso-a-urritxe-de-arrasate-y-herrera/",
+        "https://osasuna.es/convocatoria-amorebietaosasuna-2026/27",
+        "https://www.futbolfantasy.com/copa-del-rey/noticias/156110-catena-regresa-y-diego-rico-rosier-y-boyomo-se-quedan-fuera-de-la-lista-de-copa",
+        "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/arrasate-avisa-futbol-90-amorebieta-confirma-estreno-castillo-copa-me-encanta-me-toca-fibra-20261202_3486698.html",
+        "https://gidstats.com/football/copa-del-rey/2026-12-03-1651658-amorebieta-vs-osasuna/"
+      ]
+    },
+    {
+      "id": "1474664",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.185,
+        "draw": 0.2,
+        "away": 0.615
+      },
+      "checks": {
+        "team_news": "Not confirmed: no current absence list for either side (FotMob without names; QSL news login-blocked). No sign of a national-team tournament affecting this date, unconfirmed. Lucescu gave a pre-match press conference (QSL headline), content not read.",
+        "lineups": "Only FotMob predicted lineups (both 4-4-2); no second source.",
+        "rotation": "Al Sadd lost 0-1 at Al Wakrah (28 Nov) after 1-2 v Al Nassr (AFC Champions League Elite) and 3-2 v Lusail. Al Ahli lost 1-2 at Al Duhail (28 Nov). About 5 days' rest each; next ACL date not found.",
+        "motivation": "After 11 matches Al Sadd 3rd on 21 pts (37-21); Al Ahli 9th on 13 (18-20). Sport.ro says Lucescu is under pressure after a winless AFC campaign. Not a derby.",
+        "form": "Al Sadd: 3 defeats in the last 5 (0-1 Al Wakrah, 1-2 Al Nassr, 3-2 Lusail, 3-4 Al Rayyan). Al Ahli: L D D W D (four draws in five).",
+        "h2h": "FotMob all-time: Al Ahli 2, Al Sadd 15, draws 2; Al Sadd won 2-0 in Jan 2026 and Aug 2025.",
+        "odds": "365scores (book not named): 4.73/4.73/1.44, de-vigged about 0.19/0.19/0.62, within about 2 points of Polymarket 0.17/0.18/0.64. Polymarket away 0.66 to 0.645 in 24h (-2.3%). No second book.",
+        "models": "No model found (Forebet and Sofascore 403).",
+        "venue_weather": "Thani Bin Jassim Stadium, Al Rayyan, grass, 18:30 local (15:30 UTC), forecast 26C (FotMob, QSL, 365scores)."
+      },
+      "reason": "Fixture confirmed. Market and one unnamed book agree near 62-64%. Shaded Al Sadd to 61.5% and raised the draw for Al Sadd's poor run (3 defeats in 5, leaky defence, coach under pressure) and Al Ahli's four draws in five; team news and lineups unconfirmed. Low.",
+      "main_risk": "A draw or upset against a hard-to-beat Al Ahli while Al Sadd's defence leaks.",
+      "sources": [
+        "https://www.365scores.com/football/match/doha-bank-stars-league-408/al-ahli-doha-al-sadd-6992-7085-408",
+        "https://www.fotmob.com/matches/al-sadd-sc-vs-al-ahli-sc-doha/i4wistl",
+        "https://qsl.qa/en",
+        "https://www.sport.ro/stranieri/al-sadd-al-ahli-de-la-ora-18-00-pe-voyo-sport-1-meciul-supravietuirii-pentru-razvan-lucescu.html",
+        "https://www.qatar-tribune.com/article/266076/sports/al-sadd-face-al-nassr-in-riyadh-today-keen-to-revive-campaign"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1494939",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.6,
+        "draw": 0.24,
+        "away": 0.16
+      },
+      "checks": {
+        "team_news": "No injuries or suspensions listed for either side (starting11); no press quotes found. Both XIs stable recently (Lokomotiv 82%, Buxoro 80% kept over six games).",
+        "lineups": "No named predicted XIs (starting11 shows formations only).",
+        "rotation": "Lokomotiv won 2-0 at Surxon, 2-1 v Paxtakor and 3-1 at Andijon; next is the Cup final v Navbahor on 10 Dec (RSSSF), so caution or rest is plausible in a dead-rubber finale. Buxoro have no midweek load.",
+        "motivation": "GW30 season finale: Neftchi champions, Mash'al relegated. Lokomotiv 5th on 49 and locked in; Buxoro 7th on 44 and can at most reach 6th. Little at stake. No derby.",
+        "form": "Lokomotiv 3 straight league wins (14W 7D 8L, 48-35). Buxoro 0-1 Nasaf, 0-0 at Xorazm, 2-2 v bottom side Mash'al.",
+        "h2h": "Buxoro won the last two meetings: 2-1 (1 Aug 2026, Lokomotiv had a red card) and 2-0 in the Cup (Apr 2025) per bookmaker-ratings.ru.",
+        "odds": "Winline via bookmaker-ratings.ru: 1.51/4.20/5.60, de-vigged 61.4/22.1/16.6; Polymarket 63.2/21.2/15.7, within about 2 points. 24h move -0.8%. No second book.",
+        "models": "No bookmaker-free model found (ClubElo, Opta not available; 4score and ratingbet pages not usable for this game).",
+        "venue_weather": "Lokomotiv Stadium, Tashkent; 11:15 UTC per starting11 (bookmaker-ratings shows a conflicting time). One source reports rain and a slippery pitch."
+      },
+      "reason": "Winline roughly supports the 63% market and Lokomotiv are in form, but it is a final-round game with nothing at stake before a Cup final, lineups are unconfirmed and Buxoro won the last two meetings. 60/24/16. Low.",
+      "main_risk": "A low-intensity finale ends level with a cautious Lokomotiv ahead of the Cup final.",
+      "sources": [
+        "https://rsssf.org/tableso/oez2026.html",
+        "https://bookmaker-ratings.ru/match/football/452-super-league/lokomotiv-tashkent-buxoro-03-12-2026/",
+        "https://starting11.com/fixtures/lokomotiv-uzbekistan-vs-buxoro",
+        "https://4score.ru/events/buxoro-lokomotiv-01-08-2026/",
+        "https://ratingbet.com/ru/football/match/buxoro-vs-lokomotiv-tashkent/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1494527",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: starts 09:00 UTC, too soon after the morning run, and the favourite is only about 62%."
+    },
+    {
+      "id": "1494524",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: the favourite is at the 60% floor, so after any shading for doubts it could not be bet."
+    },
+    {
+      "id": "1454108",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: Getafe only about 60% in a Copa del Rey tie at a lower-league ground, where top-flight sides rotate heavily today (Sevilla and Osasuna both excluded for 5+ changes)."
+    },
+    {
+      "id": "1494941",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1431705",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1480671",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1480040",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1495516",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1454110",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1464654",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1480776",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1494526",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1454111",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1494940",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1474576",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1464512",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1495515",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1495146",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1496531",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1454112",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1464508",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1494942",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Not researched: no side reaches 60% on Polymarket."
+    }
+  ]
+}
