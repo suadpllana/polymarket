@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
-  "researched_at": "2026-12-03T07:07:43Z",
-  "summary": "No game reached medium this morning, so there is no slip yet. 22 games researched: the KHL, SHL and Liiga games lack confirmed goalies; Juventus and Ferencváros are expected to rotate; Sevilla and Osasuna were excluded for fielding second-string sides in the Copa del Rey; Navbahor's game is a local derby; Liquid and Froglings' prices fell overnight without explanation; several Dota and CS2 series had no independent price. Second passes later today: Linköping v Färjestad once goalies are named, and Juventus once match-day line-ups settle the rotation question.",
+  "researched_at": "2026-12-03T12:11:12Z",
+  "summary": "Midday: Team Liquid v LGD (Dota 2, Bo3, 14:30 UTC) is now medium: Thunderpick de-vigs to about 77%, the overnight price drop has reversed and Liquid's roster is confirmed. It is the only qualifying leg, so the slip is a single at about 1.24, well below the usual target. Everything else stayed low or out: Juventus (heavy rotation expected, price down 5%), Sevilla and Osasuna (second-string sides in the Copa), Metallurg (price slipping, goalies unknown), Al Hilal (rotation before an ACL game, no de-vigged price), the Swedish games (goalies not yet named).",
   "games": [
     {
       "id": "1495719",
@@ -99,15 +99,15 @@
       "checks": {
         "team_news": "Not confirmed: no injury, suspension or call-up list found for either side in previews (Goal.com, Starting11); older 2026 Al Hilal absence stories could not be tied to this game. No Al Diriyah update (coach Bruno Lage).",
         "lineups": "No named predicted XIs; confirmed XIs not out.",
-        "rotation": "Unconfirmed. Starting11 tags Al Hilal as a rotating side (38% of the XI kept over six matches). Hilal's last and next fixtures, including any AFC Champions League Elite tie, not verified.",
+        "rotation": "Al Hilal host Al Ain in the AFC Champions League Elite on Mon 7 Dec (Starting11, sportscafe.in), four days later; Starting11 tags Hilal as a rotating side (38% of the XI kept over six games). Expected changes unknown.",
         "motivation": "Al Hilal lead with 33 points from 12 games (11W 0D 1L, 35-10); Al Qadsiah and Al Nassr on 31. Al Diriyah 9th, 16 points from 13. Looks like a rescheduled fixture (listed for 20 Nov by 22bet and DailySports). Not a derby; no manager change found.",
-        "form": "Hilal won their last 5 league games; Diriyah 4W 4D 5L, GD -3.",
+        "form": "Hilal won their last 5 league games (Goal.com); 22bet shows WWWWW at home. Diriyah DWLLD overall (1.0 PPG).",
         "h2h": "No head-to-head found.",
         "odds": "No de-vigged independent price: Wincomparator snippet (page 403) lists best odds 1.21 / 7.55 / 12 across books (Shangrila, 1xbet) and a model 72/18.7/9.3. Polymarket about 81.6%, up from 79.5% in 24h.",
         "models": "Starting11 xGenius 74% Hilal (its probability panel conflicts); Wincomparator 72%. Both below the market.",
         "venue_weather": "Riyadh (Kingdom Arena per Starting11, Prince Faisal bin Fahd Stadium per Goal.com), 17:30 UTC. No weather found."
       },
-      "reason": "Fixture confirmed (Starting11, Goal.com, FotMob). Hilal are clear leaders, but models sit at 72-74% below the 81.6% market, Hilal rotate heavily, and team news, lineups and a de-vigged price are all missing. Shaded to 78%. Low.",
+      "reason": "Fixture confirmed (Starting11, Goal.com, 22bet, FotMob). Hilal are clear leaders, but three models sit at 72-74% below the market, an ACL Elite home game follows on 7 Dec with Hilal tagged as rotating, Diriyah have drawn 4 of 13, and no de-vigged bookmaker 1X2 price or named XI was found after two passes. 78%, low.",
       "main_risk": "A rotated Hilal side dropping points to a defensive Diriyah.",
       "sources": [
         "https://starting11.com/fixtures/al-hilal-saudi-fc-vs-al-diriyah",
@@ -115,7 +115,9 @@
         "https://www.fotmob.com/teams/2529/overview/al-hilal",
         "https://www.wincomparator.com/predictions/al-hilal-al-draih-8975902/",
         "https://news.22bet.com/predictions/al-hilal-saudi-fc-vs-al-diriyah-prediction-booking-code-20-11-2026/",
-        "https://dailysports.net/stat/football/al-diraiyah-vs-al-hilal/"
+        "https://dailysports.net/stat/football/al-diraiyah-vs-al-hilal/",
+        "https://news.22bet.com/predictions/al-hilal-saudi-fc-vs-al-diriyah-prediction-booking-code-03-12-2026/",
+        "https://sportscafe.in/football/live/international/afc-champions-league/hil-vs-ain-6728065/match-details"
       ],
       "views": {},
       "prices": []
@@ -156,31 +158,31 @@
     {
       "id": "1497876",
       "exclude": false,
-      "confidence": "low",
+      "confidence": "medium",
       "p": {
-        "home": 0.755,
+        "home": 0.76,
         "draw": 0.0,
-        "away": 0.245
+        "away": 0.24
       },
       "checks": {
-        "team_news": "No injury, visa, travel or stand-in reported for either side (esport.vision, GosuGamers, Hotspawn); rosters not confirmed (Liquipedia 403). Liquid have integrated Malr1ne and Wisper per GosuGamers and Hotspawn, though one result put Wisper at LGD in May 2026.",
-        "lineups": "Starting fives for both sides unverified.",
-        "rotation": "Both won Swiss round 1 on 2 Dec: Liquid 2-0 v CyberHero, LGD 2-1 v Team Resilience (esport.vision). Round 2 at 14:30 UTC; small load difference.",
-        "motivation": "DreamLeague S30 Swiss Round 2 (24 teams, six rounds, 2-7 Dec, online, top 8 advance); both 1-0.",
+        "team_news": "Midday pass: no roster change or stand-in reported for Liquid or LGD on esport.vision's Round 2 page (stand-ins named only for Tidebound and Yellow Submarine). Liquid's five miCKe, Malr1ne, Wisper, Boxi, tOfu (esport.vision; DLTV agrees); a May 2026 report placing Wisper at LGD looks superseded. LGD's S30 roster not confirmed. Online event, no visa or travel issue.",
+        "lineups": "Liquid's five from esport.vision and DLTV with no stand-in; LGD's lineup unconfirmed, no stand-in reported.",
+        "rotation": "Both won Swiss round 1 on 2 Dec: Liquid 2-0 v CyberHero, LGD 2-1 v Team Resilience. Round 2, best-of-three, 14:30 UTC; small load difference.",
+        "motivation": "DreamLeague S30 Swiss Round 2 (24 teams, six rounds, 2-7 Dec, online, top 8 advance); both 1-0, winner goes 2-0. Best-of-three, no draw.",
         "form": "Liquid won BLAST SLAM IX (GosuGamers and Hotspawn disagree on the final opponent); Hotspawn power rankings Liquid 2nd, LGD 7th.",
-        "h2h": "Not reliably established; unconfirmed snippets suggest mixed recent results including a possible LGD 2-1 win on 13 Nov 2026.",
-        "odds": "Thunderpick (esport.vision, read today): Liquid 1.22 / LGD 3.98, de-vigged about 0.766/0.234, matching Polymarket 0.765. No second book. Polymarket moved from 0.795 to 0.765 (-3.8% relative) in 24h, unexplained.",
+        "h2h": "Not reliably established (unconfirmed snippets of an LGD 2-1 on 13 Nov 2026 and a Liquid win in May 2026).",
+        "odds": "Thunderpick (esport.vision Round 2 page, midday): Liquid 1.21 / LGD 4.06, de-vigged about 0.770/0.230 (morning 1.22/3.98, about 0.766), stable to slightly firmer. Polymarket fell from 0.795 to 0.765 overnight and has recovered to 0.785 by midday; no news found for either move. No second book.",
         "models": "Hotspawn power ranking only (Liquid 2nd, LGD 7th).",
-        "venue_weather": "Online, patch 7.42, best-of-three, no draw."
+        "venue_weather": "Online, patch 7.42 (GosuGamers says Liquid adapted best)."
       },
-      "reason": "Fixture confirmed (DreamLeague S30 Swiss Round 2, Bo3, 14:30 UTC). Thunderpick agrees with Polymarket at about 76.6%. Shaded to 75.5% and kept low: an unexplained 3.8% move against Liquid in 24h (rule: 3%+ unexplained move against the favourite is low), unconfirmed rosters and only one independent book.",
-      "main_risk": "A Bo3 upset by a top-eight LGD; the price drift could reflect an unreported roster issue.",
+      "reason": "Midday second pass. Fixture confirmed (DreamLeague S30 Swiss Round 2, Bo3, 14:30 UTC). Thunderpick de-vigs to about 77%, within 2 points of the live Polymarket price (78.5%), and the overnight drop has reversed. Roster check shows Wisper and Malr1ne on Liquid with no stand-in. 76% for the unconfirmed LGD lineup and short-series variance. Medium: an independent price agrees and the doubts are small and reflected.",
+      "main_risk": "A best-of-three upset by a top-eight LGD; one lost map decides a short series.",
       "sources": [
         "https://esport.vision/news/dreamleague-season-30-round-2-schedule-matchups",
         "https://www.gosugamers.net/dota2/news/79552-dreamleague-season-30-preview-who-will-win-the-final-tier-1-dota-2-tournament-of-2026",
         "https://www.hotspawn.com/dota2/news/is-the-big-three-reign-over-dreamleague-season-30-power-rankings",
-        "https://www.gosugamers.net/dota2/tournaments/63202-dreamleague-season-30",
-        "https://hawk.live/posts/dreamleague-season-30-qualifiers-schedule-standings-results"
+        "https://dltv.org/events/dreamleague-season-30",
+        "https://www.gosugamers.net/dota2/tournaments/63202-dreamleague-season-30"
       ],
       "views": {},
       "prices": []
@@ -256,22 +258,22 @@
       "exclude": false,
       "confidence": "low",
       "p": {
-        "home": 0.66,
+        "home": 0.68,
         "draw": 0.0,
-        "away": 0.34
+        "away": 0.32
       },
       "checks": {
         "team_news": "No official injury report. Sportmail says Metallurg's Andrei Kozlov went to hospital with a suspected fracture after an 18 Nov game (current status not given); SKA's Zakhar Bardakov injured earlier with no return date. No 30 Nov/1 Dec press quotes.",
-        "lineups": "Not confirmed: neither starting goalie nor lines found.",
-        "rotation": "Metallurg lost 3-4 to Traktor (28 Nov) and 2-5 to Sibir (30 Nov), 3 days' rest. SKA's last confirmed games 25 and 27 Nov; 28 Nov-2 Dec not found. Long trip for SKA.",
+        "lineups": "Not confirmed after a second pass: no starting goalies or lines found (sportmail, championat, bookmaker-ratings; club Telegram page returned no posts).",
+        "rotation": "Metallurg lost 3-4 to Traktor (28 Nov) and 2-5 to Sibir (30 Nov). SKA beat Salavat Yulaev 6-1 at home on 29 Nov (Championat) and did not play on 1 Dec. Long trip for SKA.",
         "motivation": "Sportmail: Metallurg 62 pts from 32 games, at or near the top overall; SKA 44 pts from 31. Coaches: Razin left Metallurg in October and took over SKA (18 Oct); Shafranov became Metallurg coach on 23 Oct; both over 7 days ago. Razin's return to his old club; not a derby.",
         "form": "Metallurg last 5: W 7-2 Lada, W 6-5 OT Traktor, W 5-4 Dinamo Minsk, L 3-4 Traktor, L 2-5 Sibir. SKA: L 1-5 Traktor, W 3-2 at Neftekhimik, L 2-3 Lokomotiv, L 4-7 Barys.",
         "h2h": "Last found: SKA 4-3 Metallurg in St Petersburg (16 Nov 2025); Metallurg won at home 3 Dec 2023. No 2026-27 meeting found.",
-        "odds": "Sportmail 3 Dec page: Winline 1.65/4.50/4.50 (regulation), de-vigged about 57.7/21.1/21.1; allocating OT gives about 69-73% for Metallurg, in line with Polymarket's 70%. One book only, converted by estimate. Polymarket moved 67.5% to 70% in 24h (toward the favourite).",
+        "odds": "Two Winline regulation snapshots disagree: sportmail 1.65/4.50/4.50 (about 69-73% incl. OT by conversion) and bookmaker-ratings 1.88/4.30/3.70 (about 65-67%). No OT-inclusive price. Polymarket fell from 70% at the morning run to 67.5% by midday (-3.6%), unexplained.",
         "models": "No model found; points per game 1.94 v 1.42 favour Metallurg.",
         "venue_weather": "Arena-Metallurg, Magnitogorsk, 14:00 UTC; Metallurg are the real home side and Polymarket's first-named team. Indoor."
       },
-      "reason": "Metallurg are much stronger on the table and the regulation Winline price converts to about the Polymarket 70%. Trimmed to 66%: a single converted price, two straight Metallurg defeats in loose, high-scoring games, and unconfirmed goalies. Low.",
+      "reason": "Metallurg lead the East against 9th-placed SKA (Svetlov: SKA under pressure; Razin's first game against his old club). Two Winline snapshots bracket the market but disagree; goalies unconfirmed; Metallurg have lost two straight; and Polymarket has slipped 3.6% since the morning with no explanation. 68%, low.",
       "main_risk": "A goalie surprise in a loose, high-scoring game decided by OT or a shootout.",
       "sources": [
         "https://sportmail.ru/hockey-khl/407/match/8129430/",
@@ -279,7 +281,9 @@
         "https://m.business-gazeta.ru/news/714135",
         "https://www.dp.ru/a/2026/10/18/andrej-razin-smenil-igorja",
         "https://www.sports.ru/hockey/match/1874224/",
-        "https://sport24.ru/hockey/article-890708-velikogo-larionova-uvolili-iz-ska-novyy-glavnyy-trener-razin-kak-peterburzhtsy-poydut-za-kubom-gagarina"
+        "https://sport24.ru/hockey/article-890708-velikogo-larionova-uvolili-iz-ska-novyy-glavnyy-trener-razin-kak-peterburzhtsy-poydut-za-kubom-gagarina",
+        "https://bookmaker-ratings.ru/tips/event-hockey-magnitogorsk-ska-st-petersburg/",
+        "https://www.championat.com/hockey/news-6724302-sergej-svetlov-vyskazalsya-o-principialnosti-matcha-mezhdu-metallurgom-i-ska.html"
       ],
       "views": {},
       "prices": []
@@ -524,40 +528,17 @@
     },
     {
       "id": "1480414",
-      "exclude": false,
-      "confidence": "low",
-      "p": {
-        "home": 0.71,
-        "draw": 0.18,
-        "away": 0.11
-      },
-      "checks": {
-        "team_news": "Juventus without Yildiz, Thuram, Locatelli and Grabara (Sports Mole, Yahoo, SoccerNews); Nico Gonzalez doubtful or back (sources disagree); Kelly ankle to be assessed (Yahoo); Kolo Muani's league ban does not apply in the cup. Sassuolo without Adzic, Leysen, Boloca; Kone doubtful; Volpato back.",
-        "lineups": "No official XI; Italian sources disagree. Sky Sport Italia (2 Dec): Vicario; Gatti, Bremer, Lucumi; Cambiaso, Douglas Luiz, Koopmeiners, Cabal; Conceicao, Alajbegovic; Kolo Muani. Tuttosport: Neto; Gatti, Lucumi, Kelly; McKennie, Douglas Luiz, Sarr, Cambiaso; Conceicao or Zhegrova, Boga; Ekhator. Sportmediaset says Boga, Sarr and Ekhator start. Sky says Sassuolo's D'Aversa could make seven changes.",
-        "rotation": "Juventus played Omonia (Europa League, 26 Nov), lost 0-3 at Como (29 Nov) after an early red card, and play Udinese on Sunday. Against Fantamaster's probable Como XI, Sky's cup XI is about 4-5 changes while Tuttosport/Sportmediaset imply 6 or more, so the 5-change gate is unresolved. Spalletti keeps options open; Yahoo and Goal expect rotation. Sassuolo also rotating before Venezia on Monday.",
-        "motivation": "Round of 16, single match at Allianz Stadium; a draw goes to extra time and penalties but the market settles on 90 minutes. Juventus 7th in Serie A; Sassuolo 18th. D'Aversa replaced Aquilani at Sassuolo on 9 Nov.",
-        "form": "Juventus last five: W 2-1 AZ, D 2-2 Fiorentina, W 4-0 Venezia, W 4-1 Omonia, L 0-3 Como. Sassuolo winless in 9 (7 defeats), no away win in 12, conceded 17 in 6; drew 0-0 with Napoli on Sunday.",
-        "h2h": "Sassuolo won 3-2 at home on 13 Sep 2026 (90+4 winner). All-time 26 meetings: Juventus 17, Sassuolo 5, draws 4 (Archyde).",
-        "odds": "DraftKings (ESPN) 1.32/5.5/8.5, de-vigged about 71.7/17.2/11.1 (opened 1.30/5.25/8.0, mild drift against Juventus). Netbet 1.28 and Unibet 5.5/8.5 (Archyde), about 72.3/16.8/10.9. Polymarket 74.4/16.3/9.4, about 2 points above the books; flat in 24h.",
-        "models": "Sportytrader 75.4/15.6/9.0 (via Archyde). Sports Mole predicts 2-0.",
-        "venue_weather": "Allianz Stadium, Turin, 20:00 UTC. No weather information found."
-      },
-      "reason": "Books de-vig to about 72% and the market is 74%; Sassuolo are 18th, winless in 9 and rotating. Sky's probable XI is near full strength but Tuttosport and Sportmediaset imply 6+ changes, so the rotation gate is unresolved. Shaded to 71%; low until match-day line-ups settle it.",
-      "main_risk": "Heavy Juventus rotation lets Sassuolo take a draw at 90 minutes.",
+      "exclude": true,
+      "reason": "Rotation gate (midday second pass): LaPresse (3 Dec) predicts 'abbondante turn-over'; its probable XI makes 5 changes from the Venezia 4-0 XI, Tuttosport's about 6-7; only Sky's is near full strength (about 4). No official XI yet. Polymarket has also fallen from 74.4% to 70.5% since the morning (-5.2%), consistent with rotation news. Single match at Juventus's ground after a 0-3 at Como, with Udinese on Sunday. DraftKings 1.32, Netbet/Unibet about 72%.",
+      "main_risk": "A heavily rotated Juventus lets Sassuolo draw or score late at 90 minutes, as in their 3-2 win in September.",
       "sources": [
+        "https://www.lapresse.it/calcio/2026/12/03/juventus-sassuolo-oggi-in-coppa-italia-2026-orario-probabili-formazioni-e-dove-vederla-in-tv-in-chiaro/",
         "https://sport.sky.it/calcio/coppa-italia/2026/12/02/juventus-sassuolo-probabili-formazioni-ottavi",
         "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/02-152985366/juventus-sassuolo_probabili_formazioni_coppa_italia_orario_e_dove_vederla_in_tv_e_streaming",
-        "https://www.sportmediaset.mediaset.it/calcio/coppa-italia/juve-sassuolo-negli-ottavi-di-coppa-italia-le-probabili-formazioni-diretta-su-italia-1-_119673271-202602k.shtml",
-        "https://www.fantamaster.it/probabili-formazioni-como-juventus-13-giornata-serie-a-2026-2027/",
+        "https://www.tuttosport.com/live/partita/juventus-venezia-2638235/dettaglio",
         "https://www.sportsmole.co.uk/football/juventus/coppa-italia/preview/juventus-vs-sassuolo-prediction-team-news-lineups_610293.html",
-        "https://www.goal.com/en-gb/news/juventus-v-sassuolo-preview-team-news-injury-latest/blt7d7404bdc0ce1cf0",
-        "https://sports.yahoo.com/soccer/articles/coppa-italia-preview-juventus-vs-021626101.html",
-        "https://www.soccernews.com/prediction-juventus-vs-sassuolo/409263/",
-        "https://www.archyde.com/juventus-vs-sassuolo-coppa-italia-round-of-16-match-preview/",
-        "https://www.livescore.com/en/news/football/serie-a/serie-a-sassuolo-3-2-juventus-adzic-seals-thrilling-battle-after-zhegrova-double-football-italia/"
-      ],
-      "views": {},
-      "prices": []
+        "https://sports.yahoo.com/soccer/articles/coppa-italia-preview-juventus-vs-021626101.html"
+      ]
     },
     {
       "id": "1464653",
@@ -831,6 +812,12 @@
       "exclude": true,
       "skipped": true,
       "reason": "Not researched: no side reaches 60% on Polymarket."
+    },
+    {
+      "id": "1490456",
+      "exclude": true,
+      "skipped": true,
+      "reason": "Listed on Polymarket after the morning run (Straubing Tigers v Augsburger Panther, DEL, 18:30 UTC); not yet researched."
     }
   ]
 }

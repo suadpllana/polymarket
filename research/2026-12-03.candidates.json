@@ -82,10 +82,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.555,
-          "to": 0.575,
-          "relative_change": 0.036
+          "to": 0.565,
+          "relative_change": 0.018
         },
-        "fetched_at": "2026-12-03T06:51:55.343Z"
+        "fetched_at": "2026-12-03T12:10:28.249Z"
       }
     },
     {
@@ -260,7 +260,7 @@
           "to": 0.545,
           "relative_change": 0
         },
-        "fetched_at": "2026-12-03T06:51:55.315Z"
+        "fetched_at": "2026-12-03T12:10:28.269Z"
       }
     },
     {
@@ -298,10 +298,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.835,
-          "to": 0.83,
-          "relative_change": -0.006
+          "to": 0.825,
+          "relative_change": -0.012
         },
-        "fetched_at": "2026-12-03T06:51:55.395Z"
+        "fetched_at": "2026-12-03T12:10:28.551Z"
       }
     },
     {
@@ -355,10 +355,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.795,
-          "to": 0.815,
-          "relative_change": 0.025
+          "to": 0.805,
+          "relative_change": 0.013
         },
-        "fetched_at": "2026-12-03T06:51:55.411Z"
+        "fetched_at": "2026-12-03T12:10:28.421Z"
       }
     },
     {
@@ -437,10 +437,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.795,
-          "to": 0.765,
-          "relative_change": -0.038
+          "to": 0.785,
+          "relative_change": -0.013
         },
-        "fetched_at": "2026-12-03T06:51:55.425Z"
+        "fetched_at": "2026-12-03T12:10:28.842Z"
       }
     },
     {
@@ -478,10 +478,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.715,
-          "to": 0.715,
-          "relative_change": 0
+          "to": 0.735,
+          "relative_change": 0.028
         },
-        "fetched_at": "2026-12-03T06:51:55.486Z"
+        "fetched_at": "2026-12-03T12:10:28.842Z"
       }
     },
     {
@@ -519,10 +519,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.71,
-          "to": 0.7,
-          "relative_change": -0.014
+          "to": 0.685,
+          "relative_change": -0.035
         },
-        "fetched_at": "2026-12-03T06:51:55.478Z"
+        "fetched_at": "2026-12-03T12:10:28.810Z"
       }
     },
     {
@@ -560,10 +560,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.675,
-          "to": 0.7,
-          "relative_change": 0.037
+          "to": 0.675,
+          "relative_change": 0
         },
-        "fetched_at": "2026-12-03T06:51:55.484Z"
+        "fetched_at": "2026-12-03T12:10:28.817Z"
       }
     },
     {
@@ -600,11 +600,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.675,
-          "to": 0.66,
-          "relative_change": -0.022
+          "from": 0.665,
+          "to": 0.665,
+          "relative_change": 0
         },
-        "fetched_at": "2026-12-03T06:51:55.489Z"
+        "fetched_at": "2026-12-03T12:10:29.119Z"
       }
     },
     {
@@ -642,10 +642,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.655,
-          "to": 0.65,
-          "relative_change": -0.008
+          "to": 0.655,
+          "relative_change": 0
         },
-        "fetched_at": "2026-12-03T06:51:55.563Z"
+        "fetched_at": "2026-12-03T12:10:29.115Z"
       }
     },
     {
@@ -686,7 +686,7 @@
           "to": 0.615,
           "relative_change": -0.061
         },
-        "fetched_at": "2026-12-03T06:51:55.541Z"
+        "fetched_at": "2026-12-03T12:10:29.132Z"
       }
     },
     {
@@ -723,11 +723,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.61,
-          "to": 0.61,
-          "relative_change": 0
+          "from": 0.6,
+          "to": 0.605,
+          "relative_change": 0.008
         },
-        "fetched_at": "2026-12-03T06:51:55.545Z"
+        "fetched_at": "2026-12-03T12:10:29.138Z"
       }
     },
     {
@@ -765,10 +765,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.595,
-          "to": 0.6,
-          "relative_change": 0.008
+          "to": 0.62,
+          "relative_change": 0.042
         },
-        "fetched_at": "2026-12-03T06:51:55.543Z"
+        "fetched_at": "2026-12-03T12:10:29.427Z"
       }
     },
     {
@@ -805,11 +805,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.585,
-          "to": 0.585,
-          "relative_change": 0
+          "from": 0.595,
+          "to": 0.565,
+          "relative_change": -0.05
         },
-        "fetched_at": "2026-12-03T06:51:55.834Z"
+        "fetched_at": "2026-12-03T12:10:29.400Z"
       }
     },
     {
@@ -847,10 +847,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.555,
-          "to": 0.565,
-          "relative_change": 0.018
+          "to": 0.555,
+          "relative_change": 0
         },
-        "fetched_at": "2026-12-03T06:51:55.843Z"
+        "fetched_at": "2026-12-03T12:10:29.422Z"
       }
     },
     {
@@ -887,11 +887,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.555,
+          "from": 0.56,
           "to": 0.56,
-          "relative_change": 0.009
+          "relative_change": 0
         },
-        "fetched_at": "2026-12-03T06:51:55.841Z"
+        "fetched_at": "2026-12-03T12:10:29.420Z"
       }
     },
     {
@@ -929,10 +929,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.46,
-          "to": 0.555,
-          "relative_change": 0.207
+          "to": 0.565,
+          "relative_change": 0.228
         },
-        "fetched_at": "2026-12-03T06:51:55.852Z"
+        "fetched_at": "2026-12-03T12:10:29.691Z"
       }
     },
     {
@@ -1012,9 +1012,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203",
           "espn_match": "Abha at Al Taawoun",
           "decimal": {
-            "home": 1.77,
-            "draw": 3.8,
-            "away": 4.4
+            "home": 1.83,
+            "draw": 3.65,
+            "away": 4.2
           },
           "opening": {
             "home": 1.83,
@@ -1022,19 +1022,19 @@
             "away": 3.95
           },
           "p_devig": {
-            "home": 0.535,
-            "draw": 0.249,
-            "away": 0.215
+            "home": 0.516,
+            "draw": 0.259,
+            "away": 0.225
           },
           "total": 2.5
         },
         "move_24h": {
           "side": "home",
           "from": 0.54,
-          "to": 0.535,
-          "relative_change": -0.009
+          "to": 0.515,
+          "relative_change": -0.046
         },
-        "fetched_at": "2026-12-03T06:51:56.114Z"
+        "fetched_at": "2026-12-03T12:10:29.678Z"
       }
     },
     {
@@ -1072,10 +1072,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.6,
-          "to": 0.53,
-          "relative_change": -0.117
+          "to": 0.555,
+          "relative_change": -0.075
         },
-        "fetched_at": "2026-12-03T06:51:56.005Z"
+        "fetched_at": "2026-12-03T12:10:29.689Z"
       }
     },
     {
@@ -1171,9 +1171,9 @@
           "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203",
           "espn_match": "Al Ettifaq at Al Shabab",
           "decimal": {
-            "home": 1.87,
-            "draw": 4,
-            "away": 3.7
+            "home": 1.95,
+            "draw": 3.9,
+            "away": 3.35
           },
           "opening": {
             "home": 1.69,
@@ -1181,19 +1181,19 @@
             "away": 4.2
           },
           "p_devig": {
-            "home": 0.507,
-            "draw": 0.237,
-            "away": 0.256
+            "home": 0.48,
+            "draw": 0.24,
+            "away": 0.28
           },
           "total": 3.5
         },
         "move_24h": {
           "side": "home",
           "from": 0.525,
-          "to": 0.515,
-          "relative_change": -0.019
+          "to": 0.495,
+          "relative_change": -0.057
         },
-        "fetched_at": "2026-12-03T06:51:56.128Z"
+        "fetched_at": "2026-12-03T12:10:29.699Z"
       }
     },
     {
@@ -1255,10 +1255,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.795,
-          "to": 0.795,
-          "relative_change": 0
+          "to": 0.785,
+          "relative_change": -0.013
         },
-        "fetched_at": "2026-12-03T06:51:56.128Z"
+        "fetched_at": "2026-12-03T12:10:29.989Z"
       }
     },
     {
@@ -1311,11 +1311,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.775,
-          "to": 0.765,
-          "relative_change": -0.013
+          "from": 0.765,
+          "to": 0.775,
+          "relative_change": 0.013
         },
-        "fetched_at": "2026-12-03T06:51:56.403Z"
+        "fetched_at": "2026-12-03T12:10:29.978Z"
       }
     },
     {
@@ -1434,10 +1434,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.745,
-          "to": 0.745,
-          "relative_change": 0
+          "to": 0.705,
+          "relative_change": -0.054
         },
-        "fetched_at": "2026-12-03T06:51:56.403Z"
+        "fetched_at": "2026-12-03T12:10:29.965Z"
       }
     },
     {
@@ -1482,11 +1482,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.655,
+          "from": 0.65,
           "to": 0.675,
-          "relative_change": 0.031
+          "relative_change": 0.038
         },
-        "fetched_at": "2026-12-03T06:51:56.403Z"
+        "fetched_at": "2026-12-03T12:10:29.978Z"
       }
     },
     {
@@ -1547,11 +1547,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.465,
+          "from": 0.69,
           "to": 0.665,
-          "relative_change": 0.43
+          "relative_change": -0.036
         },
-        "fetched_at": "2026-12-03T06:51:56.674Z"
+        "fetched_at": "2026-12-03T12:10:30.256Z"
       }
     },
     {
@@ -1616,7 +1616,7 @@
           "to": 0.655,
           "relative_change": 0
         },
-        "fetched_at": "2026-12-03T06:51:56.680Z"
+        "fetched_at": "2026-12-03T12:10:30.297Z"
       }
     },
     {
@@ -1669,11 +1669,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.66,
-          "to": 0.645,
-          "relative_change": -0.023
+          "from": 0.665,
+          "to": 0.705,
+          "relative_change": 0.06
         },
-        "fetched_at": "2026-12-03T06:51:56.682Z"
+        "fetched_at": "2026-12-03T12:10:30.298Z"
       }
     },
     {
@@ -1922,10 +1922,10 @@
         "move_24h": {
           "side": "away",
           "from": 0.615,
-          "to": 0.605,
-          "relative_change": -0.016
+          "to": 0.625,
+          "relative_change": 0.016
         },
-        "fetched_at": "2026-12-03T06:51:56.890Z"
+        "fetched_at": "2026-12-03T12:10:30.279Z"
       }
     },
     {
@@ -2035,11 +2035,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.62,
-          "to": 0.585,
-          "relative_change": -0.056
+          "from": 0.6,
+          "to": 0.575,
+          "relative_change": -0.042
         },
-        "fetched_at": "2026-12-03T06:51:57.204Z"
+        "fetched_at": "2026-12-03T12:10:30.572Z"
       }
     },
     {
@@ -2092,11 +2092,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.585,
-          "to": 0.565,
-          "relative_change": -0.034
+          "from": 0.54,
+          "to": 0.575,
+          "relative_change": 0.065
         },
-        "fetched_at": "2026-12-03T06:51:57.206Z"
+        "fetched_at": "2026-12-03T12:10:30.571Z"
       }
     },
     {
@@ -2149,11 +2149,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.405,
-          "to": 0.56,
-          "relative_change": 0.383
+          "from": 0.56,
+          "to": 0.565,
+          "relative_change": 0.009
         },
-        "fetched_at": "2026-12-03T06:51:57.206Z"
+        "fetched_at": "2026-12-03T12:10:30.568Z"
       }
     },
     {
@@ -2263,11 +2263,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.555,
-          "to": 0.535,
-          "relative_change": -0.036
+          "from": 0.55,
+          "to": 0.565,
+          "relative_change": 0.027
         },
-        "fetched_at": "2026-12-03T06:51:57.455Z"
+        "fetched_at": "2026-12-03T12:10:30.559Z"
       }
     },
     {
@@ -2312,11 +2312,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.55,
+          "from": 0.555,
           "to": 0.525,
-          "relative_change": -0.045
+          "relative_change": -0.054
         },
-        "fetched_at": "2026-12-03T06:51:57.666Z"
+        "fetched_at": "2026-12-03T12:10:30.838Z"
       }
     },
     {
@@ -2361,11 +2361,11 @@
       "data": {
         "move_24h": {
           "side": "home",
-          "from": 0.485,
-          "to": 0.51,
-          "relative_change": 0.052
+          "from": 0.48,
+          "to": 0.455,
+          "relative_change": -0.052
         },
-        "fetched_at": "2026-12-03T06:51:57.473Z"
+        "fetched_at": "2026-12-03T12:10:30.827Z"
       }
     },
     {
@@ -2491,11 +2491,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.5,
-          "to": 0.495,
-          "relative_change": -0.01
+          "from": 0.505,
+          "to": 0.475,
+          "relative_change": -0.059
         },
-        "fetched_at": "2026-12-03T06:51:57.943Z"
+        "fetched_at": "2026-12-03T12:10:30.853Z"
       }
     },
     {
@@ -2629,11 +2629,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.455,
-          "to": 0.475,
-          "relative_change": 0.044
+          "from": 0.45,
+          "to": 0.515,
+          "relative_change": 0.144
         },
-        "fetched_at": "2026-12-03T06:51:57.936Z"
+        "fetched_at": "2026-12-03T12:10:30.720Z"
       }
     },
     {
@@ -2686,11 +2686,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.44,
-          "to": 0.465,
-          "relative_change": 0.057
+          "from": 0.455,
+          "to": 0.485,
+          "relative_change": 0.066
         },
-        "fetched_at": "2026-12-03T06:51:58.170Z"
+        "fetched_at": "2026-12-03T12:10:31.139Z"
       }
     },
     {
@@ -2825,10 +2825,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.435,
-          "to": 0.435,
-          "relative_change": 0
+          "to": 0.445,
+          "relative_change": 0.023
         },
-        "fetched_at": "2026-12-03T06:51:58.448Z"
+        "fetched_at": "2026-12-03T12:10:31.126Z"
       }
     },
     {
@@ -2939,10 +2939,10 @@
         "move_24h": {
           "side": "home",
           "from": 0.395,
-          "to": 0.385,
-          "relative_change": -0.025
+          "to": 0.425,
+          "relative_change": 0.076
         },
-        "fetched_at": "2026-12-03T06:51:58.445Z"
+        "fetched_at": "2026-12-03T12:10:31.113Z"
       }
     },
     {
@@ -2987,11 +2987,11 @@
       "data": {
         "move_24h": {
           "side": "away",
-          "from": 0.445,
-          "to": 0.38,
-          "relative_change": -0.146
+          "from": 0.42,
+          "to": 0.365,
+          "relative_change": -0.131
         },
-        "fetched_at": "2026-12-03T06:51:58.721Z"
+        "fetched_at": "2026-12-03T12:10:31.118Z"
       }
     },
     {
@@ -3041,6 +3041,47 @@
           "relative_change": 0.431
         },
         "fetched_at": "2026-12-03T06:51:58.730Z"
+      }
+    },
+    {
+      "id": "1490456",
+      "league": "DEL",
+      "sport": "ice_hockey",
+      "event": "DEL: Straubing Tigers vs. Augsburger Panther",
+      "home": "Straubing Tigers",
+      "away": "Augsburger Panther",
+      "start": "2026-12-03T18:30:00.000Z",
+      "coverage": 2,
+      "p_market": {
+        "home": 0.645,
+        "draw": 0,
+        "away": 0.355
+      },
+      "p_first": {
+        "home": 0.645,
+        "draw": 0,
+        "away": 0.355
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Moneyline",
+          "selection": "Straubing Tigers",
+          "p_market": 0.645,
+          "fair_odds": 1.55
+        }
+      ],
+      "legs_first": {
+        "home": 0.645
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.615,
+          "to": 0.645,
+          "relative_change": 0.049
+        },
+        "fetched_at": "2026-12-03T12:10:31.421Z"
       }
     }
   ]
