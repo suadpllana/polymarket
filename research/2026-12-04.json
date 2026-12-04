@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-04",
+  "researched_at": "2026-12-04T06:58:14Z",
+  "summary": "Slip: PSG to win at Toulouse (DraftKings de-vigs to 66.9%, PSG without Kvaratskhelia and Doué, Aston Villa next) plus Under 5.5 goals in Bayern v Paderborn (Bayern without Kane, Musiala, Neuer and Kimmich; DraftKings' 4.5 total has moved toward fewer goals). Also medium: Sporting v Marítimo (Over 1.5 and Under 4.5 views; Sporting's win price is below the range) and Team Liquid v OG (Thunderpick about 78%). Low: Al Ahli (three defenders out, ACL next week), RISE v Aurora (no independent price). Esports games FURIA v THE ONE and 1win v CyberHero are still being checked.",
+  "games": [
+    {
+      "id": "1465009",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.82,
+        "draw": 0.12,
+        "away": 0.06
+      },
+      "checks": {
+        "team_news": "Bayern out: Kimmich (suspended), Neuer (foot), Urbig (head injury from the 6-1 cup win over Hertha), Kane (ankle), Musiala (thigh), Laimer and Saibari (ankle); Davies and Gnabry (hamstrings) out or doubtful; Upamecano a knee doubt; Olise and Luis Díaz fit. Sven Ulreich starts in goal. Paderborn report no injuries or suspensions (Yahoo/Bulinews, Goal, The Football Faithful, 3 Dec). Kompany's press conference read via press reports.",
+        "lineups": "Not confirmed. Bundesliga.com predicts Ulreich; Ito, Kim, Tah, Stanišić; Bischof, Pavlović; Karl, Olise, Brown; Díaz; The Football Faithful predicts the same pattern with Ulreich. Paderborn 3-4-2-1 with Noll and Tigges in both.",
+        "rotation": "Bayern beat Hertha 6-1 in the cup; next Slavia Prague at home in the Champions League (Tue 8 Dec, Bundesliga.com and Sportschau). Squad so thin that Kompany said selection discussions are limited; no planned rotation reported. Paderborn lost 0-4 at Leverkusen, then beat Schalke 8-1.",
+        "motivation": "Bayern 2nd, 23 pts (6W 5D, unbeaten); Kompany: 'every match is now a final'. Paderborn 11th, 13 pts, newly promoted, winless away. Not a derby; no manager change found.",
+        "form": "Bayern unbeaten in the league and 20 home games; a three-game winless run across competitions before the 6-1 cup win. Paderborn 3W 4D 4L, no away win. No xG found.",
+        "h2h": "No recent meeting relevant to the current squads found.",
+        "odds": "DraftKings (ESPN) 1.13/8.0/13.0, de-vigged about 81.4/11.5/7.1, about 4 points below Polymarket's 85.5%. Opened 1.04/11/17; the drift is explained by the absences (Kane, Musiala, Neuer, Kimmich, Urbig) and Paderborn's 8-1. Polymarket rose 83.5% to 85.5% in 24h. No second book, no Stake/Rainbet price. DraftKings total 4.5: Over opened -120 and is now +115, so the market has moved toward fewer goals since the absences became known.",
+        "models": "No model available (ClubElo returned 503).",
+        "venue_weather": "Allianz Arena, Munich; Bayern the real home side; 19:30 UTC. No weather or pitch problems found."
+      },
+      "reason": "Bayern clear favourites but heavily depleted (Kane, Musiala, Neuer, Kimmich out; Ulreich in goal; Upamecano doubtful) with Slavia on Tuesday, against a Paderborn side fresh from an 8-1. DraftKings 81.4%; Bayern set to 82% and the draw raised to 12%. Medium: the DraftKings drift is explained and the price is within about 4 points. View: Under 5.5 total goals (market 72.5%) is backed: with no Kane or Musiala the attack is weakened and the DraftKings 4.5 total has moved from Over -120 to +115. Team-goals and handicap legs, and Over or both-teams-to-score legs (a 1-0 or 1-1 is the main risk), are left out.",
+      "main_risk": "A weakened Bayern fail to break down a compact Paderborn or concede on a set piece or counter.",
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-bayern-muenchen-vs-sc-paderborn-07/lineup",
+        "https://sports.yahoo.com/soccer/articles/bayern-munich-vs-paderborn-preview-222700960.html",
+        "https://sports.yahoo.com/soccer/articles/kompany-provides-updates-urbig-upamecano-093000947.html",
+        "https://www.goal.com/en/news/vincent-kompany-bayern-munich-paderborn-michael-olise-jonas-urbig/blt5a8b61e3900c869d",
+        "https://thefootballfaithful.com/bayern-munich-vs-paderborn-match-preview/",
+        "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/ma12517821/bayern-muenchen_slavia-praha/spiel-spiele-und-ergebnisse",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261204"
+      ],
+      "views": {
+        "ou_5.5_under": 0.75
+      },
+      "prices": []
+    },
+    {
+      "id": "1500931",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1501324",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1465085",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.14,
+        "draw": 0.205,
+        "away": 0.655
+      },
+      "checks": {
+        "team_news": "Sports Mole (4 Dec): Toulouse's Rasmus Nicolaisen (knee, off at half-time v Rennes) questionable and Rafik Messali doubtful (leg). PSG without Kvaratskhelia and Doué (reported cruciate ligament tears); Nuno Mendes (leg) and Alessandro Longoni (thigh) doubtful. No L'Équipe/Foot Mercato/Le Parisien piece for this game found; official squad lists and PSG's press conference not confirmed.",
+        "lineups": "Single predicted XI (Sports Mole): Toulouse Restes; Diallo, McKenzie, Koumbassa, Tapé; Jorgensen, Casseres, Sigur, Oppong; Russell-Rowe, Tengstedt. PSG Safonov; Hakimi, Marquinhos, Pacho, Digne; Zaïre-Emery, Vitinha, Fernández; Akliouche, Dembélé, Godts. No second source; PSG's front line uncertain.",
+        "rotation": "psg.fr calendar: this game Fri 4 Dec, then Aston Villa away in the Champions League (Tue 8 Dec), Paris FC (12 Dec), the Intercontinental Cup final (15/16 Dec). Last match 2-2 v Roma in the Champions League (25 Nov per Flashscore). Some rotation plausible; no statement or XI showing 5+ changes.",
+        "motivation": "PSG lead Ligue 1 by 6 points after six straight league wins; Toulouse 10th after beating Rennes 3-2, no relegation pressure. Not a derby; no manager change found (not specifically checked).",
+        "form": "Toulouse last six league W D L W D W (3-2 v Rennes); Sports Mole calls their defence vulnerable. PSG last six W W W W D W, six straight league wins including 2-0 v Lorient. No xG found.",
+        "h2h": "Toulouse 3-6 PSG (30 Aug 2025, maxifoot) and PSG 3-1 Toulouse (Apr 2026, culturepsg); earlier PSG wins from snippets not verified. Draws not a pattern in the small sample.",
+        "odds": "DraftKings (ESPN) 6.5/5.25/1.43, de-vigged 14.8/18.3/66.9 (opened 5.25/4.7/1.5, PSG shortened). Polymarket 13.7/18.7/67.7, within 1 point on PSG; 24h move +1.5%. No second bookmaker, no Stake/Rainbet price.",
+        "models": "ClubElo: PSG 1989, Toulouse 1704 (about 285 points), roughly a mid-60s to low-70s win chance with a draw near 20% after home advantage.",
+        "venue_weather": "Stadium de Toulouse, Toulouse the real home side; Fri 20:45 local (19:45 UTC). Weather not checked; no problem reported."
+      },
+      "reason": "DraftKings agrees with Polymarket within a point and ClubElo supports a clear PSG favourite. Took about 2 points off PSG for the 60-70% band's record, a Champions League trip to Aston Villa on 8 Dec, Kvaratskhelia and Doué out, and single-source team news and lineup. Draw 20.5%, under the 25% limit. Medium.",
+      "main_risk": "PSG rotate ahead of Aston Villa and the game ends level against a deep Toulouse, or Toulouse nick it.",
+      "sources": [
+        "https://www.sportsmole.co.uk/football/toulouse/preview/toulouse-vs-psg-prediction-team-news-lineups_610307.html",
+        "https://www.psg.fr/football-masculin/calendrier/season/2026-2027?period=Dec",
+        "http://clubelo.com/PSG",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261204",
+        "https://www.maxifoot.fr/football/article-62285.htm",
+        "https://www.flashscore.fr/match/football/as-roma-zVqqL0ma/psg-CjhkPw0k/?mid=v74Mijwo"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1500905",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1500932",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1501325",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1465143",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1465045",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1465156",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.82,
+        "draw": 0.12,
+        "away": 0.06
+      },
+      "checks": {
+        "team_news": "Sporting: striker Fotis Ioannidis (left-leg pain) not being risked per Record, treated as out by O Jogo. Paulo Fonseca replaced Rui Borges on 4 Nov (about 30 days ago) and changed the captains this week. Marítimo without Romain Correia and Raphael Guzzo (sent off v Nacional on 27 Nov); a zerozero summary also lists Yellu Santiago, Ibrahim Alani and Rafael Fernandes out (page itself 403).",
+        "lineups": "No official XIs. O Jogo expects changes after the 0-2 at Porto (Luís Guilherme likely in, Irankunda possible, João Simões and Pedro Lima pushing). Marítimo's XI not found; one lineup source only.",
+        "rotation": "Sporting lost 0-2 at Porto (29 Nov) after 2-2 v Man United in the Champions League (25 Nov); next Roma away in the Champions League (Tue 8 Dec), where they are 9th on 10 points. Some changes expected, none confirmed at 5+. Marítimo last played 27 Nov (1-2 v Nacional).",
+        "motivation": "Sporting 3rd on 24 pts, 12 behind Porto and 7 behind Benfica; O Jogo says Fonseca wants a strong reaction. Marítimo 16th, 8 pts from 11 (ESPN table). Not a derby.",
+        "form": "ESPN league results: Sporting 2.00 scored and 1.08 conceded per game, 11 of 12 games with 2+ goals, 11 of 12 with 4 or fewer; recent L 0-2 at Porto, W 1-0 Moreirense, W 2-0 at Casa Pia, L 1-2 Viseu. Marítimo 0.91 scored and 2.09 conceded, 10 of 11 with 2+ goals, 10 of 11 with 4 or fewer; DLLLL, lost 0-5 at Vitória. No xG.",
+        "h2h": "Sporting beat Marítimo 2-1 in the Taça da Liga earlier this season (Football Whispers). Marítimo defend deep and counter but concede freely.",
+        "odds": "DraftKings (ESPN) 1.13/8.50/17.0, de-vigged about 83.3/11.1/5.6 (opened 1.17/7.0/11.0), total 3.5. Oddslot: Mostbet 1.17/7.00/17.0, BetWinner 1.14/9.55/21.0, 22Bet 1.18/8.00/19.0, consistent with Polymarket 85.4% within about 3 points. Over 1.5 at 1.12 (Oddslot, book unnamed) and Over 2.5 at 1.44 (Football Whispers). Polymarket +1.2% in 24h.",
+        "models": "No usable bookmaker-free model (ClubElo 503; Football Whispers predicts 3-0 without probabilities).",
+        "venue_weather": "Estádio José Alvalade, Lisbon, Sporting at home; referee Luís Godinho. No weather or pitch issue found."
+      },
+      "reason": "Trimmed Sporting to 82% (draw 12%) for a new manager, the 0-2 at Porto, expected changes with Ioannidis out, and Roma on Tuesday; Marítimo are 16th, on 1 point from 5 and missing two suspended players. Views: Over 1.5 (21 of 23 league games by these sides had 2+ goals; Over 1.5 trades near 1.12) and Under 4.5 (21 of 23 had 4 or fewer; DraftKings line 3.5). Over 2.5 and handicaps left out. Medium.",
+      "main_risk": "A flat, rotated Sporting dropping points, a 1-1 or a Marítimo counter-attack win; a 1-0 scrape (loses Over 1.5) is the less likely version, and only a 5+ goal rout beats Under 4.5.",
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261204",
+        "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/sporting-regressa-aos-treinos-com-um-jogador-ainda-de-fora-as-novidades-da-operacao-maritimo",
+        "https://www.ojogo.pt/futebol/artigo/mudancas-a-vista-no-onze-do-sporting-para-o-jogo-contra-o-maritimo/18154866",
+        "https://footballwhispers.com/blog/sporting-lisbon-vs-maritimo-prediction-4-12-2026/",
+        "https://www.abola.pt/noticias/maritimo-tem-duas-baixas-garantidas-para-o-jogo-com-o-sporting-2026112918305405652",
+        "https://leonino.pt/arbitro-que-teve-nota-2-no-famalicao-sporting-nomeado-para-o-jogo-com-o-maritimo",
+        "https://oddslot.com/football/match/liga-portugal/sporting-cp/maritimo/4-dec-2026/"
+      ],
+      "views": {
+        "ou_1.5_over": 0.86,
+        "ou_4.5_under": 0.81
+      },
+      "prices": []
+    },
+    {
+      "id": "1503304",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1484386",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.76,
+        "draw": 0.16,
+        "away": 0.08
+      },
+      "checks": {
+        "team_news": "Goal (citing Arriyadiyah): Roger Ibañez and Zakaria Hawsawi not fully fit and winger Saleh Abu Al-Shamat out, so Al Ahli are short in defence. No Al Faisaly team news found.",
+        "lineups": "No named predicted XI; Starting11 shows formations only; confirmed XIs about an hour before kick-off.",
+        "rotation": "Al Ahli lost 3-2 at Al-Shamal (ACL Elite, 23 Nov) and beat Al-Taawoun 3-1 (28 Nov); next Shabab Al Ahli at home (ACL Elite, 8 Dec) and Al Ittihad away (11 Dec). Congested; rotation plausible, no expected changes reported.",
+        "motivation": "Al Ahli 4th, 27 pts from 13 (GD +13), 4-6 behind Al Hilal; Vavel (possibly stale) has Al Faisaly 15th on 8 pts, near relegation. Not a derby; no manager change found.",
+        "form": "Al Ahli: L 1-6 at Al Shabab, D 0-0 at Al-Sadd (ACL), W 3-1 Al Nassr, L 2-3 at Al-Shamal (ACL), W 3-1 Al-Taawoun; 34 scored and 21 conceded in 13 league games. Al Faisaly DDLLD (1W 5D 5L).",
+        "h2h": "Starting11: 17 meetings, Al Ahli 11, Faisaly 3, draws 3; latest 2-2 (Apr 2023).",
+        "odds": "DraftKings (ESPN) 1.24/6.5/9.5, de-vigged about 75.8/14.4/9.9 (opened 1.26/6.0/8.5); Polymarket 78.6/13.7/7.7, up from 76.5% in 24h. One bookmaker only.",
+        "models": "Starting11 xGenius 77/13/10 with a 3-1 forecast.",
+        "venue_weather": "Prince Abdullah Al-Faisal Sports City Stadium, Jeddah (Al Ahli's home), 15:15 UTC. No weather or pitch concerns found."
+      },
+      "reason": "Trimmed to DraftKings (75.8%) and xGenius (77%): Al Ahli are short in defence (Ibañez, Hawsawi, Abu Al-Shamat), face an ACL game on 8 Dec and an Ittihad trip, concede regularly, and no lineups or Faisaly team news were found. Low.",
+      "main_risk": "A rotated or weakened Al Ahli held by a deep, draw-prone Faisaly or caught on the counter.",
+      "sources": [
+        "https://starting11.com/fixtures/al-ahli-jeddah-vs-al-faisaly-fc",
+        "https://www.goal.com/en/news/after-ibanez-and-hawsawi-al-ahli-lose-another-player-for-al-faisaly-clash/blt2f52dc54fe2266f8",
+        "https://www.fotmob.com/teams/2530/overview/al-ahli",
+        "https://www.vavel.com/en-us/data/saudi-pro-league/standings/",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261204"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1503303",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.78,
+        "draw": 0.0,
+        "away": 0.22
+      },
+      "checks": {
+        "team_news": "esport.vision's DreamLeague S30 page (read 4 Dec): Liquid miCKe, Malr1ne, Wisper, Boxi, tOfu; OG Natsumi, Topson, SSS, OneJey, skem; no stand-ins for either (only Pyw for Tidebound). No injury or illness news found; team social accounts not read.",
+        "lineups": "esport.vision and Liquipedia (snippet) list the same fives; draft and veto unknown.",
+        "rotation": "Liquid 2-0 v CyberHero (2 Dec) and 2-0 v LGD (3 Dec), 4-0 on maps. OG 2-0 v Tidebound and 2-1 v DO KONCA (one three-map series yesterday). Round 3, Bo3, 14:30 UTC.",
+        "motivation": "Swiss stage, 24 teams, 6 rounds, top 8 advance; both 2-0, winner goes 3-0. Both have much to play for. $750k Tier 1 event.",
+        "form": "Liquid won BLAST Slam IX (3-2 v Team Yandex per a search summary); ensigame lists them 1st (+4 maps, ENSI.Score 1844). OG 2-0 with 4-1 maps, 6th (+3, 1680).",
+        "h2h": "Liquid beat OG 2-0 at DreamLeague S26 (May 2025, Sportschau); later meetings at BLAST Slam VI (Feb 2026) and PARI Universe 2026 (30 Oct, Strafe) with results not read.",
+        "odds": "Thunderpick via esport.vision: Liquid 1.20 / OG 4.19, de-vigged about 77.7/22.3; Polymarket 78.5%, unchanged since listing. One bookmaker only.",
+        "models": "No probability model; ensigame ENSI.Score 1844 v 1680 points the same way.",
+        "venue_weather": "Online on European servers (esport.vision); best-of-three, no draw; patch not stated on pages read."
+      },
+      "reason": "Thunderpick de-vigs to about 77.7%, matching Polymarket 78.5%. Liquid are BLAST Slam IX champions, 4-0 on maps here and rated higher; OG dropped a map yesterday. Trimmed to 78% for one bookmaker and Bo3 variance. Medium.",
+      "main_risk": "OG take a 2-1 on a favourable draft in a decider, with Liquid's 4-0 run having come against weaker sides.",
+      "sources": [
+        "https://esport.vision/news/dreamleague-season-30-teams-format-schedule-results",
+        "https://esport.vision/news/dreamleague-season-30-round-2-schedule-matchups",
+        "https://esport.vision/tournament.html?lp=DreamLeague%2F30",
+        "https://ensigame.com/tournaments/dota-2/2026-dreamleague-season-30-dl-s30",
+        "https://liquipedia.net/dota2/DreamLeague/30",
+        "https://dotesports.com/dota-2/news/dreamleague-season-30-schedule-results-standings-teams-and-how-to-watch",
+        "https://www.strafe.com/match/team-liquid-vs-og-lb-quarterfinals-pari-universe-2026-47c166/"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1503302",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1503301",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.245,
+        "draw": 0.0,
+        "away": 0.755
+      },
+      "checks": {
+        "team_news": "No injury or illness reports. esport.vision lists RISE (SEA, formerly Royal Bear) as Ghost, MidOne, Raven, TIMS, xNova with womy registered as a stand-in (not confirmed playing); Aurora skiter, Mikoto, Ws, Mira, kaori, no stand-in.",
+        "lineups": "No confirmed lineup; single roster source (esport.vision).",
+        "rotation": "Swiss round 3. RISE lost 0-2 to PARIVISION on 3 Dec (short maps); Aurora beat HULIGANI 2-0. Aurora's round 1 loss to PlayTime had two 60+ minute maps.",
+        "motivation": "Both 1-1; winner goes 2-1, loser 1-2. Eight of 24 advance after six rounds.",
+        "form": "RISE: beat GamerLegion 2-1, lost 0-2 to PARIVISION (17th on esport.vision). Aurora: lost 1-2 to PlayTime, beat HULIGANI 2-0 (7th); DreamLeague S29 runners-up.",
+        "h2h": "No head-to-head found; style and map pool not researched.",
+        "odds": "No independent bookmaker price found (esport.vision, bo3.gg, Hawk Live, GosuGamers). Polymarket Aurora 75.5%, up from 73.5% in 24h.",
+        "models": "No rating model; esport.vision rank 7th v 17th only.",
+        "venue_weather": "Online; 11:00 UTC; best-of-three, no draw; patch 7.42a (24 Nov)."
+      },
+      "reason": "Aurora stronger on rank and recent pedigree, but no independent price or model to check the 75.5% market and real Bo3 variance. Left at the market, low.",
+      "main_risk": "RISE draft well on the new patch and win the series, as PlayTime did against Aurora in round 1.",
+      "sources": [
+        "https://esport.vision/news/dreamleague-season-30-teams-format-schedule-results",
+        "https://esport.vision/tournament.html?lp=DreamLeague%2F30",
+        "https://teamsmurf.com/dreamleague-season-30-results-day-1-2/",
+        "https://fieldlevelmedia.com/esports/six-teams-move-to-2-0-at-dreamleague-season-30/",
+        "https://liquipedia.net/dota2/DreamLeague/30/Group_Stage"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1495968",
+      "exclude": true,
+      "skipped": true
+    }
+  ]
+}
