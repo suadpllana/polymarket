@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "researched_at": "2026-12-04T06:58:14Z",
-  "summary": "Slip: PSG to win at Toulouse (DraftKings de-vigs to 66.9%, PSG without Kvaratskhelia and Doué, Aston Villa next) plus Under 5.5 goals in Bayern v Paderborn (Bayern without Kane, Musiala, Neuer and Kimmich; DraftKings' 4.5 total has moved toward fewer goals). Also medium: Sporting v Marítimo (Over 1.5 and Under 4.5 views; Sporting's win price is below the range) and Team Liquid v OG (Thunderpick about 78%). Low: Al Ahli (three defenders out, ACL next week), RISE v Aurora (no independent price). Esports games FURIA v THE ONE and 1win v CyberHero are still being checked.",
+  "researched_at": "2026-12-04T06:59:51Z",
+  "summary": "Slip: PSG to win at Toulouse (DraftKings de-vigs to 66.9%, PSG without Kvaratskhelia and Doué, Aston Villa next) plus Under 5.5 goals in Bayern v Paderborn (Bayern without Kane, Musiala, Neuer and Kimmich; DraftKings' 4.5 total has moved toward fewer goals). Also medium: Sporting v Marítimo (Over 1.5 and Under 4.5 views; Sporting's win price is below the range) and Team Liquid v OG (Thunderpick about 78%). Low: Al Ahli (three defenders out, ACL next week), RISE v Aurora (no independent price). FURIA v 1WIN (CS2 Major) is also medium (books 76-77%). Low: 1win v CyberHero (no price, form does not support 84%).",
   "games": [
     {
       "id": "1465009",
@@ -41,8 +41,36 @@
     },
     {
       "id": "1500931",
-      "exclude": true,
-      "skipped": true
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.775,
+        "draw": 0.0,
+        "away": 0.225
+      },
+      "checks": {
+        "team_news": "No injuries, illness or stand-ins reported (Legal Sports Betting 3 Dec; esport.vision rosters). FURIA: FalleN, YEKINDAR, yuurih, KSCERATO, molodoy. 1WIN (listed as 'THE ONE'): Ax1Le, nafany, fame, BELCHONOKK, ArtFr0st.",
+        "lineups": "Same fixture on Polymarket and esport.vision ('FURIA vs 1WIN'), PGL Major Singapore 2026 Stage 3 Round 3, best-of-three, 11:30 UTC (moved from an earlier start). Both sources show the same fives; vetoes unknown.",
+        "rotation": "One round per day. FURIA beat NIP 2-0 (2 Dec) and NAVI 2-1 (3 Dec); 1WIN beat Aurora 2-0 and Falcons 2-0. Both 2-0; the winner qualifies at 3-0, the loser drops to 2-1. 1WIN have also played Stages 1 and 2 (more matches in their legs).",
+        "motivation": "Both want the 3-0 qualification; a loss is not fatal for either. No rivalry; no coach change reported.",
+        "form": "FURIA: HLTV #1 in mid-November (esports.ru, 960 pts); BLAST Rivals wins over Falcons, Vitality, Legacy, BetBoom; two IEM Beijing losses to TheMongolZ. 1WIN: 5-1 in series at this Major (only loss 0-2 to G2), won Moscow Cyber Games; around 13th in an October ranking snapshot.",
+        "h2h": "No previous meeting (esport.vision). Map pool favours FURIA on Mirage, Dust II and Inferno; HLTV's veto simulator (via search summary) projects Inferno, Cache and Dust II.",
+        "odds": "Thunderpick (esport.vision) 1.22 / 3.80, de-vigged FURIA 75.7%; Legal Sports Betting (3 Dec) -475 / +315, about 77.4%; tips.gg 1.22 / 4.34. Polymarket 79.5%, 2-4 points above the books. Market created 3 Dec; moved 67.5% to 79.5% after FURIA's NAVI win (toward the favourite). Polymarket map 1 price 0.68. No Stake/Rainbet price.",
+        "models": "No model probability found (HLTV match page 403); HLTV ranking FURIA #1 v 1WIN about #13.",
+        "venue_weather": "LAN at Singapore Indoor Stadium (neutral Major venue); no home side."
+      },
+      "reason": "FURIA (HLTV #1, stronger map pool) against an in-form 1WIN. Books de-vig to 75.7-77.4%; set at 77.5%, 2 points below Polymarket, given the market's 12-point jump and 1WIN's 4-0 map run. Medium.",
+      "main_risk": "A Bo3 upset by a hot 1WIN: one lost map turns it into a decider.",
+      "sources": [
+        "https://polymarket.com/esports/cs2/pgl-major/cs2-furia-one6-2026-12-03",
+        "https://esport.vision/cs2/match/1817158-furia-vs-1win",
+        "https://www.legalsportsbetting.com/news/pgl-major-singapore-futures-odds-update-best-day-3-underdog-12-03-2026/",
+        "https://tips.gg/article/pgl-singapore-major-2026-stage-3-round-2-recap-round-3-betting-predictions-tournament-winner-event-story/",
+        "https://pley.gg/cs2/singapore-major-stage-3-day-one-matches/",
+        "https://esports.ru/counter-strike-2/news/furia-zanyali-pervoe-mesto-v-rejtinge-ot-hltv-16-11-2026/"
+      ],
+      "views": {},
+      "prices": []
     },
     {
       "id": "1501324",
@@ -146,8 +174,35 @@
     },
     {
       "id": "1503304",
-      "exclude": true,
-      "skipped": true
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.8,
+        "draw": 0.0,
+        "away": 0.2
+      },
+      "checks": {
+        "team_news": "No injury or stand-in news found. esport.vision lists 1w Team as Pure, bzm, 33, Ari, Whitemon and CyberHero as WoE, Ainkrad, bb3px, sematary, Htrd, no stand-ins; team channels not checked.",
+        "lineups": "Single roster source (esport.vision); Liquipedia and Dotesports returned 403.",
+        "rotation": "Both played on 2 and 3 Dec (1w at 14:30, CyberHero at 18:00 UTC per Hawk Live); CyberHero has a shorter turnaround to today's 14:30 slot. Best-of-three, no draw.",
+        "motivation": "DreamLeague S30 Swiss round 3, both 1-1 (1w 11th, CyberHero 13th per esport.vision); top eight advance; each win worth $2,500 and 100 EPT points.",
+        "form": "1w beat Froglings 2-1, lost 1-2 to NAVI; CyberHero lost 0-2 to Liquid, beat Team Resilience 2-1. esport.vision last-5: 1w 3 of 5, CyberHero 4 of 5; three-month player map win rates favour CyberHero (about 60-63% v 44-48%).",
+        "h2h": "No meeting in the last two years (esport.vision).",
+        "odds": "No independent bookmaker price (esport.vision lists Thunderpick odds for other 4 Dec series only). Polymarket 84.5% to 84% in 24h.",
+        "models": "No rating model; player map win rates lean CyberHero.",
+        "venue_weather": "Online event (DreamLeague S30, 2-13 Dec); no home side; patch not found."
+      },
+      "reason": "No independent price, model or confirmed lineup, and recent form does not support 84%. Shaded to 80%. Low.",
+      "main_risk": "CyberHero win a closer-than-priced best-of-three.",
+      "sources": [
+        "https://esport.vision/news/dreamleague-season-30-teams-format-schedule-results",
+        "https://esport.vision/upcoming-match.html?id=lp-5efbaf48e7d6",
+        "https://hawk.live/posts/dreamleague-season-30-schedule-standings-results",
+        "https://liquipedia.net/dota2/DreamLeague/30/Group_Stage",
+        "https://dotesports.com/dota-2/news/dreamleague-season-30-schedule-results-standings-teams-and-how-to-watch"
+      ],
+      "views": {},
+      "prices": []
     },
     {
       "id": "1484386",
