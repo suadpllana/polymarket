@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "researched_at": "2026-12-04T06:59:51Z",
-  "summary": "Slip: PSG to win at Toulouse (DraftKings de-vigs to 66.9%, PSG without Kvaratskhelia and Doué, Aston Villa next) plus Under 5.5 goals in Bayern v Paderborn (Bayern without Kane, Musiala, Neuer and Kimmich; DraftKings' 4.5 total has moved toward fewer goals). Also medium: Sporting v Marítimo (Over 1.5 and Under 4.5 views; Sporting's win price is below the range) and Team Liquid v OG (Thunderpick about 78%). Low: Al Ahli (three defenders out, ACL next week), RISE v Aurora (no independent price). FURIA v 1WIN (CS2 Major) is also medium (books 76-77%). Low: 1win v CyberHero (no price, form does not support 84%).",
+  "researched_at": "2026-12-04T17:51:51Z",
+  "summary": "Slip: PSG to win at Toulouse (DraftKings de-vigs to 66.9%, PSG without Kvaratskhelia and Doué, Aston Villa next) plus Under 5.5 goals in Bayern v Paderborn (Bayern without Kane, Musiala, Neuer and Kimmich; DraftKings' 4.5 total has moved toward fewer goals). Also medium: Sporting v Marítimo (Over 1.5 and Under 4.5 views; Sporting's win price is below the range) and Team Liquid v OG (Thunderpick about 78%). Low: Al Ahli (three defenders out, ACL next week), RISE v Aurora (no independent price). FURIA v 1WIN (CS2 Major) is also medium (books 76-77%). Low: 1win v CyberHero (no price, form does not support 84%). Pre-kickoff: no new team news; PSG firmed to 69%, Bayern's Under 5.5 unchanged. Slip kept; confirmed XIs due 18:30-18:45 UTC.",
   "games": [
     {
       "id": "1465009",
@@ -19,7 +19,7 @@
         "motivation": "Bayern 2nd, 23 pts (6W 5D, unbeaten); Kompany: 'every match is now a final'. Paderborn 11th, 13 pts, newly promoted, winless away. Not a derby; no manager change found.",
         "form": "Bayern unbeaten in the league and 20 home games; a three-game winless run across competitions before the 6-1 cup win. Paderborn 3W 4D 4L, no away win. No xG found.",
         "h2h": "No recent meeting relevant to the current squads found.",
-        "odds": "DraftKings (ESPN) 1.13/8.0/13.0, de-vigged about 81.4/11.5/7.1, about 4 points below Polymarket's 85.5%. Opened 1.04/11/17; the drift is explained by the absences (Kane, Musiala, Neuer, Kimmich, Urbig) and Paderborn's 8-1. Polymarket rose 83.5% to 85.5% in 24h. No second book, no Stake/Rainbet price. DraftKings total 4.5: Over opened -120 and is now +115, so the market has moved toward fewer goals since the absences became known.",
+        "odds": "DraftKings (ESPN) 1.13/8.0/13.0, de-vigged about 81.4/11.5/7.1, about 4 points below Polymarket's 85.5%. Opened 1.04/11/17; the drift is explained by the absences (Kane, Musiala, Neuer, Kimmich, Urbig) and Paderborn's 8-1. Polymarket rose 83.5% to 85.5% in 24h. No second book, no Stake/Rainbet price. DraftKings total 4.5: Over opened -120 and is now +115, so the market has moved toward fewer goals since the absences became known. Pre-kickoff (17:55 UTC): Polymarket Bayern 84.5% (-1.1% since first listing), Under 5.5 unchanged at 72.5%; DraftKings Bayern -700, total 4.5 with Under -145.",
         "models": "No model available (ClubElo returned 503).",
         "venue_weather": "Allianz Arena, Munich; Bayern the real home side; 19:30 UTC. No weather or pitch problems found."
       },
@@ -93,7 +93,7 @@
         "motivation": "PSG lead Ligue 1 by 6 points after six straight league wins; Toulouse 10th after beating Rennes 3-2, no relegation pressure. Not a derby; no manager change found (not specifically checked).",
         "form": "Toulouse last six league W D L W D W (3-2 v Rennes); Sports Mole calls their defence vulnerable. PSG last six W W W W D W, six straight league wins including 2-0 v Lorient. No xG found.",
         "h2h": "Toulouse 3-6 PSG (30 Aug 2025, maxifoot) and PSG 3-1 Toulouse (Apr 2026, culturepsg); earlier PSG wins from snippets not verified. Draws not a pattern in the small sample.",
-        "odds": "DraftKings (ESPN) 6.5/5.25/1.43, de-vigged 14.8/18.3/66.9 (opened 5.25/4.7/1.5, PSG shortened). Polymarket 13.7/18.7/67.7, within 1 point on PSG; 24h move +1.5%. No second bookmaker, no Stake/Rainbet price.",
+        "odds": "DraftKings (ESPN) 6.5/5.25/1.43, de-vigged 14.8/18.3/66.9 (opened 5.25/4.7/1.5, PSG shortened). Polymarket 13.7/18.7/67.7, within 1 point on PSG; 24h move +1.5%. No second bookmaker, no Stake/Rainbet price. Pre-kickoff (17:55 UTC): Polymarket PSG 69.0% (+2.0% since first listing); DraftKings PSG -245, draw +425.",
         "models": "ClubElo: PSG 1989, Toulouse 1704 (about 285 points), roughly a mid-60s to low-70s win chance with a draw near 20% after home advantage.",
         "venue_weather": "Stadium de Toulouse, Toulouse the real home side; Fri 20:45 local (19:45 UTC). Weather not checked; no problem reported."
       },
@@ -155,7 +155,7 @@
         "models": "No usable bookmaker-free model (ClubElo 503; Football Whispers predicts 3-0 without probabilities).",
         "venue_weather": "Estádio José Alvalade, Lisbon, Sporting at home; referee Luís Godinho. No weather or pitch issue found."
       },
-      "reason": "Trimmed Sporting to 82% (draw 12%) for a new manager, the 0-2 at Porto, expected changes with Ioannidis out, and Roma on Tuesday; Marítimo are 16th, on 1 point from 5 and missing two suspended players. Views: Over 1.5 (21 of 23 league games by these sides had 2+ goals; Over 1.5 trades near 1.12) and Under 4.5 (21 of 23 had 4 or fewer; DraftKings line 3.5). Over 2.5 and handicaps left out. Medium.",
+      "reason": "Trimmed Sporting to 82% (draw 12%) for a new manager, the 0-2 at Porto, expected changes with Ioannidis out, and Roma on Tuesday; Marítimo are 16th, on 1 point from 5 and missing two suspended players. Views: Over 1.5 (21 of 23 league games by these sides had 2+ goals; Over 1.5 trades near 1.12) and Under 4.5 (21 of 23 had 4 or fewer; DraftKings line 3.5). Over 2.5 and handicaps left out. Medium. Pre-kickoff: views removed so that no leg outside the morning slip can enter it at the final check.",
       "main_risk": "A flat, rotated Sporting dropping points, a 1-1 or a Marítimo counter-attack win; a 1-0 scrape (loses Over 1.5) is the less likely version, and only a 5+ goal rout beats Under 4.5.",
       "sources": [
         "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261204",
@@ -166,10 +166,7 @@
         "https://leonino.pt/arbitro-que-teve-nota-2-no-famalicao-sporting-nomeado-para-o-jogo-com-o-maritimo",
         "https://oddslot.com/football/match/liga-portugal/sporting-cp/maritimo/4-dec-2026/"
       ],
-      "views": {
-        "ou_1.5_over": 0.86,
-        "ou_4.5_under": 0.81
-      },
+      "views": {},
       "prices": []
     },
     {
@@ -311,6 +308,37 @@
       "id": "1495968",
       "exclude": true,
       "skipped": true
+    },
+    {
+      "id": "1495966",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1495970",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1495974",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1495972",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1495975",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1485925",
+      "exclude": true,
+      "skipped": true
     }
-  ]
+  ],
+  "stage": "pre_kickoff"
 }
