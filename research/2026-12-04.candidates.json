@@ -1,0 +1,1179 @@
+{
+  "date": "2026-12-04",
+  "window": {
+    "start": "2026-12-04T07:21:35.803Z",
+    "end": "2026-12-04T22:00:00.000Z"
+  },
+  "games_in_window": 43,
+  "games": [
+    {
+      "id": "1465009",
+      "league": "Bundesliga",
+      "sport": "football",
+      "event": "FC Bayern München vs. SC Paderborn 07",
+      "home": "FC Bayern München",
+      "away": "SC Paderborn 07",
+      "start": "2026-12-04T19:30:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.8549,
+        "draw": 0.0948,
+        "away": 0.0504
+      },
+      "p_first": {
+        "home": 0.8549,
+        "draw": 0.0948,
+        "away": 0.0504
+      },
+      "legs_in_range": [
+        {
+          "key": "ah_home_-1.5",
+          "label": "Handicap",
+          "selection": "FC Bayern München -1.5",
+          "p_market": 0.685,
+          "fair_odds": 1.46
+        },
+        {
+          "key": "ah_away_+3.5",
+          "label": "Handicap",
+          "selection": "SC Paderborn 07 +3.5",
+          "p_market": 0.695,
+          "fair_odds": 1.44
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.815,
+          "fair_odds": 1.23
+        },
+        {
+          "key": "ou_3.5_over",
+          "label": "Total goals",
+          "selection": "Over 3.5",
+          "p_market": 0.635,
+          "fair_odds": 1.57
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "ou_5.5_under",
+          "label": "Total goals",
+          "selection": "Under 5.5",
+          "p_market": 0.725,
+          "fair_odds": 1.38
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.575,
+          "fair_odds": 1.74
+        },
+        {
+          "key": "tt_home_2.5_over",
+          "label": "FC Bayern München goals",
+          "selection": "Over 2.5",
+          "p_market": 0.685,
+          "fair_odds": 1.46
+        },
+        {
+          "key": "tt_home_3.5_under",
+          "label": "FC Bayern München goals",
+          "selection": "Under 3.5",
+          "p_market": 0.545,
+          "fair_odds": 1.83
+        },
+        {
+          "key": "tt_home_4.5_under",
+          "label": "FC Bayern München goals",
+          "selection": "Under 4.5",
+          "p_market": 0.73,
+          "fair_odds": 1.37
+        },
+        {
+          "key": "tt_away_0.5_over",
+          "label": "SC Paderborn 07 goals",
+          "selection": "Over 0.5",
+          "p_market": 0.595,
+          "fair_odds": 1.68
+        },
+        {
+          "key": "tt_away_1.5_under",
+          "label": "SC Paderborn 07 goals",
+          "selection": "Under 1.5",
+          "p_market": 0.76,
+          "fair_odds": 1.32
+        }
+      ],
+      "legs_first": {
+        "ah_home_-1.5": 0.685,
+        "ah_away_+3.5": 0.695,
+        "ou_2.5_over": 0.815,
+        "ou_3.5_over": 0.635,
+        "ou_4.5_under": 0.555,
+        "ou_5.5_under": 0.725,
+        "btts_yes": 0.575,
+        "tt_home_2.5_over": 0.685,
+        "tt_home_3.5_under": 0.545,
+        "tt_home_4.5_under": 0.73,
+        "tt_away_0.5_over": 0.595,
+        "tt_away_1.5_under": 0.76
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261204",
+          "espn_match": "SC Paderborn 07 at Bayern Munich",
+          "decimal": {
+            "home": 1.13,
+            "draw": 8,
+            "away": 13
+          },
+          "opening": {
+            "home": 1.04,
+            "draw": 11,
+            "away": 17
+          },
+          "p_devig": {
+            "home": 0.814,
+            "draw": 0.115,
+            "away": 0.071
+          },
+          "total": 4.5
+        },
+        "move_24h": {
+          "side": "home",
+          "from": 0.835,
+          "to": 0.855,
+          "relative_change": 0.024
+        },
+        "fetched_at": "2026-12-04T06:51:45.322Z"
+      }
+    },
+    {
+      "id": "1500931",
+      "league": "CS2",
+      "sport": "esports",
+      "event": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
+      "home": "FURIA",
+      "away": "THE ONE",
+      "start": "2026-12-04T11:30:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.795,
+        "draw": 0,
+        "away": 0.205
+      },
+      "p_first": {
+        "home": 0.795,
+        "draw": 0,
+        "away": 0.205
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "FURIA",
+          "p_market": 0.795,
+          "fair_odds": 1.26
+        }
+      ],
+      "legs_first": {
+        "home": 0.795
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.675,
+          "to": 0.795,
+          "relative_change": 0.178
+        },
+        "fetched_at": "2026-12-04T06:51:45.344Z"
+      }
+    },
+    {
+      "id": "1501324",
+      "league": "CS2",
+      "sport": "esports",
+      "event": "Counter-Strike: Team Falcons vs NIP (BO3) - PGL Major Singapore Stage 3",
+      "home": "Team Falcons",
+      "away": "NIP",
+      "start": "2026-12-04T07:30:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.695,
+        "draw": 0,
+        "away": 0.305
+      },
+      "p_first": {
+        "home": 0.695,
+        "draw": 0,
+        "away": 0.305
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Team Falcons",
+          "p_market": 0.695,
+          "fair_odds": 1.44
+        }
+      ],
+      "legs_first": {
+        "home": 0.695
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.675,
+          "to": 0.695,
+          "relative_change": 0.03
+        },
+        "fetched_at": "2026-12-04T06:51:45.799Z"
+      }
+    },
+    {
+      "id": "1465085",
+      "league": "Ligue 1",
+      "sport": "football",
+      "event": "Toulouse FC vs. Paris Saint-Germain FC",
+      "home": "Toulouse FC",
+      "away": "Paris Saint-Germain FC",
+      "start": "2026-12-04T19:45:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.1366,
+        "draw": 0.1868,
+        "away": 0.6766
+      },
+      "p_first": {
+        "home": 0.1366,
+        "draw": 0.1868,
+        "away": 0.6766
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Paris Saint-Germain FC",
+          "p_market": 0.6766,
+          "fair_odds": 1.48
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Paris Saint-Germain FC",
+          "p_market": 0.8634,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ah_home_+1.5",
+          "label": "Handicap",
+          "selection": "Toulouse FC +1.5",
+          "p_market": 0.545,
+          "fair_odds": 1.83
+        },
+        {
+          "key": "ah_home_+2.5",
+          "label": "Handicap",
+          "selection": "Toulouse FC +2.5",
+          "p_market": 0.735,
+          "fair_odds": 1.36
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.685,
+          "fair_odds": 1.46
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.725,
+          "fair_odds": 1.38
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.605,
+          "fair_odds": 1.65
+        },
+        {
+          "key": "tt_home_0.5_over",
+          "label": "Toulouse FC goals",
+          "selection": "Over 0.5",
+          "p_market": 0.655,
+          "fair_odds": 1.53
+        },
+        {
+          "key": "tt_home_1.5_under",
+          "label": "Toulouse FC goals",
+          "selection": "Under 1.5",
+          "p_market": 0.715,
+          "fair_odds": 1.4
+        },
+        {
+          "key": "tt_away_1.5_over",
+          "label": "Paris Saint-Germain FC goals",
+          "selection": "Over 1.5",
+          "p_market": 0.71,
+          "fair_odds": 1.41
+        },
+        {
+          "key": "tt_away_2.5_under",
+          "label": "Paris Saint-Germain FC goals",
+          "selection": "Under 2.5",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "tt_away_3.5_under",
+          "label": "Paris Saint-Germain FC goals",
+          "selection": "Under 3.5",
+          "p_market": 0.77,
+          "fair_odds": 1.3
+        }
+      ],
+      "legs_first": {
+        "away": 0.6766,
+        "away_dnb": 0.8634,
+        "ah_home_+1.5": 0.545,
+        "ah_home_+2.5": 0.735,
+        "ou_2.5_over": 0.685,
+        "ou_4.5_under": 0.725,
+        "btts_yes": 0.605,
+        "tt_home_0.5_over": 0.655,
+        "tt_home_1.5_under": 0.715,
+        "tt_away_1.5_over": 0.71,
+        "tt_away_2.5_under": 0.555,
+        "tt_away_3.5_under": 0.77
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261204",
+          "espn_match": "Paris Saint-Germain at Toulouse",
+          "decimal": {
+            "home": 6.5,
+            "draw": 5.25,
+            "away": 1.43
+          },
+          "opening": {
+            "home": 5.25,
+            "draw": 4.7,
+            "away": 1.5
+          },
+          "p_devig": {
+            "home": 0.148,
+            "draw": 0.183,
+            "away": 0.669
+          },
+          "total": 3.5
+        },
+        "move_24h": {
+          "side": "away",
+          "from": 0.665,
+          "to": 0.675,
+          "relative_change": 0.015
+        },
+        "fetched_at": "2026-12-04T06:51:45.694Z"
+      }
+    },
+    {
+      "id": "1500905",
+      "league": "CS2",
+      "sport": "esports",
+      "event": "Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stage 3",
+      "home": "FUT Esports",
+      "away": "Spirit",
+      "start": "2026-12-04T09:00:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.375,
+        "draw": 0,
+        "away": 0.625
+      },
+      "p_first": {
+        "home": 0.375,
+        "draw": 0,
+        "away": 0.625
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Spirit",
+          "p_market": 0.625,
+          "fair_odds": 1.6
+        }
+      ],
+      "legs_first": {
+        "away": 0.625
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.56,
+          "to": 0.625,
+          "relative_change": 0.116
+        },
+        "fetched_at": "2026-12-04T06:51:45.871Z"
+      }
+    },
+    {
+      "id": "1500932",
+      "league": "CS2",
+      "sport": "esports",
+      "event": "Counter-Strike: Astralis vs BB Team (BO3) - PGL Major Singapore Stage 3",
+      "home": "Astralis",
+      "away": "BB Team",
+      "start": "2026-12-04T09:00:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.405,
+        "draw": 0,
+        "away": 0.595
+      },
+      "p_first": {
+        "home": 0.405,
+        "draw": 0,
+        "away": 0.595
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "BB Team",
+          "p_market": 0.595,
+          "fair_odds": 1.68
+        }
+      ],
+      "legs_first": {
+        "away": 0.595
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.585,
+          "to": 0.595,
+          "relative_change": 0.017
+        },
+        "fetched_at": "2026-12-04T06:51:46.021Z"
+      }
+    },
+    {
+      "id": "1501325",
+      "league": "CS2",
+      "sport": "esports",
+      "event": "Counter-Strike: Aurora Gaming vs 100 Thieves (BO3) - PGL Major Singapore Stage 3",
+      "home": "Aurora Gaming",
+      "away": "100 Thieves",
+      "start": "2026-12-04T11:30:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.585,
+        "draw": 0,
+        "away": 0.415
+      },
+      "p_first": {
+        "home": 0.585,
+        "draw": 0,
+        "away": 0.415
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Aurora Gaming",
+          "p_market": 0.585,
+          "fair_odds": 1.71
+        }
+      ],
+      "legs_first": {
+        "home": 0.585
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.575,
+          "to": 0.585,
+          "relative_change": 0.017
+        },
+        "fetched_at": "2026-12-04T06:51:45.870Z"
+      }
+    },
+    {
+      "id": "1465143",
+      "league": "Serie A",
+      "sport": "football",
+      "event": "Bologna FC 1909 vs. AS Roma",
+      "home": "Bologna FC 1909",
+      "away": "AS Roma",
+      "start": "2026-12-04T19:45:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.1834,
+        "draw": 0.2432,
+        "away": 0.5734
+      },
+      "p_first": {
+        "home": 0.1834,
+        "draw": 0.2432,
+        "away": 0.5734
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "AS Roma",
+          "p_market": 0.5734,
+          "fair_odds": 1.74
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "AS Roma or Draw",
+          "p_market": 0.8166,
+          "fair_odds": 1.22
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "AS Roma",
+          "p_market": 0.8166,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "ah_home_+1.5",
+          "label": "Handicap",
+          "selection": "Bologna FC 1909 +1.5",
+          "p_market": 0.685,
+          "fair_odds": 1.46
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.755,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.705,
+          "fair_odds": 1.42
+        },
+        {
+          "key": "tt_home_0.5_over",
+          "label": "Bologna FC 1909 goals",
+          "selection": "Over 0.5",
+          "p_market": 0.615,
+          "fair_odds": 1.63
+        },
+        {
+          "key": "tt_home_1.5_under",
+          "label": "Bologna FC 1909 goals",
+          "selection": "Under 1.5",
+          "p_market": 0.755,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "tt_away_1.5_over",
+          "label": "AS Roma goals",
+          "selection": "Over 1.5",
+          "p_market": 0.53,
+          "fair_odds": 1.89
+        },
+        {
+          "key": "tt_away_2.5_under",
+          "label": "AS Roma goals",
+          "selection": "Under 2.5",
+          "p_market": 0.74,
+          "fair_odds": 1.35
+        }
+      ],
+      "legs_first": {
+        "away": 0.5734,
+        "away_draw": 0.8166,
+        "away_dnb": 0.8166,
+        "ah_home_+1.5": 0.685,
+        "ou_1.5_over": 0.755,
+        "ou_3.5_under": 0.705,
+        "tt_home_0.5_over": 0.615,
+        "tt_home_1.5_under": 0.755,
+        "tt_away_1.5_over": 0.53,
+        "tt_away_2.5_under": 0.74
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261204",
+          "espn_match": "AS Roma at Bologna",
+          "decimal": {
+            "home": 4.7,
+            "draw": 3.65,
+            "away": 1.69
+          },
+          "opening": {
+            "home": 3.65,
+            "draw": 3.65,
+            "away": 1.8
+          },
+          "p_devig": {
+            "home": 0.197,
+            "draw": 0.254,
+            "away": 0.549
+          },
+          "total": 2.5
+        },
+        "move_24h": {
+          "side": "away",
+          "from": 0.585,
+          "to": 0.575,
+          "relative_change": -0.017
+        },
+        "fetched_at": "2026-12-04T06:51:45.972Z"
+      }
+    },
+    {
+      "id": "1465045",
+      "league": "La Liga",
+      "sport": "football",
+      "event": "Deportivo Alavés vs. RCD Espanyol de Barcelona",
+      "home": "Deportivo Alavés",
+      "away": "RCD Espanyol de Barcelona",
+      "start": "2026-12-04T20:00:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.5033,
+        "draw": 0.2733,
+        "away": 0.2234
+      },
+      "p_first": {
+        "home": 0.5033,
+        "draw": 0.2733,
+        "away": 0.2234
+      },
+      "legs_in_range": [
+        {
+          "key": "home_draw",
+          "label": "Double chance",
+          "selection": "Deportivo Alavés or Draw",
+          "p_market": 0.7766,
+          "fair_odds": 1.29
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Deportivo Alavés",
+          "p_market": 0.7766,
+          "fair_odds": 1.44
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "RCD Espanyol de Barcelona +1.5",
+          "p_market": 0.755,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.705,
+          "fair_odds": 1.42
+        },
+        {
+          "key": "ou_2.5_under",
+          "label": "Total goals",
+          "selection": "Under 2.5",
+          "p_market": 0.565,
+          "fair_odds": 1.77
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.775,
+          "fair_odds": 1.29
+        },
+        {
+          "key": "tt_home_0.5_over",
+          "label": "Deportivo Alavés goals",
+          "selection": "Over 0.5",
+          "p_market": 0.78,
+          "fair_odds": 1.28
+        },
+        {
+          "key": "tt_home_1.5_under",
+          "label": "Deportivo Alavés goals",
+          "selection": "Under 1.5",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "tt_home_2.5_under",
+          "label": "Deportivo Alavés goals",
+          "selection": "Under 2.5",
+          "p_market": 0.805,
+          "fair_odds": 1.24
+        },
+        {
+          "key": "tt_away_0.5_over",
+          "label": "RCD Espanyol de Barcelona goals",
+          "selection": "Over 0.5",
+          "p_market": 0.625,
+          "fair_odds": 1.6
+        },
+        {
+          "key": "tt_away_1.5_under",
+          "label": "RCD Espanyol de Barcelona goals",
+          "selection": "Under 1.5",
+          "p_market": 0.76,
+          "fair_odds": 1.32
+        }
+      ],
+      "legs_first": {
+        "home_draw": 0.7766,
+        "home_dnb": 0.7766,
+        "ah_away_+1.5": 0.755,
+        "ou_1.5_over": 0.705,
+        "ou_2.5_under": 0.565,
+        "ou_3.5_under": 0.775,
+        "tt_home_0.5_over": 0.78,
+        "tt_home_1.5_under": 0.555,
+        "tt_home_2.5_under": 0.805,
+        "tt_away_0.5_over": 0.625,
+        "tt_away_1.5_under": 0.76
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.495,
+          "to": 0.505,
+          "relative_change": 0.02
+        },
+        "fetched_at": "2026-12-04T06:51:46.296Z"
+      }
+    },
+    {
+      "id": "1465156",
+      "league": "Primeira Liga",
+      "sport": "football",
+      "event": "Sporting CP vs. CS Marítimo",
+      "home": "Sporting CP",
+      "away": "CS Marítimo",
+      "start": "2026-12-04T20:15:00.000Z",
+      "coverage": 2,
+      "p_market": {
+        "home": 0.8537,
+        "draw": 0.1027,
+        "away": 0.0436
+      },
+      "p_first": {
+        "home": 0.8537,
+        "draw": 0.1027,
+        "away": 0.0436
+      },
+      "legs_in_range": [
+        {
+          "key": "ah_home_-1.5",
+          "label": "Handicap",
+          "selection": "Sporting CP -1.5",
+          "p_market": 0.645,
+          "fair_odds": 1.55
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "CS Marítimo +2.5",
+          "p_market": 0.585,
+          "fair_odds": 1.71
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.845,
+          "fair_odds": 1.18
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.635,
+          "fair_odds": 1.57
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.595,
+          "fair_odds": 1.68
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.775,
+          "fair_odds": 1.29
+        }
+      ],
+      "legs_first": {
+        "ah_home_-1.5": 0.645,
+        "ah_away_+2.5": 0.585,
+        "ou_1.5_over": 0.845,
+        "ou_2.5_over": 0.635,
+        "ou_3.5_under": 0.595,
+        "ou_4.5_under": 0.775
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261204",
+          "espn_match": "Maritimo at Sporting CP",
+          "decimal": {
+            "home": 1.13,
+            "draw": 8.5,
+            "away": 17
+          },
+          "opening": {
+            "home": 1.17,
+            "draw": 7,
+            "away": 11
+          },
+          "p_devig": {
+            "home": 0.833,
+            "draw": 0.111,
+            "away": 0.056
+          },
+          "total": 3.5
+        },
+        "move_24h": {
+          "side": "home",
+          "from": 0.845,
+          "to": 0.855,
+          "relative_change": 0.012
+        },
+        "fetched_at": "2026-12-04T06:51:46.213Z"
+      }
+    },
+    {
+      "id": "1503304",
+      "league": "Dota 2",
+      "sport": "esports",
+      "event": "Dota 2: 1win vs CyberHero (BO3) - DreamLeague Group Stage",
+      "home": "1win",
+      "away": "CyberHero",
+      "start": "2026-12-04T14:30:00.000Z",
+      "coverage": 2,
+      "p_market": {
+        "home": 0.84,
+        "draw": 0,
+        "away": 0.16
+      },
+      "p_first": {
+        "home": 0.84,
+        "draw": 0,
+        "away": 0.16
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "1win",
+          "p_market": 0.84,
+          "fair_odds": 1.19
+        }
+      ],
+      "legs_first": {
+        "home": 0.84
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.845,
+          "to": 0.84,
+          "relative_change": -0.006
+        },
+        "fetched_at": "2026-12-04T06:51:46.290Z"
+      }
+    },
+    {
+      "id": "1484386",
+      "league": "Saudi Pro League",
+      "sport": "football",
+      "event": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club",
+      "home": "Al Ahli Saudi Club",
+      "away": "Al Faisaly Saudi Club",
+      "start": "2026-12-04T15:15:00.000Z",
+      "coverage": 2,
+      "p_market": {
+        "home": 0.7864,
+        "draw": 0.1371,
+        "away": 0.0765
+      },
+      "p_first": {
+        "home": 0.7864,
+        "draw": 0.1371,
+        "away": 0.0765
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Al Ahli Saudi Club",
+          "p_market": 0.7864,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "ah_home_-1.5",
+          "label": "Handicap",
+          "selection": "Al Ahli Saudi Club -1.5",
+          "p_market": 0.565,
+          "fair_odds": 1.77
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Al Faisaly Saudi Club +2.5",
+          "p_market": 0.655,
+          "fair_odds": 1.53
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.675,
+          "fair_odds": 1.48
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.735,
+          "fair_odds": 1.36
+        }
+      ],
+      "legs_first": {
+        "home": 0.7864,
+        "ah_home_-1.5": 0.565,
+        "ah_away_+2.5": 0.655,
+        "ou_2.5_over": 0.675,
+        "ou_3.5_under": 0.555,
+        "ou_4.5_under": 0.735
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261204",
+          "espn_match": "Al Faisaly at Al Ahli",
+          "decimal": {
+            "home": 1.24,
+            "draw": 6.5,
+            "away": 9.5
+          },
+          "opening": {
+            "home": 1.26,
+            "draw": 6,
+            "away": 8.5
+          },
+          "p_devig": {
+            "home": 0.758,
+            "draw": 0.144,
+            "away": 0.099
+          },
+          "total": 3.5
+        },
+        "move_24h": {
+          "side": "home",
+          "from": 0.765,
+          "to": 0.785,
+          "relative_change": 0.026
+        },
+        "fetched_at": "2026-12-04T06:51:46.341Z"
+      }
+    },
+    {
+      "id": "1503303",
+      "league": "Dota 2",
+      "sport": "esports",
+      "event": "Dota 2: Team Liquid vs OG (BO3) - DreamLeague Group Stage",
+      "home": "Team Liquid",
+      "away": "OG",
+      "start": "2026-12-04T14:30:00.000Z",
+      "coverage": 2,
+      "p_market": {
+        "home": 0.785,
+        "draw": 0,
+        "away": 0.215
+      },
+      "p_first": {
+        "home": 0.785,
+        "draw": 0,
+        "away": 0.215
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Team Liquid",
+          "p_market": 0.785,
+          "fair_odds": 1.27
+        }
+      ],
+      "legs_first": {
+        "home": 0.785
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.785,
+          "to": 0.785,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-04T06:51:46.616Z"
+      }
+    },
+    {
+      "id": "1503302",
+      "league": "Dota 2",
+      "sport": "esports",
+      "event": "Dota 2: PlayTime vs GamerLegion (BO3) - DreamLeague Group Stage",
+      "home": "PlayTime",
+      "away": "GamerLegion",
+      "start": "2026-12-04T14:30:00.000Z",
+      "coverage": 2,
+      "p_market": {
+        "home": 0.235,
+        "draw": 0,
+        "away": 0.765
+      },
+      "p_first": {
+        "home": 0.235,
+        "draw": 0,
+        "away": 0.765
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "GamerLegion",
+          "p_market": 0.765,
+          "fair_odds": 1.31
+        }
+      ],
+      "legs_first": {
+        "away": 0.765
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.745,
+          "to": 0.765,
+          "relative_change": 0.027
+        },
+        "fetched_at": "2026-12-04T06:51:46.613Z"
+      }
+    },
+    {
+      "id": "1503301",
+      "league": "Dota 2",
+      "sport": "esports",
+      "event": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
+      "home": "RISE",
+      "away": "Aurora",
+      "start": "2026-12-04T11:00:00.000Z",
+      "coverage": 2,
+      "p_market": {
+        "home": 0.245,
+        "draw": 0,
+        "away": 0.755
+      },
+      "p_first": {
+        "home": 0.245,
+        "draw": 0,
+        "away": 0.755
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Aurora",
+          "p_market": 0.755,
+          "fair_odds": 1.32
+        }
+      ],
+      "legs_first": {
+        "away": 0.755
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.735,
+          "to": 0.755,
+          "relative_change": 0.027
+        },
+        "fetched_at": "2026-12-04T06:51:46.648Z"
+      }
+    },
+    {
+      "id": "1495968",
+      "league": "DEL",
+      "sport": "ice_hockey",
+      "event": "DEL: Bremerhaven vs. Krefeld Pinguine",
+      "home": "Bremerhaven",
+      "away": "Krefeld Pinguine",
+      "start": "2026-12-04T18:30:00.000Z",
+      "coverage": 2,
+      "p_market": {
+        "home": 0.74,
+        "draw": 0,
+        "away": 0.26
+      },
+      "p_first": {
+        "home": 0.74,
+        "draw": 0,
+        "away": 0.26
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Moneyline",
+          "selection": "Bremerhaven",
+          "p_market": 0.74,
+          "fair_odds": 1.35
+        }
+      ],
+      "legs_first": {
+        "home": 0.74
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.735,
+          "to": 0.74,
+          "relative_change": 0.007
+        },
+        "fetched_at": "2026-12-04T06:51:46.613Z"
+      }
+    }
+  ]
+}
