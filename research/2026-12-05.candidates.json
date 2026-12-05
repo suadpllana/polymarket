@@ -1,0 +1,1705 @@
+{
+  "date": "2026-12-05",
+  "window": {
+    "start": "2026-12-05T07:21:02.892Z",
+    "end": "2026-12-05T22:00:00.000Z"
+  },
+  "games_in_window": 88,
+  "games": [
+    {
+      "id": "1469683",
+      "league": "La Liga",
+      "sport": "football",
+      "event": "FC Barcelona vs. RC Celta de Vigo",
+      "home": "FC Barcelona",
+      "away": "RC Celta de Vigo",
+      "start": "2026-12-05T20:00:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.8354,
+        "draw": 0.1056,
+        "away": 0.059
+      },
+      "p_first": {
+        "home": 0.8354,
+        "draw": 0.1056,
+        "away": 0.059
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "FC Barcelona",
+          "p_market": 0.8354,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ah_home_-1.5",
+          "label": "Handicap",
+          "selection": "FC Barcelona -1.5",
+          "p_market": 0.635,
+          "fair_odds": 1.57
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "RC Celta de Vigo +2.5",
+          "p_market": 0.585,
+          "fair_odds": 1.71
+        },
+        {
+          "key": "ah_away_+3.5",
+          "label": "Handicap",
+          "selection": "RC Celta de Vigo +3.5",
+          "p_market": 0.76,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.745,
+          "fair_odds": 1.34
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.675,
+          "fair_odds": 1.48
+        },
+        {
+          "key": "ou_5.5_under",
+          "label": "Total goals",
+          "selection": "Under 5.5",
+          "p_market": 0.825,
+          "fair_odds": 1.21
+        },
+        {
+          "key": "tt_home_1.5_over",
+          "label": "FC Barcelona goals",
+          "selection": "Over 1.5",
+          "p_market": 0.81,
+          "fair_odds": 1.23
+        },
+        {
+          "key": "tt_home_2.5_over",
+          "label": "FC Barcelona goals",
+          "selection": "Over 2.5",
+          "p_market": 0.58,
+          "fair_odds": 1.72
+        },
+        {
+          "key": "tt_home_3.5_under",
+          "label": "FC Barcelona goals",
+          "selection": "Under 3.5",
+          "p_market": 0.65,
+          "fair_odds": 1.54
+        },
+        {
+          "key": "tt_away_0.5_over",
+          "label": "RC Celta de Vigo goals",
+          "selection": "Over 0.5",
+          "p_market": 0.54,
+          "fair_odds": 1.85
+        },
+        {
+          "key": "tt_away_1.5_under",
+          "label": "RC Celta de Vigo goals",
+          "selection": "Under 1.5",
+          "p_market": 0.82,
+          "fair_odds": 1.22
+        }
+      ],
+      "legs_first": {
+        "home": 0.8354,
+        "ah_home_-1.5": 0.635,
+        "ah_away_+2.5": 0.585,
+        "ah_away_+3.5": 0.76,
+        "ou_2.5_over": 0.745,
+        "ou_4.5_under": 0.675,
+        "ou_5.5_under": 0.825,
+        "tt_home_1.5_over": 0.81,
+        "tt_home_2.5_over": 0.58,
+        "tt_home_3.5_under": 0.65,
+        "tt_away_0.5_over": 0.54,
+        "tt_away_1.5_under": 0.82
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261205",
+          "espn_match": "Celta Vigo at Barcelona",
+          "decimal": {
+            "home": 1.18,
+            "draw": 8,
+            "away": 13
+          },
+          "opening": {
+            "home": 1.09,
+            "draw": 11,
+            "away": 16
+          },
+          "p_devig": {
+            "home": 0.807,
+            "draw": 0.119,
+            "away": 0.073
+          },
+          "total": 3.5
+        },
+        "move_24h": {
+          "side": "home",
+          "from": 0.855,
+          "to": 0.835,
+          "relative_change": -0.023
+        },
+        "fetched_at": "2026-12-05T06:51:16.260Z"
+      }
+    },
+    {
+      "id": "1506816",
+      "league": "CS2",
+      "sport": "esports",
+      "event": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+      "home": "THE ONE",
+      "away": "MOUZ",
+      "start": "2026-12-05T08:30:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.175,
+        "draw": 0,
+        "away": 0.825
+      },
+      "p_first": {
+        "home": 0.175,
+        "draw": 0,
+        "away": 0.825
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "MOUZ",
+          "p_market": 0.825,
+          "fair_odds": 1.21
+        }
+      ],
+      "legs_first": {
+        "away": 0.825
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.785,
+          "to": 0.825,
+          "relative_change": 0.051
+        },
+        "fetched_at": "2026-12-05T06:51:16.429Z"
+      }
+    },
+    {
+      "id": "1469729",
+      "league": "Ligue 1",
+      "sport": "football",
+      "event": "AS Monaco FC vs. Angers SCO",
+      "home": "AS Monaco FC",
+      "away": "Angers SCO",
+      "start": "2026-12-05T19:45:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.7765,
+        "draw": 0.1471,
+        "away": 0.0765
+      },
+      "p_first": {
+        "home": 0.7765,
+        "draw": 0.1471,
+        "away": 0.0765
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "AS Monaco FC",
+          "p_market": 0.7765,
+          "fair_odds": 1.29
+        },
+        {
+          "key": "ah_home_-1.5",
+          "label": "Handicap",
+          "selection": "AS Monaco FC -1.5",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Angers SCO +2.5",
+          "p_market": 0.665,
+          "fair_odds": 1.5
+        },
+        {
+          "key": "ah_away_+3.5",
+          "label": "Handicap",
+          "selection": "Angers SCO +3.5",
+          "p_market": 0.83,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.835,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.645,
+          "fair_odds": 1.55
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.595,
+          "fair_odds": 1.68
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.775,
+          "fair_odds": 1.29
+        },
+        {
+          "key": "tt_home_1.5_over",
+          "label": "AS Monaco FC goals",
+          "selection": "Over 1.5",
+          "p_market": 0.73,
+          "fair_odds": 1.37
+        },
+        {
+          "key": "tt_home_2.5_under",
+          "label": "AS Monaco FC goals",
+          "selection": "Under 2.5",
+          "p_market": 0.535,
+          "fair_odds": 1.87
+        }
+      ],
+      "legs_first": {
+        "home": 0.7765,
+        "ah_home_-1.5": 0.555,
+        "ah_away_+2.5": 0.665,
+        "ah_away_+3.5": 0.83,
+        "ou_1.5_over": 0.835,
+        "ou_2.5_over": 0.645,
+        "ou_3.5_under": 0.595,
+        "ou_4.5_under": 0.775,
+        "tt_home_1.5_over": 0.73,
+        "tt_home_2.5_under": 0.535
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205",
+          "espn_match": "Angers at AS Monaco",
+          "decimal": {
+            "home": 1.26,
+            "draw": 6,
+            "away": 10.5
+          },
+          "opening": {
+            "home": 1.29,
+            "draw": 5.5,
+            "away": 8.5
+          },
+          "p_devig": {
+            "home": 0.751,
+            "draw": 0.158,
+            "away": 0.09
+          },
+          "total": 3.5
+        },
+        "move_24h": {
+          "side": "home",
+          "from": 0.775,
+          "to": 0.775,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-05T06:51:16.462Z"
+      }
+    },
+    {
+      "id": "1468469",
+      "league": "Bundesliga",
+      "sport": "football",
+      "event": "Bayer 04 Leverkusen vs. Borussia Mönchengladbach",
+      "home": "Bayer 04 Leverkusen",
+      "away": "Borussia Mönchengladbach",
+      "start": "2026-12-05T14:30:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.7465,
+        "draw": 0.1469,
+        "away": 0.1066
+      },
+      "p_first": {
+        "home": 0.7465,
+        "draw": 0.1469,
+        "away": 0.1066
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Bayer 04 Leverkusen",
+          "p_market": 0.7465,
+          "fair_odds": 1.34
+        },
+        {
+          "key": "ah_home_-1.5",
+          "label": "Handicap",
+          "selection": "Bayer 04 Leverkusen -1.5",
+          "p_market": 0.535,
+          "fair_odds": 1.87
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Borussia Mönchengladbach +2.5",
+          "p_market": 0.665,
+          "fair_odds": 1.5
+        },
+        {
+          "key": "ah_away_+3.5",
+          "label": "Handicap",
+          "selection": "Borussia Mönchengladbach +3.5",
+          "p_market": 0.81,
+          "fair_odds": 1.23
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.755,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "ou_3.5_over",
+          "label": "Total goals",
+          "selection": "Over 3.5",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.645,
+          "fair_odds": 1.55
+        },
+        {
+          "key": "ou_5.5_under",
+          "label": "Total goals",
+          "selection": "Under 5.5",
+          "p_market": 0.805,
+          "fair_odds": 1.24
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.615,
+          "fair_odds": 1.63
+        }
+      ],
+      "legs_first": {
+        "home": 0.7465,
+        "ah_home_-1.5": 0.535,
+        "ah_away_+2.5": 0.665,
+        "ah_away_+3.5": 0.81,
+        "ou_2.5_over": 0.755,
+        "ou_3.5_over": 0.555,
+        "ou_4.5_under": 0.645,
+        "ou_5.5_under": 0.805,
+        "btts_yes": 0.615
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205",
+          "espn_match": "Borussia Mönchengladbach at Bayer Leverkusen",
+          "decimal": {
+            "home": 1.29,
+            "draw": 5.75,
+            "away": 7.5
+          },
+          "opening": {
+            "home": 1.26,
+            "draw": 5.75,
+            "away": 7.5
+          },
+          "p_devig": {
+            "home": 0.716,
+            "draw": 0.161,
+            "away": 0.123
+          },
+          "total": 3.5
+        },
+        "move_24h": {
+          "side": "home",
+          "from": 0.755,
+          "to": 0.745,
+          "relative_change": -0.013
+        },
+        "fetched_at": "2026-12-05T06:51:16.456Z"
+      }
+    },
+    {
+      "id": "1506748",
+      "league": "CS2",
+      "sport": "esports",
+      "event": "Counter-Strike: G2 vs Spirit (BO3) - PGL Major Singapore Stage 3",
+      "home": "G2",
+      "away": "Spirit",
+      "start": "2026-12-05T11:00:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.265,
+        "draw": 0,
+        "away": 0.735
+      },
+      "p_first": {
+        "home": 0.265,
+        "draw": 0,
+        "away": 0.735
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Spirit",
+          "p_market": 0.735,
+          "fair_odds": 1.36
+        }
+      ],
+      "legs_first": {
+        "away": 0.735
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.735,
+          "to": 0.735,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-05T06:51:16.635Z"
+      }
+    },
+    {
+      "id": "1485621",
+      "league": "UFC",
+      "sport": "mma",
+      "event": "UFC Fight Night: Mairon Santos vs. Akbar Abdullaev (Lightweight, Main Card)",
+      "home": "Mairon Santos",
+      "away": "Akbar Abdullaev",
+      "start": "2026-12-05T15:00:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.265,
+        "draw": 0,
+        "away": 0.735
+      },
+      "p_first": {
+        "home": 0.265,
+        "draw": 0,
+        "away": 0.735
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Akbar Abdullaev",
+          "p_market": 0.735,
+          "fair_odds": 1.36
+        }
+      ],
+      "legs_first": {
+        "away": 0.735
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.735,
+          "to": 0.735,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-05T06:51:16.545Z"
+      }
+    },
+    {
+      "id": "1469728",
+      "league": "Ligue 1",
+      "sport": "football",
+      "event": "Racing Club de Lens vs. Le Havre AC",
+      "home": "Racing Club de Lens",
+      "away": "Le Havre AC",
+      "start": "2026-12-05T19:45:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.7305,
+        "draw": 0.1691,
+        "away": 0.1004
+      },
+      "p_first": {
+        "home": 0.7305,
+        "draw": 0.1691,
+        "away": 0.1004
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Racing Club de Lens",
+          "p_market": 0.7305,
+          "fair_odds": 1.37
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Le Havre AC +2.5",
+          "p_market": 0.705,
+          "fair_odds": 1.42
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.845,
+          "fair_odds": 1.18
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.655,
+          "fair_odds": 1.53
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.575,
+          "fair_odds": 1.74
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.765,
+          "fair_odds": 1.31
+        },
+        {
+          "key": "tt_home_1.5_over",
+          "label": "Racing Club de Lens goals",
+          "selection": "Over 1.5",
+          "p_market": 0.71,
+          "fair_odds": 1.41
+        },
+        {
+          "key": "tt_away_0.5_over",
+          "label": "Le Havre AC goals",
+          "selection": "Over 0.5",
+          "p_market": 0.58,
+          "fair_odds": 1.72
+        },
+        {
+          "key": "tt_away_1.5_under",
+          "label": "Le Havre AC goals",
+          "selection": "Under 1.5",
+          "p_market": 0.78,
+          "fair_odds": 1.28
+        }
+      ],
+      "legs_first": {
+        "home": 0.7305,
+        "ah_away_+2.5": 0.705,
+        "ou_1.5_over": 0.845,
+        "ou_2.5_over": 0.655,
+        "ou_3.5_under": 0.575,
+        "ou_4.5_under": 0.765,
+        "tt_home_1.5_over": 0.71,
+        "tt_away_0.5_over": 0.58,
+        "tt_away_1.5_under": 0.78
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205",
+          "espn_match": "Le Havre AC at Lens",
+          "decimal": {
+            "home": 1.34,
+            "draw": 5.5,
+            "away": 8
+          },
+          "opening": {
+            "home": 1.44,
+            "draw": 4.7,
+            "away": 6
+          },
+          "p_devig": {
+            "home": 0.708,
+            "draw": 0.173,
+            "away": 0.119
+          },
+          "total": 3.5
+        },
+        "move_24h": {
+          "side": "home",
+          "from": 0.73,
+          "to": 0.735,
+          "relative_change": 0.007
+        },
+        "fetched_at": "2026-12-05T06:51:16.638Z"
+      }
+    },
+    {
+      "id": "1469793",
+      "league": "Serie A",
+      "sport": "football",
+      "event": "SSC Napoli vs. US Lecce",
+      "home": "SSC Napoli",
+      "away": "US Lecce",
+      "start": "2026-12-05T19:45:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.7165,
+        "draw": 0.1669,
+        "away": 0.1166
+      },
+      "p_first": {
+        "home": 0.7165,
+        "draw": 0.1669,
+        "away": 0.1166
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "SSC Napoli",
+          "p_market": 0.7165,
+          "fair_odds": 1.4
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "US Lecce +2.5",
+          "p_market": 0.715,
+          "fair_odds": 1.4
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.665,
+          "fair_odds": 1.5
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.575,
+          "fair_odds": 1.74
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.755,
+          "fair_odds": 1.32
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "tt_home_2.5_under",
+          "label": "SSC Napoli goals",
+          "selection": "Under 2.5",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "tt_away_0.5_over",
+          "label": "US Lecce goals",
+          "selection": "Over 0.5",
+          "p_market": 0.605,
+          "fair_odds": 1.65
+        },
+        {
+          "key": "tt_away_1.5_under",
+          "label": "US Lecce goals",
+          "selection": "Under 1.5",
+          "p_market": 0.76,
+          "fair_odds": 1.32
+        }
+      ],
+      "legs_first": {
+        "home": 0.7165,
+        "ah_away_+2.5": 0.715,
+        "ou_2.5_over": 0.665,
+        "ou_3.5_under": 0.575,
+        "ou_4.5_under": 0.755,
+        "btts_yes": 0.555,
+        "tt_home_2.5_under": 0.555,
+        "tt_away_0.5_over": 0.605,
+        "tt_away_1.5_under": 0.76
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205",
+          "espn_match": "Lecce at Napoli",
+          "decimal": {
+            "home": 1.34,
+            "draw": 5,
+            "away": 7
+          },
+          "opening": {
+            "home": 1.32,
+            "draw": 4.8,
+            "away": 7
+          },
+          "p_devig": {
+            "home": 0.685,
+            "draw": 0.184,
+            "away": 0.131
+          },
+          "total": 3.5
+        },
+        "move_24h": {
+          "side": "home",
+          "from": 0.735,
+          "to": 0.715,
+          "relative_change": -0.027
+        },
+        "fetched_at": "2026-12-05T06:51:16.925Z"
+      }
+    },
+    {
+      "id": "1468657",
+      "league": "Premier League",
+      "sport": "football",
+      "event": "AFC Bournemouth vs. Hull City AFC",
+      "home": "AFC Bournemouth",
+      "away": "Hull City AFC",
+      "start": "2026-12-05T15:00:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.7065,
+        "draw": 0.187,
+        "away": 0.1065
+      },
+      "p_first": {
+        "home": 0.7065,
+        "draw": 0.187,
+        "away": 0.1065
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "AFC Bournemouth",
+          "p_market": 0.7065,
+          "fair_odds": 1.42
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "Hull City AFC +1.5",
+          "p_market": 0.535,
+          "fair_odds": 1.87
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Hull City AFC +2.5",
+          "p_market": 0.745,
+          "fair_odds": 1.34
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.805,
+          "fair_odds": 1.24
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.575,
+          "fair_odds": 1.74
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.645,
+          "fair_odds": 1.55
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.815,
+          "fair_odds": 1.23
+        },
+        {
+          "key": "tt_home_1.5_over",
+          "label": "AFC Bournemouth goals",
+          "selection": "Over 1.5",
+          "p_market": 0.66,
+          "fair_odds": 1.52
+        },
+        {
+          "key": "tt_home_2.5_under",
+          "label": "AFC Bournemouth goals",
+          "selection": "Under 2.5",
+          "p_market": 0.615,
+          "fair_odds": 1.63
+        },
+        {
+          "key": "tt_away_0.5_over",
+          "label": "Hull City AFC goals",
+          "selection": "Over 0.5",
+          "p_market": 0.535,
+          "fair_odds": 1.87
+        },
+        {
+          "key": "tt_away_1.5_under",
+          "label": "Hull City AFC goals",
+          "selection": "Under 1.5",
+          "p_market": 0.82,
+          "fair_odds": 1.22
+        }
+      ],
+      "legs_first": {
+        "home": 0.7065,
+        "ah_away_+1.5": 0.535,
+        "ah_away_+2.5": 0.745,
+        "ou_1.5_over": 0.805,
+        "ou_2.5_over": 0.575,
+        "ou_3.5_under": 0.645,
+        "ou_4.5_under": 0.815,
+        "tt_home_1.5_over": 0.66,
+        "tt_home_2.5_under": 0.615,
+        "tt_away_0.5_over": 0.535,
+        "tt_away_1.5_under": 0.82
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
+          "espn_match": "Hull City at AFC Bournemouth",
+          "decimal": {
+            "home": 1.37,
+            "draw": 5,
+            "away": 8
+          },
+          "opening": {
+            "home": 1.43,
+            "draw": 4.8,
+            "away": 6.5
+          },
+          "p_devig": {
+            "home": 0.692,
+            "draw": 0.19,
+            "away": 0.119
+          },
+          "total": 2.5
+        },
+        "move_24h": {
+          "side": "home",
+          "from": 0.705,
+          "to": 0.705,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-05T06:51:17.085Z"
+      }
+    },
+    {
+      "id": "1487633",
+      "league": "UFC",
+      "sport": "mma",
+      "event": "UFC Fight Night: Robert Bryczek vs. Anvarbek Daniyalbekov (Middleweight, Prelims)",
+      "home": "Robert Bryczek",
+      "away": "Anvarbek Daniyalbekov",
+      "start": "2026-12-05T15:00:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.295,
+        "draw": 0,
+        "away": 0.705
+      },
+      "p_first": {
+        "home": 0.295,
+        "draw": 0,
+        "away": 0.705
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Anvarbek Daniyalbekov",
+          "p_market": 0.705,
+          "fair_odds": 1.42
+        }
+      ],
+      "legs_first": {
+        "away": 0.705
+      },
+      "data": {
+        "move_24h": {
+          "side": "away",
+          "from": 0.715,
+          "to": 0.705,
+          "relative_change": -0.014
+        },
+        "fetched_at": "2026-12-05T06:51:17.216Z"
+      }
+    },
+    {
+      "id": "1468771",
+      "league": "Ligue 1",
+      "sport": "football",
+      "event": "Lille OSC vs. AJ Auxerre",
+      "home": "Lille OSC",
+      "away": "AJ Auxerre",
+      "start": "2026-12-05T16:15:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.6904,
+        "draw": 0.1991,
+        "away": 0.1105
+      },
+      "p_first": {
+        "home": 0.6904,
+        "draw": 0.1991,
+        "away": 0.1105
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Lille OSC",
+          "p_market": 0.6904,
+          "fair_odds": 1.45
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "AJ Auxerre +1.5",
+          "p_market": 0.565,
+          "fair_odds": 1.77
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "AJ Auxerre +2.5",
+          "p_market": 0.785,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.775,
+          "fair_odds": 1.29
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.53,
+          "fair_odds": 1.89
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.695,
+          "fair_odds": 1.44
+        },
+        {
+          "key": "btts_no",
+          "label": "Both teams to score",
+          "selection": "No",
+          "p_market": 0.54,
+          "fair_odds": 1.85
+        }
+      ],
+      "legs_first": {
+        "home": 0.6904,
+        "ah_away_+1.5": 0.565,
+        "ah_away_+2.5": 0.785,
+        "ou_1.5_over": 0.775,
+        "ou_2.5_over": 0.53,
+        "ou_3.5_under": 0.695,
+        "btts_no": 0.54
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205",
+          "espn_match": "AJ Auxerre at Lille",
+          "decimal": {
+            "home": 1.42,
+            "draw": 4.8,
+            "away": 7.5
+          },
+          "opening": {
+            "home": 1.5,
+            "draw": 4.2,
+            "away": 6
+          },
+          "p_devig": {
+            "home": 0.674,
+            "draw": 0.199,
+            "away": 0.127
+          },
+          "total": 2.5
+        },
+        "move_24h": {
+          "side": "home",
+          "from": 0.675,
+          "to": 0.695,
+          "relative_change": 0.03
+        },
+        "fetched_at": "2026-12-05T06:51:17.096Z"
+      }
+    },
+    {
+      "id": "1468658",
+      "league": "Premier League",
+      "sport": "football",
+      "event": "Leeds United FC vs. Ipswich Town FC",
+      "home": "Leeds United FC",
+      "away": "Ipswich Town FC",
+      "start": "2026-12-05T15:00:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.6766,
+        "draw": 0.1969,
+        "away": 0.1265
+      },
+      "p_first": {
+        "home": 0.6766,
+        "draw": 0.1969,
+        "away": 0.1265
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Leeds United FC",
+          "p_market": 0.6766,
+          "fair_odds": 1.48
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Leeds United FC",
+          "p_market": 0.8735,
+          "fair_odds": 1.19
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "Ipswich Town FC +1.5",
+          "p_market": 0.575,
+          "fair_odds": 1.74
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Ipswich Town FC +2.5",
+          "p_market": 0.775,
+          "fair_odds": 1.29
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.795,
+          "fair_odds": 1.26
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.565,
+          "fair_odds": 1.77
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.665,
+          "fair_odds": 1.5
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.835,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "tt_home_1.5_over",
+          "label": "Leeds United FC goals",
+          "selection": "Over 1.5",
+          "p_market": 0.63,
+          "fair_odds": 1.59
+        },
+        {
+          "key": "tt_home_2.5_under",
+          "label": "Leeds United FC goals",
+          "selection": "Under 2.5",
+          "p_market": 0.645,
+          "fair_odds": 1.55
+        },
+        {
+          "key": "tt_away_0.5_over",
+          "label": "Ipswich Town FC goals",
+          "selection": "Over 0.5",
+          "p_market": 0.56,
+          "fair_odds": 1.79
+        },
+        {
+          "key": "tt_away_1.5_under",
+          "label": "Ipswich Town FC goals",
+          "selection": "Under 1.5",
+          "p_market": 0.795,
+          "fair_odds": 1.26
+        }
+      ],
+      "legs_first": {
+        "home": 0.6766,
+        "home_dnb": 0.8735,
+        "ah_away_+1.5": 0.575,
+        "ah_away_+2.5": 0.775,
+        "ou_1.5_over": 0.795,
+        "ou_2.5_over": 0.565,
+        "ou_3.5_under": 0.665,
+        "ou_4.5_under": 0.835,
+        "tt_home_1.5_over": 0.63,
+        "tt_home_2.5_under": 0.645,
+        "tt_away_0.5_over": 0.56,
+        "tt_away_1.5_under": 0.795
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
+          "espn_match": "Ipswich Town at Leeds United",
+          "decimal": {
+            "home": 1.43,
+            "draw": 4.7,
+            "away": 7.5
+          },
+          "opening": {
+            "home": 1.53,
+            "draw": 4.3,
+            "away": 5.75
+          },
+          "p_devig": {
+            "home": 0.668,
+            "draw": 0.204,
+            "away": 0.128
+          },
+          "total": 2.5
+        },
+        "move_24h": {
+          "side": "home",
+          "from": 0.675,
+          "to": 0.675,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-05T06:51:17.074Z"
+      }
+    },
+    {
+      "id": "1468419",
+      "league": "Serie A",
+      "sport": "football",
+      "event": "AC Monza vs. Como 1907",
+      "home": "AC Monza",
+      "away": "Como 1907",
+      "start": "2026-12-05T14:00:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.1334,
+        "draw": 0.1931,
+        "away": 0.6734
+      },
+      "p_first": {
+        "home": 0.1334,
+        "draw": 0.1931,
+        "away": 0.6734
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "Como 1907",
+          "p_market": 0.6734,
+          "fair_odds": 1.49
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "Como 1907",
+          "p_market": 0.8665,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ah_home_+1.5",
+          "label": "Handicap",
+          "selection": "AC Monza +1.5",
+          "p_market": 0.585,
+          "fair_odds": 1.71
+        },
+        {
+          "key": "ah_home_+2.5",
+          "label": "Handicap",
+          "selection": "AC Monza +2.5",
+          "p_market": 0.77,
+          "fair_odds": 1.3
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.835,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.635,
+          "fair_odds": 1.57
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.585,
+          "fair_odds": 1.71
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.775,
+          "fair_odds": 1.29
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.575,
+          "fair_odds": 1.74
+        },
+        {
+          "key": "tt_home_0.5_over",
+          "label": "AC Monza goals",
+          "selection": "Over 0.5",
+          "p_market": 0.615,
+          "fair_odds": 1.63
+        },
+        {
+          "key": "tt_home_1.5_under",
+          "label": "AC Monza goals",
+          "selection": "Under 1.5",
+          "p_market": 0.745,
+          "fair_odds": 1.34
+        },
+        {
+          "key": "tt_away_1.5_over",
+          "label": "Como 1907 goals",
+          "selection": "Over 1.5",
+          "p_market": 0.67,
+          "fair_odds": 1.49
+        },
+        {
+          "key": "tt_away_2.5_under",
+          "label": "Como 1907 goals",
+          "selection": "Under 2.5",
+          "p_market": 0.6,
+          "fair_odds": 1.67
+        }
+      ],
+      "legs_first": {
+        "away": 0.6734,
+        "away_dnb": 0.8665,
+        "ah_home_+1.5": 0.585,
+        "ah_home_+2.5": 0.77,
+        "ou_1.5_over": 0.835,
+        "ou_2.5_over": 0.635,
+        "ou_3.5_under": 0.585,
+        "ou_4.5_under": 0.775,
+        "btts_yes": 0.575,
+        "tt_home_0.5_over": 0.615,
+        "tt_home_1.5_under": 0.745,
+        "tt_away_1.5_over": 0.67,
+        "tt_away_2.5_under": 0.6
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205",
+          "espn_match": "Como at Monza",
+          "decimal": {
+            "home": 6.5,
+            "draw": 4.5,
+            "away": 1.43
+          },
+          "opening": {
+            "home": 5.75,
+            "draw": 4.1,
+            "away": 1.45
+          },
+          "p_devig": {
+            "home": 0.143,
+            "draw": 0.206,
+            "away": 0.651
+          },
+          "total": 3.5
+        },
+        "move_24h": {
+          "side": "away",
+          "from": 0.695,
+          "to": 0.675,
+          "relative_change": -0.029
+        },
+        "fetched_at": "2026-12-05T06:51:17.274Z"
+      }
+    },
+    {
+      "id": "1506812",
+      "league": "CS2",
+      "sport": "esports",
+      "event": "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
+      "home": "Natus Vincere",
+      "away": "BB Team",
+      "start": "2026-12-05T08:30:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.665,
+        "draw": 0,
+        "away": 0.335
+      },
+      "p_first": {
+        "home": 0.665,
+        "draw": 0,
+        "away": 0.335
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Natus Vincere",
+          "p_market": 0.665,
+          "fair_odds": 1.5
+        }
+      ],
+      "legs_first": {
+        "home": 0.665
+      },
+      "data": {
+        "move_24h": {
+          "side": "home",
+          "from": 0.645,
+          "to": 0.665,
+          "relative_change": 0.031
+        },
+        "fetched_at": "2026-12-05T06:51:17.368Z"
+      }
+    },
+    {
+      "id": "1469736",
+      "league": "Ligue 1",
+      "sport": "football",
+      "event": "Paris FC vs. Le Mans FC",
+      "home": "Paris FC",
+      "away": "Le Mans FC",
+      "start": "2026-12-05T19:45:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.6634,
+        "draw": 0.2031,
+        "away": 0.1334
+      },
+      "p_first": {
+        "home": 0.6634,
+        "draw": 0.2031,
+        "away": 0.1334
+      },
+      "legs_in_range": [
+        {
+          "key": "home",
+          "label": "Match winner",
+          "selection": "Paris FC",
+          "p_market": 0.6634,
+          "fair_odds": 1.51
+        },
+        {
+          "key": "home_dnb",
+          "label": "Draw no bet",
+          "selection": "Paris FC",
+          "p_market": 0.8665,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "ah_away_+1.5",
+          "label": "Handicap",
+          "selection": "Le Mans FC +1.5",
+          "p_market": 0.575,
+          "fair_odds": 1.74
+        },
+        {
+          "key": "ah_away_+2.5",
+          "label": "Handicap",
+          "selection": "Le Mans FC +2.5",
+          "p_market": 0.78,
+          "fair_odds": 1.28
+        },
+        {
+          "key": "ou_1.5_over",
+          "label": "Total goals",
+          "selection": "Over 1.5",
+          "p_market": 0.805,
+          "fair_odds": 1.24
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.585,
+          "fair_odds": 1.71
+        },
+        {
+          "key": "ou_3.5_under",
+          "label": "Total goals",
+          "selection": "Under 3.5",
+          "p_market": 0.635,
+          "fair_odds": 1.57
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.815,
+          "fair_odds": 1.23
+        }
+      ],
+      "legs_first": {
+        "home": 0.6634,
+        "home_dnb": 0.8665,
+        "ah_away_+1.5": 0.575,
+        "ah_away_+2.5": 0.78,
+        "ou_1.5_over": 0.805,
+        "ou_2.5_over": 0.585,
+        "ou_3.5_under": 0.635,
+        "ou_4.5_under": 0.815
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205",
+          "espn_match": "Le Mans at Paris FC",
+          "decimal": {
+            "home": 1.48,
+            "draw": 4.7,
+            "away": 6.5
+          },
+          "opening": {
+            "home": 1.43,
+            "draw": 4.6,
+            "away": 6.5
+          },
+          "p_devig": {
+            "home": 0.649,
+            "draw": 0.204,
+            "away": 0.147
+          },
+          "total": 2.5
+        },
+        "move_24h": {
+          "side": "home",
+          "from": 0.665,
+          "to": 0.665,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-05T06:51:17.397Z"
+      }
+    },
+    {
+      "id": "1469028",
+      "league": "Serie A",
+      "sport": "football",
+      "event": "Frosinone Calcio vs. FC Internazionale Milano",
+      "home": "Frosinone Calcio",
+      "away": "FC Internazionale Milano",
+      "start": "2026-12-05T17:00:00.000Z",
+      "coverage": 1,
+      "p_market": {
+        "home": 0.1667,
+        "draw": 0.1767,
+        "away": 0.6566
+      },
+      "p_first": {
+        "home": 0.1667,
+        "draw": 0.1767,
+        "away": 0.6566
+      },
+      "legs_in_range": [
+        {
+          "key": "away",
+          "label": "Match winner",
+          "selection": "FC Internazionale Milano",
+          "p_market": 0.6566,
+          "fair_odds": 1.52
+        },
+        {
+          "key": "away_draw",
+          "label": "Double chance",
+          "selection": "FC Internazionale Milano or Draw",
+          "p_market": 0.8333,
+          "fair_odds": 1.2
+        },
+        {
+          "key": "away_dnb",
+          "label": "Draw no bet",
+          "selection": "FC Internazionale Milano",
+          "p_market": 0.8333,
+          "fair_odds": 1.25
+        },
+        {
+          "key": "ah_home_+1.5",
+          "label": "Handicap",
+          "selection": "Frosinone Calcio +1.5",
+          "p_market": 0.555,
+          "fair_odds": 1.8
+        },
+        {
+          "key": "ah_home_+2.5",
+          "label": "Handicap",
+          "selection": "Frosinone Calcio +2.5",
+          "p_market": 0.725,
+          "fair_odds": 1.38
+        },
+        {
+          "key": "ou_2.5_over",
+          "label": "Total goals",
+          "selection": "Over 2.5",
+          "p_market": 0.785,
+          "fair_odds": 1.27
+        },
+        {
+          "key": "ou_3.5_over",
+          "label": "Total goals",
+          "selection": "Over 3.5",
+          "p_market": 0.585,
+          "fair_odds": 1.71
+        },
+        {
+          "key": "ou_4.5_under",
+          "label": "Total goals",
+          "selection": "Under 4.5",
+          "p_market": 0.605,
+          "fair_odds": 1.65
+        },
+        {
+          "key": "ou_5.5_under",
+          "label": "Total goals",
+          "selection": "Under 5.5",
+          "p_market": 0.775,
+          "fair_odds": 1.29
+        },
+        {
+          "key": "btts_yes",
+          "label": "Both teams to score",
+          "selection": "Yes",
+          "p_market": 0.695,
+          "fair_odds": 1.44
+        },
+        {
+          "key": "tt_home_0.5_over",
+          "label": "Frosinone Calcio goals",
+          "selection": "Over 0.5",
+          "p_market": 0.745,
+          "fair_odds": 1.34
+        },
+        {
+          "key": "tt_away_1.5_over",
+          "label": "FC Internazionale Milano goals",
+          "selection": "Over 1.5",
+          "p_market": 0.76,
+          "fair_odds": 1.32
+        }
+      ],
+      "legs_first": {
+        "away": 0.6566,
+        "away_draw": 0.8333,
+        "away_dnb": 0.8333,
+        "ah_home_+1.5": 0.555,
+        "ah_home_+2.5": 0.725,
+        "ou_2.5_over": 0.785,
+        "ou_3.5_over": 0.585,
+        "ou_4.5_under": 0.605,
+        "ou_5.5_under": 0.775,
+        "btts_yes": 0.695,
+        "tt_home_0.5_over": 0.745,
+        "tt_away_1.5_over": 0.76
+      },
+      "data": {
+        "odds": {
+          "book": "DraftKings",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205",
+          "espn_match": "Internazionale at Frosinone",
+          "decimal": {
+            "home": 5.25,
+            "draw": 5,
+            "away": 1.44
+          },
+          "opening": {
+            "home": 5.25,
+            "draw": 5,
+            "away": 1.39
+          },
+          "p_devig": {
+            "home": 0.176,
+            "draw": 0.185,
+            "away": 0.639
+          },
+          "total": 3.5
+        },
+        "move_24h": {
+          "side": "away",
+          "from": 0.655,
+          "to": 0.655,
+          "relative_change": 0
+        },
+        "fetched_at": "2026-12-05T06:51:17.378Z"
+      }
+    }
+  ]
+}
