@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "researched_at": "2026-12-05T06:57:55Z",
-  "summary": "Slip: Leverkusen to beat Gladbach (DraftKings 71.6%; Gladbach 18th and winless against Leverkusen in 13; Andrich out) plus Leeds to beat Ipswich (DraftKings 66.8%; Ipswich 17th, winless since 10 Oct, Palacios out; Dan James out for Leeds). Also medium: Barcelona (Yamal and De Jong out, Man City next), Monaco (six injuries, Angers 17th), Bournemouth (unbeaten in 12, Hull depleted), Lille (Auxerre missing nine). Low: Napoli (depleted, draw-prone), Lens (no team news, Champions League next). Monza-Como, Paris FC, Frosinone-Inter, the esports and UFC bouts were not researched once eight games were kept.",
+  "researched_at": "2026-12-05T12:51:41Z",
+  "summary": "Slip: Leverkusen to beat Gladbach (DraftKings 71.6%; Gladbach 18th and winless against Leverkusen in 13; Andrich out) plus Leeds to beat Ipswich (DraftKings 66.8%; Ipswich 17th, winless since 10 Oct, Palacios out; Dan James out for Leeds). Also medium: Barcelona (Yamal and De Jong out, Man City next), Monaco (six injuries, Angers 17th), Bournemouth (unbeaten in 12, Hull depleted), Lille (Auxerre missing nine). Low: Napoli (depleted, draw-prone), Lens (no team news, Champions League next). Monza-Como, Paris FC, Frosinone-Inter, the esports and UFC bouts were not researched once eight games were kept. Pre-kickoff: no new team news found; Leverkusen eased 2.7% (under the 3% limit), Leeds unchanged. Slip kept; other games' goals views removed so no new leg can enter.",
   "games": [
     {
       "id": "1469683",
@@ -89,12 +89,12 @@
         "motivation": "Leverkusen 5th, 22 pts, chasing Europe; Gladbach 18th, 5 pts, in a relegation fight. Not a derby (Leverkusen's local rival is Köln; Gladbach's are Köln and Düsseldorf). No manager change found.",
         "form": "Leverkusen: three straight league wins, six in eight; over 2 goals scored in each of their last 7 league games (Goal.com); lost 0-3 at Hoffenheim and 2-4 to Stuttgart. Gladbach: four league games without a win, 3-2 at Stuttgart and 3-3 at Bremen earlier, Pokal loss to Darmstadt. No xG.",
         "h2h": "Gladbach have not beaten Leverkusen in 13 meetings this decade (9 defeats, Sports Mole); last meeting 1-1 (Sep 2025).",
-        "odds": "Polymarket 74.7/14.7/10.7, -1.3% in 24h. DraftKings (ESPN) 1.29/5.75/7.5, de-vigged 71.6/16.1/12.3 (opened 1.26), total 3.5; within about 3 points. Oddset (Goal.com): Over 2.5 and BTTS 1.75.",
+        "odds": "Polymarket 74.7/14.7/10.7, -1.3% in 24h. DraftKings (ESPN) 1.29/5.75/7.5, de-vigged 71.6/16.1/12.3 (opened 1.26), total 3.5; within about 3 points. Oddset (Goal.com): Over 2.5 and BTTS 1.75. Pre-kickoff (12:52 UTC): Polymarket Leverkusen 72.65%, down 2.7% since first listing (under the 3% threshold; no news found); DraftKings -310 (about 1.32, from 1.29).",
         "models": "No Opta or ClubElo figure found; Sports Mole predicts 3-1.",
         "venue_weather": "BayArena, Leverkusen the real home side; 14:30 UTC. No weather or pitch concern found."
       },
       "reason": "Settled at 73% between the market (74.7%) and DraftKings (71.6%). Leverkusen 5th against 18th-placed Gladbach, who have not beaten them in 13; but Andrich is out, Leverkusen concede (4-5 v Leipzig, 2-4 v Stuttgart) and lineups are unconfirmed. Draw 16%. Medium. The Over 2.5 view was dropped because a low-block 1-1 is the main risk.",
-      "main_risk": "Gladbach sit deep in a back five and take a draw or a narrow win on the break against a leaky Leverkusen.",
+      "main_risk": "Gladbach sit deep in a back five and take a draw or a narrow win on the break against a leaky Leverkusen. The price eased slightly before kick-off without news.",
       "sources": [
         "https://berlinmorgen.de/2026/12/04/leverkusen-will-starke-serie-gegen-borussia-moenchengladbach-fortsetzen/",
         "https://www.goal.com/de/sportwetten/tipps/leverkusen-vs-borussia-moenchengladbach-prognosen-05-12-2026/A%3Ablt41d77cf38581a3cb",
@@ -211,9 +211,7 @@
         "https://starting11.com/fixtures/bournemouth-vs-hull-city",
         "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205"
       ],
-      "views": {
-        "ou_4.5_under": 0.81
-      },
+      "views": {},
       "prices": []
     },
     {
@@ -252,9 +250,7 @@
         "https://lepetitlillois.com/2026/12/04/excuse-colere-letang-ngoy-ancelotti/",
         "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205"
       ],
-      "views": {
-        "ou_3.5_under": 0.73
-      },
+      "views": {},
       "prices": []
     },
     {
@@ -273,7 +269,7 @@
         "motivation": "ESPN standings after 13: Leeds 7th, 20 pts (GD +6), three off 4th; Ipswich 17th, 12 pts (GD -9), 3 above the drop. Not a derby. Farke and Gary O'Neil (appointed June 2026).",
         "form": "Leeds unbeaten at home, 5W 5D 3L. Ipswich 3W 3D 7L, no win since 10 Oct, away 1W 1D 5L (Last Word On Sports). No xG.",
         "h2h": "No verified recent Premier League meeting; old Championship games not relied on.",
-        "odds": "Polymarket 67.7/19.7/12.7, unchanged. DraftKings (ESPN) 1.43/4.7/7.5, de-vigged 66.8/20.4/12.8 (opened 1.53/4.3/5.75), total 2.5. Last Word On Sports about 2/5 and 6/1. Within 1 point.",
+        "odds": "Polymarket 67.7/19.7/12.7, unchanged. DraftKings (ESPN) 1.43/4.7/7.5, de-vigged 66.8/20.4/12.8 (opened 1.53/4.3/5.75), total 2.5. Last Word On Sports about 2/5 and 6/1. Within 1 point. Pre-kickoff (12:52 UTC): Polymarket Leeds 67.7%, unchanged since first listing; DraftKings -215 (about 1.47, from 1.43).",
         "models": "No bookmaker-free model; Squawka and Last Word On Sports lean to a narrow Leeds win.",
         "venue_weather": "Elland Road, Leeds the real home side; 15:00 UTC; referee Josh Smith. No weather or pitch problem found."
       },
@@ -287,9 +283,7 @@
         "https://uk.headtopics.com/news/leeds-united-vs-ipswich-town-injury-update-palacios-and-90459393",
         "https://www.twtd.co.uk/ipswich-town-news/52263/oneil-its-a-squad-i-think-im-going-to-love"
       ],
-      "views": {
-        "ou_4.5_under": 0.84
-      },
+      "views": {},
       "prices": []
     },
     {
@@ -311,6 +305,272 @@
       "id": "1469028",
       "exclude": true,
       "skipped": true
+    },
+    {
+      "id": "1485624",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1485632",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1485622",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1468468",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1468659",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1342051",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1503396",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1342054",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1485620",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1485623",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1468656",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1342053",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1485618",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1485628",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1342052",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1485630",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1485631",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1468726",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1468461",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1468462",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1469100",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1469068",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1469825",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1469730",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1469057",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1468460",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1468636",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1490296",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1508527",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1508529",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1508532",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1509298",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1496158",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1508528",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1509142",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1469209",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1508531",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1469803",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1495670",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1509297",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1503890",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1495668",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1508534",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1509299",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1503891",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1495667",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1490486",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1508533",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1497869",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1490200",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1490778",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1491375",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1491772",
+      "exclude": true,
+      "skipped": true
     }
-  ]
+  ],
+  "stage": "pre_kickoff"
 }
