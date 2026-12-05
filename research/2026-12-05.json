@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "researched_at": "2026-12-05T06:55:09Z",
-  "summary": "Medium so far: Barcelona v Celta (DraftKings 80.7%, ClubElo about 83%; Yamal and De Jong out, rotation hints before Man City), Monaco v Angers (DraftKings and BetMGM about 75%; six Monaco injuries but Angers 17th and leaking goals), Leverkusen v Gladbach (DraftKings 71.6%; Gladbach 18th and winless against Leverkusen in 13). Low: Napoli (depleted and draw-prone, Champions League next), Lens (no team news, Champions League next). More games are being researched for a stronger two-leg slip.",
+  "researched_at": "2026-12-05T06:57:55Z",
+  "summary": "Slip: Leverkusen to beat Gladbach (DraftKings 71.6%; Gladbach 18th and winless against Leverkusen in 13; Andrich out) plus Leeds to beat Ipswich (DraftKings 66.8%; Ipswich 17th, winless since 10 Oct, Palacios out; Dan James out for Leeds). Also medium: Barcelona (Yamal and De Jong out, Man City next), Monaco (six injuries, Angers 17th), Bournemouth (unbeaten in 12, Hull depleted), Lille (Auxerre missing nine). Low: Napoli (depleted, draw-prone), Lens (no team news, Champions League next). Monza-Como, Paris FC, Frosinone-Inter, the esports and UFC bouts were not researched once eight games were kept.",
   "games": [
     {
       "id": "1469683",
@@ -182,8 +182,39 @@
     },
     {
       "id": "1468657",
-      "exclude": true,
-      "skipped": true
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.675,
+        "draw": 0.205,
+        "away": 0.12
+      },
+      "checks": {
+        "team_news": "Bournemouth out: Araujo (thigh), Juanlu Sánchez (ankle), Alex Toth (hamstring); Tavernier expected fit after sickness; Scott fine per Marco Rose; Kluivert back from a ban (Sports Mole, FotMob). Hull badly depleted: McBurnie suspended; Gelhardt, Targett, Morita, Iroegbunam, Matazo (ACL), Norton-Cuffy, Stroud out or likely out; Giles, Coyle, Mendy, Crooks doubts; Ansah just back. BBC, Bournemouth Echo and Hull Daily Mail not readable.",
+        "lineups": "Bournemouth predictions agree (Sports Mole, FotMob, Onside) on a 4-2-3-1: Petrović; Smith, Hill, Silva, Truffert; Adams, Christie; Rayan, Tavernier, Kluivert or Kroupi; Evanilson. Hull expected in a 5-4-1; sources differ because of doubts.",
+        "rotation": "Bournemouth drew 0-0 at Brighton on Wed 2 Dec; 1-3 changes expected, no planned rotation reported. Hull drew 1-1 with Forest on Wednesday; changes forced by injuries.",
+        "motivation": "Sports Mole table: Bournemouth 5th, 22 pts, one behind 4th; Hull 10th, 18 pts. Not a derby; no manager change.",
+        "form": "Bournemouth league W W W W W D, unbeaten in 12. Hull D D L W W D (1-1 Forest, 3-2 Palace, 2-0 Brighton, 0-1 at Arsenal, 2-2 Ipswich). Onside model xG 1.66 v 0.95.",
+        "h2h": "First Premier League meeting; FotMob lists old Championship meetings (1 Bournemouth win, 2 Hull, 1 draw), not checked.",
+        "odds": "DraftKings (ESPN) 1.37/5.0/8.0, de-vigged 69.2/19.0/11.9 (opened 1.43/4.8/6.5). Betr via Rotowire -263/+374/+591, de-vigged 67.1/19.5/13.4. Polymarket 70.65/18.7/10.65, unchanged. Independent prices within about 3 points.",
+        "models": "Onside model 65/21/14 (1-0 pick); FotMob preview figures unclear; Sports Mole predicts 3-1.",
+        "venue_weather": "Vitality Stadium, Bournemouth the real home side; 15:00 UTC. No weather or pitch issue found."
+      },
+      "reason": "Trimmed Bournemouth to 67.5% and raised the draw to 20.5%: models and Betr sit at 65-67%, Bournemouth were held 0-0 midweek, and Hull are resilient and likely to sit in a 5-4-1. Hull's absences (McBurnie suspended, about eight out) and Bournemouth's 12-game unbeaten run keep the favourite clear. Draw 20.5% under the 25% limit. Medium. View: Under 4.5 goals fits a compact, depleted Hull and a low-scoring main risk.",
+      "main_risk": "A draw or late equaliser against a compact Hull, with Bournemouth tired after Wednesday.",
+      "sources": [
+        "https://www.sportsmole.co.uk/football/bournemouth/top-four-race/preview/bournemouth-vs-hull-city-prediction-team-news-lineups_610480.html",
+        "https://www.sportsmole.co.uk/football/bournemouth/injury-news/news/problems-16-players-could-miss-bournemouth-vs-hull-match_610525.html",
+        "https://www.fotmob.com/matches/hull-city-vs-afc-bournemouth/2hkhon",
+        "https://onsidearena.com/match/bournemouth-vs-hull-city-gw14-132",
+        "https://www.rotowire.com/betting/soccer/game/afc-bournemouth-vs-hull-city-odds-2026-12-05-2645325",
+        "https://starting11.com/fixtures/bournemouth-vs-hull-city",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205"
+      ],
+      "views": {
+        "ou_4.5_under": 0.81
+      },
+      "prices": []
     },
     {
       "id": "1487633",
@@ -192,13 +223,74 @@
     },
     {
       "id": "1468771",
-      "exclude": true,
-      "skipped": true
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.655,
+        "draw": 0.22,
+        "away": 0.125
+      },
+      "checks": {
+        "team_news": "Lille (Davide Ancelotti) without Igamane, Tiago Santos (season) and Nianzou (back early 2027) per Le Petit Lillois (4 Dec); Toffeeweb also lists Caillard. Auxerre (Will Still) have nine absentees per Le Petit Lillois (3 Dec): Faivre, Danois, Namaso, Tuanzebe (suspended), Zaddy, Dioussé, Okoh, Sy, Fofana; badly depleted in defence.",
+        "lineups": "Single provisional source (Toffeeweb): Lille 4-2-3-1 with Ueda up front, Bentaleb/André in midfield; Auxerre 3-4-2-1 with Nardi in goal. Unconfirmed.",
+        "rotation": "Lille lost 1-2 at Le Mans (28 Nov) and to Lyon, with a 2-1 Champions League win over Bayern in between; next VfB Stuttgart away in the Champions League (Wed 9 Dec), then Lorient. No rotation statement from Ancelotti; nothing near 5+ changes. Auxerre have no European games.",
+        "motivation": "Lille 5th on 21 pts (Toffeeweb: 4th); Auxerre 15th/16th on 11 pts, winless in 5. Lille president Létang criticised the Le Mans display; a home reaction likely. Not a derby; no manager change.",
+        "form": "Lille last 5 league W2 D1 L2, about 1.0 scored and conceded per game, lost the last two. Auxerre D2 L3, 0.6 scored and about 2.0 conceded per game, lost 0-2 at home to Marseille. No xG.",
+        "h2h": "Auxerre won 2-0 at Lille on 17 May 2026, ending an 11-match winless run against them; Lille won 3-1 in Apr 2025; 0-0 in Jan 2025.",
+        "odds": "DraftKings (ESPN) 1.42/4.80/7.50, de-vigged about 67.4/19.9/12.7 (opened 1.50/4.20/6.00). Toffeeweb: William Hill 1.50/4.00/5.80, 7bet 1.42/4.33/7.50, Ladbrokes 1.44/4.60/6.50, 1xBet 1.45/4.92/8.20; average about 64/22/14. Polymarket 69.0% (up from 67.5% in 24h), within about 2 points of DraftKings.",
+        "models": "No bookmaker-free model found for this game.",
+        "venue_weather": "Stade Pierre-Mauroy, Lille the real home side; 16:15 UTC. No weather or pitch report found."
+      },
+      "reason": "DraftKings 67.4% and other books around 64% against Polymarket's 69%. Auxerre are very short of players, winless in 5 and conceding about 2 a game; but Lille have lost two straight, Auxerre won here in May, and Stuttgart away follows on Wednesday. Trimmed to 65.5% with the draw at 22%. Medium. View: Under 3.5 goals fits Lille's low-scoring games (about 1.0 per game each way) and the draw-risk main scenario.",
+      "main_risk": "A draw or Auxerre upset against a Lille side in poor league form with Stuttgart next.",
+      "sources": [
+        "https://footballwhispers.com/blog/lille-vs-auxerre-prediction-preview-betting-tips-05-12-2026/",
+        "https://www.toffeeweb.com/losc-lille-v-auxerre-betting-tips-ligue-1-05-12-2026/",
+        "https://www.toffeeweb.com/int/losc-lille-vs-auxerre-predictions-picks-odds-05-12-2026/",
+        "https://lepetitlillois.com/2026/12/04/losc-trois-dogues-manqueront-aj-auxerre/",
+        "https://lepetitlillois.com/2026/12/03/neuf-absents-faivre-losc-aja/",
+        "https://lepetitlillois.com/2026/12/04/excuse-colere-letang-ngoy-ancelotti/",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205"
+      ],
+      "views": {
+        "ou_3.5_under": 0.73
+      },
+      "prices": []
     },
     {
       "id": "1468658",
-      "exclude": true,
-      "skipped": true
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.655,
+        "draw": 0.215,
+        "away": 0.13
+      },
+      "checks": {
+        "team_news": "Leeds: Dan James out (hamstring, awaiting scan); Gudmundsson 50-50 (back) per Farke; Bogle back from suspension; Mateo Joseph (ACL) out (Last Word On Sports, YEP headlines, 4 Dec). Ipswich: Palacios out for a few weeks (hamstring), Furlong monitored (knee; reports differ), Kipre back in the squad. YEP and club pages blocked; aggregator text only.",
+        "lineups": "Last Word On Sports predicts Leeds 3-4-2-1: Trafford; Rodon, Elvedi, Muharemović; Bogle, Justin, Ampadu, Tanaka; Wilson, Okafor; Calvert-Lewin. Ipswich 4-2-3-1: Walton; Ouattara, Diop, O'Shea, Davis; Lukić, Florentino; Clarke, Enciso, Maeda; Flemming. No second source.",
+        "rotation": "Leeds lost 0-2 at Manchester City on 2 Dec, ending a three-match winning run; Ipswich lost 0-2 at Coventry on 1 Dec (ESPN). Similar rest; no European or cup games. Rotation a possible soft risk, nothing near 5+ confirmed changes.",
+        "motivation": "ESPN standings after 13: Leeds 7th, 20 pts (GD +6), three off 4th; Ipswich 17th, 12 pts (GD -9), 3 above the drop. Not a derby. Farke and Gary O'Neil (appointed June 2026).",
+        "form": "Leeds unbeaten at home, 5W 5D 3L. Ipswich 3W 3D 7L, no win since 10 Oct, away 1W 1D 5L (Last Word On Sports). No xG.",
+        "h2h": "No verified recent Premier League meeting; old Championship games not relied on.",
+        "odds": "Polymarket 67.7/19.7/12.7, unchanged. DraftKings (ESPN) 1.43/4.7/7.5, de-vigged 66.8/20.4/12.8 (opened 1.53/4.3/5.75), total 2.5. Last Word On Sports about 2/5 and 6/1. Within 1 point.",
+        "models": "No bookmaker-free model; Squawka and Last Word On Sports lean to a narrow Leeds win.",
+        "venue_weather": "Elland Road, Leeds the real home side; 15:00 UTC; referee Josh Smith. No weather or pitch problem found."
+      },
+      "reason": "Shaded Leeds to 65.5% (draw 21.5%) for the 60-70% band's record, Dan James out and Gudmundsson doubtful, a midweek defeat at City and unconfirmed lineups. Leeds unbeaten at home; Ipswich 17th, winless since 10 Oct and without Palacios. DraftKings agrees within a point; draw under 25%. Medium. View: Under 4.5 goals fits a tight, low-scoring game (DraftKings total 2.5).",
+      "main_risk": "A draw or narrow upset: Ipswich sit deep against a Leeds side missing Dan James and coming off a midweek loss.",
+      "sources": [
+        "https://lastwordonsports.com/football/2026/12/04/leeds-united-vs-ipswich-town/",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205",
+        "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
+        "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-ipswich-town-9451436",
+        "https://uk.headtopics.com/news/leeds-united-vs-ipswich-town-injury-update-palacios-and-90459393",
+        "https://www.twtd.co.uk/ipswich-town-news/52263/oneil-its-a-squad-i-think-im-going-to-love"
+      ],
+      "views": {
+        "ou_4.5_under": 0.84
+      },
+      "prices": []
     },
     {
       "id": "1468419",
