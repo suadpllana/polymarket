@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-05",
+  "researched_at": "2026-12-05T06:55:09Z",
+  "summary": "Medium so far: Barcelona v Celta (DraftKings 80.7%, ClubElo about 83%; Yamal and De Jong out, rotation hints before Man City), Monaco v Angers (DraftKings and BetMGM about 75%; six Monaco injuries but Angers 17th and leaking goals), Leverkusen v Gladbach (DraftKings 71.6%; Gladbach 18th and winless against Leverkusen in 13). Low: Napoli (depleted and draw-prone, Champions League next), Lens (no team news, Champions League next). More games are being researched for a stronger two-leg slip.",
+  "games": [
+    {
+      "id": "1469683",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.82,
+        "draw": 0.115,
+        "away": 0.065
+      },
+      "checks": {
+        "team_news": "Barcelona: Lamine Yamal out with a mild hamstring injury (club update 3 Dec; Sports Mole and okdiario: around a month); Frenkie de Jong (calf), Christensen, Bernal, Espart, Bardghji, Abdelkarim out; Fermín López back from suspension; Koundé fit. Celta: Miguel Román and Manuel Sánchez out (Sports Mole); okdiario also lists Hugo González out and Borja Iglesias limited, with Aspas, Rueda, Durán, Alonso and Lago back.",
+        "lineups": "No official XIs. okdiario: Joan García; E. García, Cubarsí, G. Martín, Cancelo; Pedri, Gavi, Fermín; Adeyemi, Raphinha, Gabriel Jesus. Sports Mole: J. García; Koundé, Cubarsí, E. García, Martín; Rodri, Pedri; Olmo, Fermín, Gordon; Raphinha. Sources disagree on several places.",
+        "rotation": "Barcelona beat Atlético 2-1 on 2 Dec; Manchester City at home in the Champions League next week; Copa del Rey at Zaragoza. Flick hinted at rotation (Adeyemi and Gabriel Jesus more minutes, possible Bisiwu debut; club site 4 Dec). No confirmed 5+ changes.",
+        "motivation": "Barcelona lead La Liga by 6 points over Real Madrid; Celta 15th, 1 point above the drop. Not a derby; no manager change.",
+        "form": "Barcelona league L W W W W W; recent 2-1 Atlético, 5-1 at Deportivo, 4-1 at Sabah, 3-2 Villarreal, 3-0 Aston Villa, 6-1 Alavés. Celta four straight league defeats and a 0-1 Copa loss to fourth-tier Arosa. No xG.",
+        "h2h": "Barcelona 76 wins in 136 meetings, 32 draws; unbeaten in the last six, won the last three; Celta's last win at Barcelona May 2021.",
+        "odds": "Polymarket 83.5/10.6/5.9 (85.5% to 83.5% in 24h, -2.3%). DraftKings (ESPN) 1.18/8.0/13.0, de-vigged 80.7/11.9/7.3 (opened 1.09/11/16); Barcelona -2.5 moved from -150 to +120. The drift is explained by Yamal's injury (3 Dec), De Jong's absence and rotation talk. Within 3 points of Polymarket.",
+        "models": "ClubElo: Barcelona 2042, Celta 1732 (about 310 points), roughly 83/12/5. Sports Mole predicts 3-1.",
+        "venue_weather": "Spotify Camp Nou, Barcelona the real home side; 20:00 UTC. No weather or pitch issue found."
+      },
+      "reason": "Market, ClubElo (about 83%) and DraftKings (80.7%) broadly agree; shaded to 82% for Yamal and De Jong out, rotation hints before Man City and an unconfirmed XI. Celta poor on the road with four straight defeats. Draw 11.5%. Medium. Under 5.5 view dropped: Barcelona's 6-1 and 5-1 in the last seven games show 6+ goals is a real outcome.",
+      "main_risk": "A rotated Barcelona without Yamal and De Jong fail to break down Celta and draw or lose narrowly.",
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261205",
+        "https://okdiario.com/deportes/barcelona-celta-vigo-seguir-ganando-sin-lamine-21341983",
+        "https://www.fcbarcelona.com/en/football/first-team/news/4618804/hansi-flick-i-trust-the-team",
+        "https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/preview/barcelona-vs-celta-vigo-prediction-team-news-lineups_610400.html",
+        "http://clubelo.com/Barcelona"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1506816",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1469729",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.75,
+        "draw": 0.16,
+        "away": 0.09
+      },
+      "checks": {
+        "team_news": "Monaco out: Brunner (hamstring surgery, about three months), Fati (hamstring), Golovin (calf), Idumbo-Muzambo, goalkeeper Köhn (muscle), Salisu (knee) per Goal.pl (4 Dec) and Toffeeweb (which lists four of them); Balogun expected to lead the line. Angers: Diatta out, Lefort (groin) 50-50 per Ouest-France via Goal.pl; Bermont unavailable (loan clause). French press for this game not found.",
+        "lineups": "No named probable XI. Toffeeweb expects Monaco 3-4-2-1 with Balogun and Angers in a 5-3-2 low block; Starting11 formation diagrams only.",
+        "rotation": "Monaco played Hearts in the Conference League (26 Nov), then won 3-1 at Lyon (29 Nov): 6 days' rest; next league game Rennes away (13 Dec). No sign of 5+ changes; injuries limit depth. Angers lost 0-4 at Paris FC and 2-5 to Lens.",
+        "motivation": "Monaco 8th, 20 pts from 12 (Maxifoot), chasing Europe; Angers 17th, 8 pts, need points. Not a derby. Filipe Luís appointed 6 Jul 2026; Angers' Stéphane Gilli, no recent change.",
+        "form": "Monaco last six league W D D L D L per Sports Mole, then 3-1 at Lyon (Toffeeweb has them unbeaten in five; sources conflict); about 17 goals in 12 games, struggle against low blocks. Angers L L L L D L, 9 conceded in the last two. No xG.",
+        "h2h": "Last six: Monaco 4 wins, 1 draw (1-1 at Angers, Oct 2025), Angers 1 (1-0 at Monaco, Nov 2024); latest Monaco 2-0 (Feb 2026).",
+        "odds": "DraftKings (ESPN) 1.26/6.0/10.5, de-vigged 75.1/15.8/9.0 (opened 1.29/5.5/8.5); BetMGM via Toffeeweb 1.27/6.25/10.5. Polymarket 77.7%, unchanged. Independent prices within about 3 points.",
+        "models": "Sports Mole data model 69.2/19.3/11.5 (likely 2-0).",
+        "venue_weather": "Stade Louis II, Monaco the real home side; 19:45 UTC; referee Clément Turpin. No weather or pitch issue found."
+      },
+      "reason": "Shaded to 75%, in line with DraftKings and BetMGM; Sports Mole's model is lower, Monaco have six injuries and struggle against low blocks. Angers are 17th, have lost 4 of 5 and conceded 9 in two games; Monaco won 4 of the last 6 meetings. Draw 16%. Medium. Goals and handicap views were dropped: Over 1.5 conflicts with the low-block main risk, and handicap legs have underperformed.",
+      "main_risk": "A draw or narrow result against Angers' 5-3-2 low block, with Monaco flat after a six-man injury list and a Conference League game.",
+      "sources": [
+        "https://www.sportsmole.co.uk/football/ligue-1/as-monaco-vs-angers_game_264025.html",
+        "https://www.toffeeweb.com/monaco-v-angers-sco-betting-tips-ligue-1-05-12-2026/",
+        "https://www.goal.pl/artykuly/1aa3468e-eb10-4483-bab4-3049a1edd6d9-monaco-os-abione-przed-meczem-z-angers-szesciu-pi-karzy-niedostepnych/",
+        "https://m.maxifoot.fr/ligue-1/le-classement-complet-foot-468657.htm",
+        "https://starting11.com/es/fixtures/monaco-vs-angers",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1468469",
+      "exclude": false,
+      "confidence": "medium",
+      "p": {
+        "home": 0.73,
+        "draw": 0.16,
+        "away": 0.11
+      },
+      "checks": {
+        "team_news": "Leverkusen: captain Robert Andrich (calf) and Martin Terrier (muscular) out, Kennet Eichhorn a doubt (berlinmorgen.de preview, 4 Dec, citing Sports Mole). Gladbach: Hashioka, Leopold, Leszczynski, Ullrich out, Robin Hack doubtful. Kicker and Ligainsider pages not read directly.",
+        "lineups": "No official XIs. Goal.com predicts Leverkusen Flekken; Quansah, Tapsoba, Medina, Gutiérrez; Fernández, Aleix García; Maza, Diaby, Moreira; Kofane; Kicker/bundesliga.com snippets have Schick up front. Gladbach predicted in a back five/3-4-2-1. Shape agrees, forwards differ.",
+        "rotation": "Leverkusen lost 4-5 to RB Leipzig in the DFB-Pokal (2 Dec) after 2-1 at Dortmund (29 Nov); Flekken expected back in goal; 0-3 changes expected. No European game this week or next found; next at Werder Bremen (12/13 Dec). Gladbach lost 1-2 to Darmstadt in the Pokal.",
+        "motivation": "Leverkusen 5th, 22 pts, chasing Europe; Gladbach 18th, 5 pts, in a relegation fight. Not a derby (Leverkusen's local rival is Köln; Gladbach's are Köln and Düsseldorf). No manager change found.",
+        "form": "Leverkusen: three straight league wins, six in eight; over 2 goals scored in each of their last 7 league games (Goal.com); lost 0-3 at Hoffenheim and 2-4 to Stuttgart. Gladbach: four league games without a win, 3-2 at Stuttgart and 3-3 at Bremen earlier, Pokal loss to Darmstadt. No xG.",
+        "h2h": "Gladbach have not beaten Leverkusen in 13 meetings this decade (9 defeats, Sports Mole); last meeting 1-1 (Sep 2025).",
+        "odds": "Polymarket 74.7/14.7/10.7, -1.3% in 24h. DraftKings (ESPN) 1.29/5.75/7.5, de-vigged 71.6/16.1/12.3 (opened 1.26), total 3.5; within about 3 points. Oddset (Goal.com): Over 2.5 and BTTS 1.75.",
+        "models": "No Opta or ClubElo figure found; Sports Mole predicts 3-1.",
+        "venue_weather": "BayArena, Leverkusen the real home side; 14:30 UTC. No weather or pitch concern found."
+      },
+      "reason": "Settled at 73% between the market (74.7%) and DraftKings (71.6%). Leverkusen 5th against 18th-placed Gladbach, who have not beaten them in 13; but Andrich is out, Leverkusen concede (4-5 v Leipzig, 2-4 v Stuttgart) and lineups are unconfirmed. Draw 16%. Medium. The Over 2.5 view was dropped because a low-block 1-1 is the main risk.",
+      "main_risk": "Gladbach sit deep in a back five and take a draw or a narrow win on the break against a leaky Leverkusen.",
+      "sources": [
+        "https://berlinmorgen.de/2026/12/04/leverkusen-will-starke-serie-gegen-borussia-moenchengladbach-fortsetzen/",
+        "https://www.goal.com/de/sportwetten/tipps/leverkusen-vs-borussia-moenchengladbach-prognosen-05-12-2026/A%3Ablt41d77cf38581a3cb",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205",
+        "https://www.kicker.de/leverkusen-gegen-mgladbach-2026-bundesliga-5226910/aufstellung",
+        "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/bayer-04-leverkusen",
+        "https://www.fussballnationalmannschaft.net/aufstellung-leverkusen-gladbach-bundesliga-123346677.html"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1506748",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1485621",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1469728",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.71,
+        "draw": 0.18,
+        "away": 0.11
+      },
+      "checks": {
+        "team_news": "No current injury or suspension list confirmed for either side; searches returned only older seasons. No press conference quotes found.",
+        "lineups": "No predicted or official XI for this game found.",
+        "rotation": "Lens won 5-2 at Angers (28 Nov), lost 1-3 at RB Leipzig in the Champions League (24 Nov); next Bodø/Glimt at home in the Champions League (Wed 9 Dec), where Lens are 34th of 36 on 3 points, then Nice away. Rotation plausible (Starting11 expects it around the Bodø game); none confirmed. Le Havre lost 1-3 to Strasbourg (28 Nov), no European games.",
+        "motivation": "ESPN table: Lens 9th, 17 pts, GD +5; Le Havre 18th, 2 pts, GD -17, no wins in 12. Not a derby; manager changes not verified via French press.",
+        "form": "Lens league: W 5-2 at Angers, D 1-1 Toulouse, L 1-2 Marseille, L 0-1 at Lille, W 2-1 Paris FC, W 3-1 at Troyes, W 2-1 Lyon; Champions League L 1-9 v Como, L 0-3 at Club Brugge. Le Havre 0W 2D 10L; conceded 3+ in four of the last six.",
+        "h2h": "No 2026-27 meeting; recent head-to-head results not reviewed.",
+        "odds": "DraftKings (ESPN) 1.34/5.5/8.0, de-vigged 70.8/17.3/11.9 (opened 1.44/4.7/6.0, Lens shortened). Polymarket 73.05/16.9/10.0, unchanged. One bookmaker.",
+        "models": "No bookmaker-free model found for this game.",
+        "venue_weather": "Stade Bollaert-Delelis, Lens the real home side; 19:45 UTC. Weather not checked; no problem reports."
+      },
+      "reason": "Le Havre are bottom with no wins, but team news and lineups could not be confirmed, a Champions League game on 9 Dec raises rotation risk, and Lens have dropped points at home to Toulouse and Marseille. Shaded to 71% near DraftKings. Low.",
+      "main_risk": "A rotated Lens fail to beat a bottom side and draw or lose narrowly.",
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205",
+        "https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/175/schedule?season=2026",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/3236/schedule?season=2026",
+        "https://starting11.com/fixtures/lens-vs-bodo-glimt"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1469793",
+      "exclude": false,
+      "confidence": "low",
+      "p": {
+        "home": 0.685,
+        "draw": 0.2,
+        "away": 0.115
+      },
+      "checks": {
+        "team_news": "Fantacalcio-online (aggregating Fantacalcio.it, Gazzetta, SOS Fanta, Sky): Napoli out Meret, Buongiorno, De Bruyne, Alisson Santos, Lobotka (until 10 Dec), Vergara; Di Lorenzo returning with caution (Pazzi di Fanta citing Sky). Lecce out Penev, Tiago Gabriel, Gandelman, Ilici, Kaba, Fatah, Laerke, Pierotti; Veiga suspended. Club press conference not read.",
+        "lineups": "One aggregate probable XI (Fantacalcio-online): Napoli Milinković-Savić; Beukema, Di Lorenzo, Rrahmani; Politano, Anguissa, Gilmour, McTominay, Spinazzola; Højlund, Lang. Lecce Falcone; Gallo, Gaspar, Siebert; Berisha, Coulibaly, Dembélé, Ngom; Geubbels, Monteiro, N'Drin. No second source.",
+        "rotation": "Napoli drew 0-0 at Sassuolo; next Club Brugge (Champions League, date not confirmed), then Atalanta and Milan. Thin squad limits rotation; no change count confirmed.",
+        "motivation": "ESPN standings: Napoli 9th, 19 pts from 13, 3 behind 6th; Lecce 15th, 10 pts, level with 14th and 1 above 16th. Both need points. Not a derby; no manager change found.",
+        "form": "Napoli: W 1-0 Torino, D 1-1 Lazio, L 0-2 at Juventus, W 4-1 at Monza, D 3-3 Roma, L 0-1 at Venezia, D 0-0 at Sassuolo (5W 4D 4L). Lecce 3W 1D 9L, GD -14. No xG found.",
+        "h2h": "No reliable recent head-to-head found; Napoli's recent low-scoring draws are the main draw risk.",
+        "odds": "DraftKings (ESPN) 1.34/5.0/7.0, de-vigged 68.5/18.4/13.1 (opened 1.32/4.8/7.0). Polymarket 71.65/16.7/11.7, home down from 73.5% in 24h (-2.7%). Books about 3 points lower on Napoli.",
+        "models": "No bookmaker-free model (Opta, ClubElo) found for this game.",
+        "venue_weather": "Stadio Maradona, Naples, 19:45 UTC; Napoli the real home side. No weather or pitch issue found."
+      },
+      "reason": "Moved toward DraftKings (68.5/18.4) for Napoli's draw-prone run, several absentees (Lobotka, De Bruyne, Buongiorno, Meret) and a Champions League game next, against a relegation-threatened Lecce. One lineup source and no model, so low.",
+      "main_risk": "A draw or Lecce upset against a depleted, draw-prone Napoli.",
+      "sources": [
+        "https://www.pazzidifanta.com/news/napoli-news-lecce-serie-a-1-dicembre-2026-27-461076",
+        "https://www.fantacalcio-online.com/it/serie-a/2026-2027/voti/14-giornata/napoli-lecce",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205",
+        "https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
+        "https://polymarket.com/event/1469793"
+      ],
+      "views": {},
+      "prices": []
+    },
+    {
+      "id": "1468657",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1487633",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1468771",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1468658",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1468419",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1506812",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1469736",
+      "exclude": true,
+      "skipped": true
+    },
+    {
+      "id": "1469028",
+      "exclude": true,
+      "skipped": true
+    }
+  ]
+}
